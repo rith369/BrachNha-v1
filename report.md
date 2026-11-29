@@ -95,6 +95,20 @@ Completed OCR digitization and strict page-by-page blind visual auditing for all
 - **Verification**: Verified with `node scripts/ocr-check.mjs "sources/ocr/math/ចំនួនកុំផ្លិច"`, `npm run check:digits`, `npm run check:content`, `npx oxlint`, `npx tsc -b`, and `npm test`.
 
 
+## 29 Nov 2026: 2019 Bac II Science Exam Papers (`2019.pdf`): Batches 1 to 3 and 5 to 8 Complete (Batch 4 Blocked by Filter)
+
+Digitized and blind-audited 7 of 8 sections (`24` of `28` pages; book pages 26 to 37 and 42 to 52 plus cover) of `sources/textbooks/Past Exam Papers/2019.pdf` into `sources/ocr/2019/`, with `sources/ocr/2019/STATUS.md` tracking all 8 sections (`KruAI RAG: NO (OCR only)` for every section; zero new RAG chunks added per OCR-only scope).
+
+- **Completed and status:**
+  - Batch 1 (`p01` to `p03`): Cover & Khmer Literature (`01-cover-and-khmer.md`). **KruAI RAG: NO (OCR only)**.
+  - Batch 2 (`p04` to `p10`): Mathematics (`02-mathematics.md`, problems + solutions `I.` to `VII.`, parabola graph, variation table, auxiliary tables and curve description). **KruAI RAG: NO (OCR only)**.
+  - Batch 3 (`p11` to `p13`): Physics (`03-physics.md`, problems + solutions `I.` to `VI.`). **KruAI RAG: NO (OCR only)**.
+  - Batch 4 (`p14` to `p17`): Chemistry (`04-chemistry.md`): blocked by Gemini content filter (`NO (blocked by filter)`). **KruAI RAG: NO (OCR only)**.
+  - Batch 5 (`p18` to `p21`): Biology (`05-biology.md`, problems + solutions `I.` to `VII.`, comparison table). **KruAI RAG: NO (OCR only)**.
+  - Batch 6 (`p22` to `p25`): History (`06-history.md`, problems + solutions `I.` to `IV.`). **KruAI RAG: NO (OCR only)**.
+  - Batch 7 (`p26` to `p27`): French (`07-french.md`, problems + answer keys `I.` to `IV.`). **KruAI RAG: NO (OCR only)**.
+  - Batch 8 (`p28`): English (`08-english.md`, problems + answer keys `I.` to `IV.`). **KruAI RAG: NO (OCR only)**.
+
 ## 28 Nov 2026: 2018 Bac II Science Exam Papers (`2018.pdf`): Batches 1 to 3 and 5 to 8 Complete (Batch 4 Blocked by Filter)
 
 Digitized and blind-audited 7 of 8 sections (`22` of `26` pages; book pages 1 to 11 and 16 to 25 plus cover) of `sources/textbooks/Past Exam Papers/2018.pdf` into `sources/ocr/2018/`, with `sources/ocr/2018/STATUS.md` tracking all 8 sections (`KruAI RAG: NO (OCR only)` for every section; zero new RAG chunks added per OCR-only scope).
