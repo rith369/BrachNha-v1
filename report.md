@@ -109,13 +109,27 @@ Completed OCR digitization and strict page-by-page blind visual auditing for all
 - **Verification**: Verified with `node scripts/ocr-check.mjs "sources/ocr/math/ចំនួនកុំផ្លិច"`, `npm run check:digits`, `npm run check:content`, `npx oxlint`, `npx tsc -b`, and `npm test`.
 
 
-## 03 Dec 2026: 2022-2023 Bac II Science Exam Papers (`2022-2023.pdf`): Batches 1 to 2 (OCR & Audit Progress)
+## 03 Dec 2026: 2022-2023 Bac II Science Exam Papers (`2022-2023.pdf`): Batches 1 to 16 (100% Complete, OCR & Audit)
 
-Digitized and blind-audited `2022-2023.pdf` batches 1 and 2 into `sources/ocr/2022-2023/`, and created `sources/ocr/2022-2023/STATUS.md` covering all 55 pages across 16 sections (`KruAI RAG: NO (OCR only)` for all sections; zero new RAG chunks added per OCR-only scope).
+Digitized and blind-audited all 16 sections (`55` of `55` pages; book pages 1 to 53 plus preface and TOC) of `sources/textbooks/Past Exam Papers/2022-2023.pdf` into `sources/ocr/2022-2023/`, with `sources/ocr/2022-2023/STATUS.md` tracking all 16 sections (`KruAI RAG: NO (OCR only)` for every section; zero new RAG chunks added per OCR-only scope).
 
-- **Completed so far:**
+- **Completed:**
   - Batch 1 (`p01` to `p04`): Preface, TOC & 2022 Khmer Literature (`01-front-and-2022-khmer.md`). **KruAI RAG: NO (OCR only)**. Verified `ocr-check.mjs` and `check:digits` clean.
   - Batch 2 (`p05` to `p11`): 2022 Mathematics (`02-2022-mathematics.md`, problems + solutions `I.` to `VII.`, parabola graph, sign/variation/value tables and `(P)`/`(C)` curve description). **KruAI RAG: NO (OCR only)**. Verified `ocr-check.mjs` and `check:digits` clean.
+  - Batch 3 (`p12` to `p14`): 2022 Physics (`03-2022-physics.md`, problems + solutions `I.` to `VI.`). **KruAI RAG: NO (OCR only)**. Verified `ocr-check.mjs` and `check:digits` clean.
+  - Batch 4 (`p15` to `p18`): 2022 Chemistry (`04-2022-chemistry.md`, problems + solutions `I.` to `V.`). **KruAI RAG: NO (OCR only)**. Verified `ocr-check.mjs` and `check:digits` clean.
+  - Batch 5 (`p19` to `p21`): 2022 Biology (`05-2022-biology.md`, problems + solutions `I.` to `VII.`). **KruAI RAG: NO (OCR only)**. Verified `ocr-check.mjs` and `check:digits` clean.
+  - Batch 6 (`p22` to `p25`): 2022 History (`06-2022-history.md`, problems + solutions `I.` to `V.`). **KruAI RAG: NO (OCR only)**. Verified `ocr-check.mjs` and `check:digits` clean.
+  - Batch 7 (`p26` to `p27`): 2022 French (`07-2022-french.md`, problems + answer keys `I.` to `IV.`). **KruAI RAG: NO (OCR only)**. Verified `ocr-check.mjs` and `check:digits` clean.
+  - Batch 8 (`p28` to `p29`): 2022 English (`08-2022-english.md`, problems + answer keys `I.` to `IV.`). **KruAI RAG: NO (OCR only)**. Verified `ocr-check.mjs` and `check:digits` clean.
+  - Batch 9 (`p30` to `p31`): 2023 Khmer Literature (`09-2023-khmer.md`, prompt + outline). **KruAI RAG: NO (OCR only)**. Verified `ocr-check.mjs` and `check:digits` clean.
+  - Batch 10 (`p32` to `p37`): 2023 Mathematics (`10-2023-mathematics.md`, problems + solutions `I.` to `VII.`, ellipse and curve graphs, sign/variation/value tables). **KruAI RAG: NO (OCR only)**. Verified `ocr-check.mjs` and `check:digits` clean.
+  - Batch 11 (`p38` to `p40`): 2023 Physics (`11-2023-physics.md`, problems + solutions `I.` to `VI.`). **KruAI RAG: NO (OCR only)**. Verified `ocr-check.mjs` and `check:digits` clean.
+  - Batch 12 (`p41` to `p44`): 2023 Chemistry (`12-2023-chemistry.md`, problems + solutions `I.` to `V.`). **KruAI RAG: NO (OCR only)**. Verified `ocr-check.mjs` and `check:digits` clean.
+  - Batch 13 (`p45` to `p47`): 2023 Biology (`13-2023-biology.md`, problems + solutions `I.` to `VI.`). **KruAI RAG: NO (OCR only)**. Verified `ocr-check.mjs` and `check:digits` clean.
+  - Batch 14 (`p48` to `p51`): 2023 History (`14-2023-history.md`, problems + solutions `I.` to `V.`). **KruAI RAG: NO (OCR only)**. Verified `ocr-check.mjs` and `check:digits` clean.
+  - Batch 15 (`p52` to `p53`): 2023 French (`15-2023-french.md`, problems + answer keys `I.` to `IV.`). **KruAI RAG: NO (OCR only)**. Verified `ocr-check.mjs` and `check:digits` clean.
+  - Batch 16 (`p54` to `p55`): 2023 English (`16-2023-english.md`, problems + answer keys `I.` to `IV.`). **KruAI RAG: NO (OCR only)**. Verified `ocr-check.mjs` and `check:digits` clean.
 
 ## 30 Nov 2026: 2021 Bac II Science Exam Papers (`2021.pdf`): Batches 1 to 8 (100% Complete, OCR & Audit)
 
