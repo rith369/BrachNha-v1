@@ -16,6 +16,20 @@ Each entry lists the commit it landed in, so you can match it to a version of th
 > record of the order things happened, not as something you can look up.
 
 
+## 03 Dec 2026: Math Past Exams & Mock Exams (MoEYS 2019-2020) Batches 0 to 11 (100% Complete, OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 113 PDF pages (`p001.png`–`p113.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing for `sources/textbooks/math/mock exam and old paper moeys.pdf` (MoEYS Volunteer Student Math Club Compilation: *កម្រងវិញ្ញាសា និងអត្រាកំណែ គណិតវិទ្យា ថ្នាក់ទី 12*, Science & Social Science Tracks, 2019-2020) in `sources/ocr/math/mock exam and old paper moeys/`, bringing all 12 files (`13` `.md` files including `STATUS.md`) to **100% OCR Written and 100% OCR Audited**:
+- **Front Matter (`p001`–`p006`)**: `00-front-matter.md` (cover, preface `អារម្ភកថា`, compiler list fixing coordinator #2 to `ព្លឿន សុព្លឿត` during blind audit, 2-page TOC `មាតិកា`, and Science divider).
+- **Part 1.1 Science Track Past Exams 2019–2014 (`p007`–`p039`)**: `part1-1-science-2019-2018.md`, `part1-1-science-2017-2016.md`, `part1-1-science-2015-2014s1.md`, and `part1-1-science-2014s2.md` (two-column answer keys in left-before-right order, variation tables, Khmer curve descriptions, and inline notes for printed book typos; fixed `ប៊ូល 3`/`ឃ្លី 3` and trailing colon during blind audit).
+- **Part 1.2 Science Track Mock Exams 01–06 (`p040`–`p071`)**: `part1-2-science-mock1-2.md`, `part1-2-science-mock3-4.md`, and `part1-2-science-mock5-6.md` (6 mock exams and solutions, fixing `(O, \vec{i}, \vec{j}, \vec{k})`, Khmer phrasing, standalone `$$` delimiters, and inline erratum notes during blind audits).
+- **Part 2.1 Social Science Track Past Exams 2019–2014 (`p072`–`p095`)**: `part2-1-social-2019-2017.md` (with Social Track divider `p072.png`) and `part2-1-social-2016-2014.md` (2019–2014 exams and keys, fixing `ធុង`, x-intercept/branch descriptions, `p073.png` false note removal, and missing denominator `9` note on `p095.png` during blind audits).
+- **Part 2.2 Social Science Track Mock Exams 01–06 (`p096`–`p113`)**: `part2-2-social-mock1-3.md` and `part2-2-social-mock4-6.md` (6 mock exams and keys, refining graph descriptions on `p100.png` and `p107.png` and adding printed-typo note for `$(\pm c, 0)$` on `p106.png` during blind audits).
+- **KruAI RAG Status**: KruAI RAG: NO (OCR only). No new RAG chunks added to `server/textbook-search.ts`, and no quizzes/flashcards created.
+- **Verification**: Verified with `node scripts/ocr-check.mjs "sources/ocr/math/mock exam and old paper moeys"`, `npm run check:digits`, `npm run check:content`, `npx oxlint`, `npx tsc -b`, and `npm test`.
+
+
 ## 28 Nov 2026: History Past Exams & Mock Exams (MoEYS 2014–2020) Batches 0 to 21 (100% Complete, OCR & Audit)
 
 Commit: Pending. **No database step needed.**
@@ -94,6 +108,14 @@ Completed OCR digitization and strict page-by-page blind visual auditing for all
 - **KruAI RAG Status**: KruAI RAG: NO (OCR only). No new RAG chunks added to `server/textbook-search.ts`, and no quizzes/flashcards created.
 - **Verification**: Verified with `node scripts/ocr-check.mjs "sources/ocr/math/ចំនួនកុំផ្លិច"`, `npm run check:digits`, `npm run check:content`, `npx oxlint`, `npx tsc -b`, and `npm test`.
 
+
+## 03 Dec 2026: 2022-2023 Bac II Science Exam Papers (`2022-2023.pdf`): Batches 1 to 2 (OCR & Audit Progress)
+
+Digitized and blind-audited `2022-2023.pdf` batches 1 and 2 into `sources/ocr/2022-2023/`, and created `sources/ocr/2022-2023/STATUS.md` covering all 55 pages across 16 sections (`KruAI RAG: NO (OCR only)` for all sections; zero new RAG chunks added per OCR-only scope).
+
+- **Completed so far:**
+  - Batch 1 (`p01` to `p04`): Preface, TOC & 2022 Khmer Literature (`01-front-and-2022-khmer.md`). **KruAI RAG: NO (OCR only)**. Verified `ocr-check.mjs` and `check:digits` clean.
+  - Batch 2 (`p05` to `p11`): 2022 Mathematics (`02-2022-mathematics.md`, problems + solutions `I.` to `VII.`, parabola graph, sign/variation/value tables and `(P)`/`(C)` curve description). **KruAI RAG: NO (OCR only)**. Verified `ocr-check.mjs` and `check:digits` clean.
 
 ## 30 Nov 2026: 2021 Bac II Science Exam Papers (`2021.pdf`): Batches 1 to 8 (100% Complete, OCR & Audit)
 
