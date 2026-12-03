@@ -16,6 +16,18 @@ Each entry lists the commit it landed in, so you can match it to a version of th
 > record of the order things happened, not as something you can look up.
 
 
+## 03 Dec 2026: Math 14 Prep Papers (TexBook-School / ហ៊ឹង វុទ្ធី) Batches 0 to 14 (100% Complete, OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 127 PDF pages (`p001.png`–`p127.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing for `sources/textbooks/math/mock exam and old paper.pdf` (TexBook-School · ហ៊ឹង វុទ្ធី · *14 វិញ្ញាសាត្រៀមបាក់ឌុប គណិតវិទ្យា (វិទ្យាសាស្ត្រ)*, Bac II 2015–2023 + 6 Mock Exams) in `sources/ocr/math/mock exam and old paper/`, bringing all 15 files (`16` `.md` files including `STATUS.md`) to **100% OCR Written and 100% OCR Audited**:
+- **Front Matter (`p001`–`p004`)**: `00-front-matter.md` (TexBook-School cover with 16/01/23 teacher signature, blank `p002.png` & `p004.png`, and 14-item TOC `មាតិកា`).
+- **Papers 1–8 Bac II Science Past Exams 2015–2023 (`p005`–`p074`)**: `paper01-bac2-2015.md` through `paper08-bac2-2023.md` (full problems, step-by-step solutions, variation/value tables, graph descriptions, blank divider/spacer pages, and inline notes for printed book typos; blind audits fixed standalone `$$` delimiters, `។` punctuation, `ស្តង់ដា` spelling, variation-table column alignment, and graph x-intercept approximation).
+- **Papers 9–14 Mock Exams 1–6 (`p075`–`p127`)**: `paper09-mock1.md` through `paper14-mock6.md` (6 full mock exams and solutions with graph descriptions, variation tables, and printed-typo notes; blind audits added determinant typo note in Paper 10, fixed `៖` colon in Paper 12, expanded standalone `$$` lines in Paper 13, and corrected curve direction and unit spellings in Paper 14).
+- **KruAI RAG Status**: KruAI RAG: NO (OCR only). No new RAG chunks added to `server/textbook-search.ts`, and no quizzes/flashcards created.
+- **Verification**: Verified with `node scripts/ocr-check.mjs "sources/ocr/math/mock exam and old paper"`, `npm run check:digits`, `npm run check:content`, `npx oxlint`, `npx tsc -b`, and `npm test`.
+
+
 ## 03 Dec 2026: Math Past Exams & Mock Exams (MoEYS 2019-2020) Batches 0 to 11 (100% Complete, OCR & Audit)
 
 Commit: Pending. **No database step needed.**
