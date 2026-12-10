@@ -16,6 +16,17 @@ Each entry lists the commit it landed in, so you can match it to a version of th
 > record of the order things happened, not as something you can look up.
 
 
+## 10 Dec 2026: Khmer Essay Writing (តែងសេចក្ដី) Batches 1 to 2 (100% Complete, OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 14 PDF pages (`p01.png`–`p14.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing for `sources/textbooks/Khmer/តែងសេចក្ដី.pdf` (*តែងសេចក្ដី*, taught by កង សំនាង) in `sources/ocr/តែងសេចក្ដី/`, bringing all 2 batches (`3` `.md` files including `STATUS.md`) to **100% OCR Written and 100% OCR Audited**:
+- **Batch 1 (`p01`–`p07`)**: `01-title-prompt-intro-and-body-part1.md` (title slide, essay prompt on Khmer literature as a mirror of peacebuilding, `1.សេចក្ដីផ្ដើម`, `2.តួសេចក្ដី` diagram, `ក.លក្ខណៈនៃអក្សរសិល្ប៍ខេមរនិយម`, `ខ.រូបភាពនៃការកសាងសន្តិភាព`, and `គ.លទ្ធផលនៃការកសាងសន្តិភាព`).
+- **Batch 2 (`p08`–`p14`)**: `02-body-part2-conclusion-and-connectors.md` (`ឃ.អំណះអំណាងនៅក្នុងអក្សរសិល្ប៍ខ្មែរ` covering *រឿងតេជោយ៉ត*, *រឿងព្រះអាទិត្យថ្មីរះលើផែនដីចាស់*, *រឿងធនញ្ជ័យ*, and *រឿងអាខ្វាក់អាខ្វិន*, `សរុបមតិ`, `3.សេចក្ដីបញ្ចប់`, `តោះចាប់ផ្ដើមសរសេរជាសេចក្ដីអធិប្បាយ`, `សំនួនភ្ជាប់សេចក្ដី`, and `សូមអរគុណ`; blind audit fixed canonical Khmer subscript ordering in `សង្គ្រាម`, `បង្ក្រាប`, `រដ្ឋមន្ត្រី`, `មន្ត្រី`, and `្ដ` in `សេចក្ដី`).
+- **KruAI RAG Status**: `NO (OCR only)` across all 2 batches. No new RAG chunks added to `server/textbook-search.ts`, and no quizzes/flashcards created.
+- **Verification**: Verified with `node scripts/ocr-check.mjs "sources/ocr/តែងសេចក្ដី"`, `npm run check:digits`, and `npm run check:content`.
+
+
 ## 03 Dec 2026: Math 14 Prep Papers (TexBook-School / ហ៊ឹង វុទ្ធី) Batches 0 to 14 (100% Complete, OCR & Audit)
 
 Commit: Pending. **No database step needed.**
