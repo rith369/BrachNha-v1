@@ -16,6 +16,26 @@ Each entry lists the commit it landed in, so you can match it to a version of th
 > record of the order things happened, not as something you can look up.
 
 
+## 10 Dec 2026: Math 20 Prep Papers (TexBook-School / សិស្សរៀន Latex · Mock Exam 1) Batches 0 to 20 (100% Complete, OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 185 PDF pages (`p001.png`–`p185.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing for `sources/textbooks/math/mock exam 1.pdf` (TexBook-School · Compiled by LaTeX Students · លោកគ្រូ ហ៊ឹង វុទ្ធី · *វិញ្ញាសាត្រៀមបាក់ឌុប គណិតវិទ្យា (វិទ្យាសាស្ត្រ)*, 20 Papers) in `sources/ocr/math/mock exam 1/`, bringing all 21 batches (`22` `.md` files including `STATUS.md`) to **100% OCR Written and 100% OCR Audited**:
+- **Front Matter (`p001`–`p004`)**: `00-front-matter.md` (TexBook-School cover, blank `p002.png` & `p004.png`, and 20-paper TOC `មាតិកា`, fixing TOC authors #10–#13 to `អ៊ូច ប៊ុនថន`, `អ៊ី ចាន់ធា`, `ម៉ី ចន្ទ័មករា`, `ជិក ជី` during blind audit).
+- **Papers 1–6 ហ៊ឹង វុទ្ធី (`p005`–`p056`)**: `paper01-hung-vuthy-1.md` through `paper06-hung-vuthy-6.md` (6 full mock papers, solutions, variation/value tables, graph descriptions, blank spacer pages, and inline erratum notes; blind audits fixed standalone `$$` delimiters and Khmer colons `៖`).
+- **Papers 7–8 Bac II 2021–2022 (`p057`–`p072`)**: `paper07-bac2-2021.md` and `paper08-bac2-2022.md` (past papers, solutions, variation tables, and graph descriptions; expanded 18 single-line `$$...$$` blocks in Paper 8 during blind audit).
+- **Papers 9–20 Contributed Mock Papers (`p073`–`p185`)**: `paper09-saren-sothea.md` through `paper20-sokleap.md` (12 full prep papers by student/teacher authors, solutions, variation/sign tables, graph descriptions, and printed-typo notes; blind audits fixed `ថេរភាព` in Paper 9, `អាស៊ីមតូត` in Paper 12, `។` in Paper 13, `។` in Paper 14, completing-the-square note in Paper 16, `\frac{3}{4x^2}` & U-curve note in Paper 18, standalone `$$` blocks in Paper 19, and `៖` & left-branch dip description in Paper 20).
+- **KruAI RAG Status**: KruAI RAG: NO (OCR only). No new RAG chunks added to `server/textbook-search.ts`, and no quizzes/flashcards created.
+- **Verification**: Verified with `node scripts/ocr-check.mjs "sources/ocr/math/mock exam 1"`, `npm run check:digits`, `npm run check:content`, `npx oxlint`, `npx tsc -b`, and `npm test`.
+
+
+## 10 Dec 2026: Math Summary Front Matter & Status Completion (MoEYS 2014-2015, 96/96 Pages Covered)
+
+Commit: Pending. **No database step needed.**
+
+Completed verbatim OCR digitization and strict page-by-page blind visual auditing for the remaining 5 front-matter pages (`p01.png`–`p05.png`: cover, preface `អារម្ភកថា`, exam-solving guide `វិធីសាស្ត្រសម្រាប់ដោះស្រាយវិញ្ញាសាគណិតវិទ្យា`, and 2-page TOC `បញ្ជីអត្ថបទ`) of `sources/textbooks/math/Math summary.pdf` in `sources/ocr/math/Math summary/00-front-matter.md`, alongside [STATUS.md](sources/ocr/math/Math%20summary/STATUS.md) tracking all 96/96 PDF pages (`chapter1-limits.md` through `chapter9-vectors-in-space.md` already indexed in `server/textbook-search.ts` under `tb:math:*`). Verified with `node scripts/ocr-check.mjs "sources/ocr/math/Math summary"`, `npm run check:digits`, `npm run check:content`, `npx oxlint`, `npx tsc -b`, and `npm test`.
+
+
 ## 10 Dec 2026: Khmer Essay Writing (តែងសេចក្ដី) Batches 1 to 2 (100% Complete, OCR & Audit)
 
 Commit: Pending. **No database step needed.**
