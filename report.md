@@ -16,6 +16,21 @@ Each entry lists the commit it landed in, so you can match it to a version of th
 > record of the order things happened, not as something you can look up.
 
 
+## 10 Dec 2026: Grade 12 Physics Thermodynamics & Waves (Kong Synin, Physics_ទែម៉ូឌីណាមិច_និងរលក_គង់_ស៊ីនីន.pdf): Batches 1 to 44 (100% Complete, OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 321 PDF pages (`p001.png` to `p321.png`) and completed verbatim OCR transcription and strict page-by-page blind visual auditing for `sources/textbooks/physics/Physics_ទែម៉ូឌីណាមិច_និងរលក_គង់_ស៊ីនីន.pdf` (by Kong Synin, Preah Sisowath High School, *ទែម៉ូឌីណាមិច និងរលក*) in `sources/ocr/physics/Physics_ទែម៉ូឌីណាមិច_និងរលក_គង់_ស៊ីនីន/`, bringing all 44 batches (`45` `.md` files including `STATUS.md`) to **100% OCR Written and 100% OCR Audited**:
+- **Front Matter (`p001` to `p008`)**: `00-front-matter.md` (cover, blank page 2, preface, review committee, acknowledgments, and full 3-page Table of Contents; blind audit fixed `ឆន គឹមឈេន` and `រលក` x2).
+- **Chapter 1 Lesson 1: Kinetic Theory of Gases (`p009` to `p050`)**: `ch1-l1-theory-part1.md` to `part2.md`, `ch1-l1-exercises-part1.md` to `part3.md`, and `ch1-l1-qcm-and-short.md` (theory, 16 full worked exercises, 15 QCM items, 24 short exercises; blind audit fixed `ពំនោល` on `p042.png`).
+- **Chapter 1 Lesson 2: First Law of Thermodynamics (`p051` to `p161`)**: `ch1-l2-theory-part1.md` to `part3.md`, `ch1-l2-exercises-part1.md` to `part9.md`, and `ch1-l2-qcm-and-short-part1.md` to `part3.md` (theory, 47 worked exercises, 15 QCM items, 36 short exercises, and $P\text{-}V$ cycle diagrams; blind audits fixed vector/math formatting, `ដោគ្មាន`, 6 occurrences of `បណ្ណែន`, header `វិទ្យាសាស្ត្រ` x6, `អេតាណុល`, `p150.png` arrow direction, and `ផ្អែក`).
+- **Chapter 1 Lesson 3: Heat Engines (`p162` to `p224`)**: `ch1-l3-theory-part1.md` to `part2.md`, `ch1-l3-exercises-part1.md` to `part5.md`, and `ch1-l3-qcm-and-short-part1.md` to `part2.md` (Carnot/Otto/Diesel cycles, 30 worked exercises, 15 QCM items, 30 short exercises; blind audits fixed `កំហាតថាមពលច្រើន`, trailing colon on `p186.png`, and verbatim `អគ្គិសអគ្គិសនី` on `p209.png` & `p211.png`).
+- **Chapter 2 Lesson 1: Waves, Superposition & Standing Waves (`p225` to `p296`)**: `ch2-l1-theory-part1.md` to `part2.md`, `ch2-l1-exercises-part1.md` to `part6.md`, and `ch2-l1-qcm-and-short-part1.md` to `part2.md` (theory, 30 worked exercises, 14 QCM items, 24+ short exercises; blind audits fixed `(ផ្ទៀងផ្ទាត់)`, `ទៅ` on `p264.png`, 4 occurrences of `ជញ្ជ្រាំ`, and `#12` wave graph description on `p293.png`).
+- **Answers & References (`p297` to `p321`)**: `answers-and-references-part1.md` to `part3.md` (QCM answer key table, short-answer tables for all 4 lessons, and 7 reference entries; blind audits confirmed `0` discrepancies across all 25 pages).
+- **KruAI RAG Status**: KruAI RAG: NO (OCR only). No new RAG chunks added to `server/textbook-search.ts`.
+- **Verification**: `node scripts/ocr-check.mjs "sources/ocr/physics/Physics_ទែម៉ូឌីណាមិច_និងរលក_គង់_ស៊ីនីន"` (`45 pages checked, 0 to look at by hand.`), `npm run check:digits`, `npx oxlint`, and `npx tsc -b`.
+
+
 ## 10 Dec 2026: Math 20 Prep Papers (TexBook-School / សិស្សរៀន Latex · Mock Exam 1) Batches 0 to 20 (100% Complete, OCR & Audit)
 
 Commit: Pending. **No database step needed.**
