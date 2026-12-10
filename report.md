@@ -62,6 +62,19 @@ Rendered all 14 PDF pages (`p01.png`–`p14.png`) and completed verbatim OCR dig
 - **Verification**: Verified with `node scripts/ocr-check.mjs "sources/ocr/តែងសេចក្ដី"`, `npm run check:digits`, and `npm run check:content`.
 
 
+## 10 Dec 2026: English 12 Tenses Grammar (វេយ្យាករណ៍អង់គ្លេសកាលទាំង១២) Batches 0 to 12 (100% Complete, OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 49 PDF pages (`p01.png`–`p49.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing for `sources/textbooks/English/វេយ្យាករណ៍អង់គ្លេសកាលទាំង១២_12_Tenses_of_English_Grammar.pdf` (*វេយ្យាករណ៍អង់គ្លេស / English Grammar · កាលទាំង 12 / 12 Tenses*) in `sources/ocr/English/វេយ្យាករណ៍អង់គ្លេសកាលទាំង១២_12_Tenses_of_English_Grammar/`, bringing all 13 units (`14` `.md` files including `STATUS.md`) to **100% OCR Written and 100% OCR Audited**:
+- **Front Matter (`p01`–`p06`)**: `00-front-matter.md` (cover, blank pages `p02`/`p04`/`p06`, preface `អារម្ភកថា`, and 12-tense `Content` table).
+- **Present Tenses (`p07`–`p23`)**: `tense01-present-simple.md` through `tense04-present-perfect-continuous.md` (Present Simple, Present Continuous, Present Perfect, Present Perfect Continuous, including spelling rules, examples, passive forms, and KaTeX `$V_3$`/`$V_{ing}$` notation; blind audits fixed `មានស្រះមួយ` → `មានស្រៈមួយ` in `tense02` and `ញាំ` → `ញ៉ាំ` in `tense03`).
+- **Past Tenses (`p24`–`p37`)**: `tense05-past-simple.md` through `tense08-past-perfect-continuous.md` (Past Simple, Past Continuous, Past Perfect, Past Perfect Continuous, preserving printed source quirks verbatim; blind audit fixed missing `រ` in `បរិបូរណ៍` in `tense08`).
+- **Future Tenses & Closing (`p38`–`p49`)**: `tense09-simple-future.md` through `tense12-future-perfect-continuous-and-back.md` (Simple Future, Future Continuous, Future Perfect, Future Perfect Continuous, blank `p48.png`, and closing apology note `p49.png`).
+- **KruAI RAG Status**: `KruAI RAG: NO (OCR only)` across all 13 units (checked `server/textbook-search.ts`: zero English RAG chunks exist). No new RAG chunks, quizzes, or flashcards were created.
+- **Verification**: Verified with `node scripts/ocr-check.mjs "sources/ocr/English/វេយ្យាករណ៍អង់គ្លេសកាលទាំង១២_12_Tenses_of_English_Grammar"` (`14 pages checked, 0 to look at by hand.`) and `npm run check:digits`.
+
+
 ## 10 Dec 2026: English Bac II Past Exams & Sample Essays (2007-2021) Batches 0 to 23 (100% Complete, OCR & Audit)
 
 Commit: Pending. **No database step needed.**
