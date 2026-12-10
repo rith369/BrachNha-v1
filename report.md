@@ -27,6 +27,19 @@ Rendered all 14 PDF pages (`p01.png`–`p14.png`) and completed verbatim OCR dig
 - **Verification**: Verified with `node scripts/ocr-check.mjs "sources/ocr/តែងសេចក្ដី"`, `npm run check:digits`, and `npm run check:content`.
 
 
+## 10 Dec 2026: English Bac II Past Exams & Sample Essays (2007-2021) Batches 0 to 23 (100% Complete, OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 80 PDF pages (`p01.png`–`p80.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing for `sources/textbooks/English/វិញ្ញាសាអង់គ្លេស_ប្រឡងបាក់ឌុប.pdf` (*វិញ្ញាសាភាសាអង់គ្លេស ធ្លាប់ចេញប្រឡងបាក់ឌុប · English National Exam For Grade 12, 2007-2021*, compiled by លោកគ្រូ អ៊ឹម/គឹម សិរីរដ្ឋ & លោកគ្រូ ណាំ ពិសិដ្ឋ) in `sources/ocr/English/វិញ្ញាសាអង់គ្លេស_ប្រឡងបាក់ឌុប/`, bringing all 24 units (`25` `.md` files including `STATUS.md`) to **100% OCR Written and 100% OCR Audited**:
+- **Front Matter (`p01`)**: `00-front-matter.md` (cover page `2007-2021`).
+- **2007-2012 Exams (`p02`–`p44`)**: `exam01-2007-sem2.md` through `exam12-2012-bac2.md` (12 Grade 12 Semester 1/2 and Bac II exams with full answer sheets and sample essays; blind audits removed a duplicate `a.` prefix in `exam02` and fixed the Khmer footer name `គឹម សិរីរ័ត្ន` in `exam10`).
+- **2013-2019 Exams (`p45`–`p70`)**: `exam13-2013-sem2.md` through `exam21-2019-bac2.md` (9 Semester 2 and Bac II exams including 2014 1st/2nd sittings and 2016-2019 Science track papers with answer sheets and sample essays; blind audits fixed the Khmer footer name in `exam13`, aligned the 6-column reading word-box table in `exam15`, and corrected the 2015 exam date from `24` to `04 សីហា 2015` in `exam17`).
+- **2020 Notice, 2021 Bac II & Additional Essays (`p71`–`p80`)**: `exam22-2020-notice-and-2021-bac2.md` (2020 COVID-19 auto-pass notice and 27 Dec 2021 Bac II Science exam, key, and sample essay) and `additional-essays.md` (divider `p75.png` plus 5 additional sample essays `p76.png`–`p80.png`, fixing the Khmer footer name `គឹម សិរីរដ្ឋ` during blind audit).
+- **KruAI RAG Status**: `KruAI RAG: NO (OCR only)` across all 24 units (checked `server/textbook-search.ts`: zero English RAG chunks exist). No new RAG chunks, quizzes, or flashcards were created.
+- **Verification**: Verified with `node scripts/ocr-check.mjs "sources/ocr/English/វិញ្ញាសាអង់គ្លេស_ប្រឡងបាក់ឌុប"` (`25 pages checked, 0 to look at by hand.`) and `npm run check:digits`.
+
+
 ## 03 Dec 2026: Math 14 Prep Papers (TexBook-School / ហ៊ឹង វុទ្ធី) Batches 0 to 14 (100% Complete, OCR & Audit)
 
 Commit: Pending. **No database step needed.**
