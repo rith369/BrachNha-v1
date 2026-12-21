@@ -16,6 +16,16 @@ Each entry lists the commit it landed in, so you can match it to a version of th
 > record of the order things happened, not as something you can look up.
 
 
+## 21 Dec 2026: English 66 Grammar & Vocabulary (100% Complete, OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 8 PDF pages (`p1.png`–`p8.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing for `sources/textbooks/English/66 Grammar & Vocabulary.pdf` (66 multiple-choice English Grammar & Vocabulary questions with yellow-highlighted answer keys) in `sources/ocr/English/66 Grammar & Vocabulary/`, bringing the single unit (`2` `.md` files including `STATUS.md`) to **100% OCR Written and 100% OCR Audited**:
+- **Questions 1–66 (`p1`–`p8`)**: `66-grammar-and-vocabulary.md` (all 66 stems, all 264 options, all 66 yellow-highlighted answers marked in bold with `✓ (highlighted)`, plus a verified compact Answer Key table at the end). Printed bare-dash options (`—`) are transcribed as `(no word / blank)` to avoid em dashes, and printed source quirks (`Английский язык` Cyrillic title on `p1.png`, Q9b `Whovever`, Q42 `burned by mouth`, Q54a `ceremony` highlight, Q65c blank highlight, missing periods on Q5/Q54) are preserved verbatim.
+- **KruAI RAG Status**: `KruAI RAG: NO (OCR only)` (checked `server/textbook-search.ts`: zero English RAG chunks exist). No new RAG chunks, quizzes, or flashcards were created.
+- **Verification**: `npm run check:digits` passed (`✓ no Khmer numerals in 363 files — digits are Latin`). `node scripts/ocr-check.mjs "sources/ocr/English/66 Grammar & Vocabulary"` only flags expected source-document characteristics (`Cyrillic text: Английский язык` printed on `p1.png`, and `no Khmer at all` because the PDF is English-only).
+
+
 ## 10 Dec 2026: Grade 12 Physics Thermodynamics & Waves (Kong Synin, Physics_ទែម៉ូឌីណាមិច_និងរលក_គង់_ស៊ីនីន.pdf): Batches 1 to 44 (100% Complete, OCR & Audit)
 
 Commit: Pending. **No database step needed.**
