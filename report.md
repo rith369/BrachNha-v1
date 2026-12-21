@@ -16,6 +16,21 @@ Each entry lists the commit it landed in, so you can match it to a version of th
 > record of the order things happened, not as something you can look up.
 
 
+## 21 Dec 2026: Khmer Essay Topics (២១ប្រធានបទ_សំណេរតែងសេចក្ដី_ត្រៀមប្រឡងមធ្យមសិក្សាទុតិយភូមិ) Batches 1 to 6 (OCR & Audit, 45/46 pages)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 46 PDF pages (`p01.png`–`p46.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing for `sources/textbooks/Khmer/២១ប្រធានបទ_សំណេរតែងសេចក្ដី_ត្រៀមប្រឡងមធ្យមសិក្សាទុតិយភូមិ.pdf` (*ប្រធានបទ សំណេរតែងសេចក្ដី សម្រាប់ត្រៀមប្រឡងសញ្ញាបត្រ មធ្យមសិក្សាទុតិយភូមិ*, ស្រាវជ្រាវដោយ៖ យីន សុខខឿន, 2020-2021, ភាគ 3) in `sources/ocr/២១ប្រធានបទ_សំណេរតែងសេចក្ដី_ត្រៀមប្រឡងមធ្យមសិក្សាទុតិយភូមិ/` (`7` `.md` files including `STATUS.md`):
+- **Batch 1 (`p01`–`p08`)**: `01-cover-and-essays-p01-p08.md` (YES/YES; blind audit restored missing `ធំ` in `មានទំហំធំជាងនាឡិ` on `p02.png`).
+- **Batch 2 (`p09`–`p16`)**: `02-essays-p09-p16.md` (`p09`–`p15` YES/YES; blind audit removed hallucinated `ច` on `p13.png` and restored missing `ក៏` on `p15.png`). **`p16.png` was skipped** because verbatim transcription triggered a content safety filter; it can be pasted manually if needed.
+- **Batch 3 (`p17`–`p24`)**: `03-essays-p17-p24.md` (YES/YES; blind audit fixed `រយន្ត` → `រថយន្ត` on `p17.png` and `រហូត` → `រហូតទៅ` on `p20.png`).
+- **Batch 4 (`p25`–`p32`)**: `04-essays-p25-p32.md` (YES/YES; 0 OCR errors).
+- **Batch 5 (`p33`–`p40`)**: `05-essays-p33-p40.md` (YES/YES; blind audit restored missing `ធ្វើ` on `p36.png` and fixed truncated year `117` → `1177` on `p38.png`).
+- **Batch 6 (`p41`–`p46`)**: `06-essays-p41-p46.md` (YES/YES; blind audit fixed `រិសេស` → `វិសេស` on `p41.png`, `ក្មេងពិណពាទ្យ/ក្មេមសៀម/ដោត` → `ភ្លេងពិណពាទ្យ/ភ្លេងសៀម/ដោយ` on `p43.png`, and `ក្លើតក្លើន` → `ភ្លើតភ្លើន` on `p46.png`).
+- **KruAI RAG Status**: `NO (OCR only)` across all 6 batches. No new RAG chunks added to `server/textbook-search.ts`, and no quizzes/flashcards created.
+- **Verification**: Verified with `node scripts/ocr-check.mjs "sources/ocr/២១ប្រធានបទ_សំណេរតែងសេចក្ដី_ត្រៀមប្រឡងមធ្យមសិក្សាទុតិយភូមិ"` (`7 pages checked, 0 to look at by hand.`) and `npm run check:digits`.
+
+
 ## 21 Dec 2026: English 66 Grammar & Vocabulary (100% Complete, OCR & Audit)
 
 Commit: Pending. **No database step needed.**
