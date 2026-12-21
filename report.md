@@ -16,6 +16,22 @@ Each entry lists the commit it landed in, so you can match it to a version of th
 > record of the order things happened, not as something you can look up.
 
 
+## 21 Dec 2026: Physics Electricity & Magnetism, Kong Synin (Physics_អគ្គិសនី_និងម៉ាញេទិច_គង់_ស៊ីនីន.pdf, 100% Complete, OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 316 PDF pages (`p001.png`–`p316.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing for `sources/textbooks/physics/Physics_អគ្គិសនី_និងម៉ាញេទិច_គង់_ស៊ីនីន.pdf` (*រូបវិទ្យា ថ្នាក់ទី12: អគ្គិសនី និងម៉ាញេទិច*, វិទ្យាល័យព្រះស៊ីសុវត្ថិ (NGS), រៀបរៀងដោយលោកគ្រូ គង់ ស៊ីនីន) in `sources/ocr/physics/Physics_អគ្គិសនី_និងម៉ាញេទិច_គង់_ស៊ីនីន/` (`46` lesson/section `.md` files + `STATUS.md`):
+- **Front Matter (`p001`–`p008`)**: `00-front-matter.md` (YES/YES).
+- **Lesson 1 (`p009`–`p098`, 13 batches)**: Theory (5 parts), QCM, and Exercises & Solutions (7 parts), all YES/YES.
+- **Lesson 2 (`p099`–`p172`, 11 batches)**: Theory (3 parts), QCM, and Exercises & Solutions (7 parts), all YES/YES.
+- **Lesson 3 (`p173`–`p239`, 9 batches)**: Theory (3 parts) and Exercises & Solutions (6 parts), all YES/YES.
+- **Lesson 4 (`p240`–`p313`, 11 batches)**: Theory (4 parts), QCM, and Exercises & Solutions (6 parts), all YES/YES.
+- **Answer Key & References (`p314`–`p316`, 1 batch)**: `answers-and-references.md` (YES/YES, all 38 answer key rows across 4 lessons and 7 references verified cell-by-cell).
+- **KruAI RAG Status**: `NO (OCR only)` across all 46 batches. No new RAG chunks added to `server/textbook-search.ts`, and no quizzes/flashcards created.
+- **Audit Highlights**: Fixed Khmer spelling/subscript errors (`ស្ពៀវង់`, `បូប៊ីន`, `ស្ប៉ិច`, `វ៉ិចទ័រ`, `រុំ`, `ផ្គួប`, `ផ្តេក`, `រមៀល`, `ប្រេកង់មុំ`, `កុងដង់សាទ័រ`, `អំព្លីទុត`, `ស្តុកវ៉ុលទ័រ`, `ស៊ូរ៉ុលទ័រ`, `គេ្យឆុក`/`គៀឆុក`, `អាំប៉េដង់`), moved escaped `\$` outside inline KaTeX delimiters in `l4-exercises-part5.md`, kept `$$...$$` display math standalone, and preserved printed textbook typos verbatim.
+- **Verification**: `node scripts/ocr-check.mjs "sources/ocr/physics/Physics_អគ្គិសនី_និងម៉ាញេទិច_គង់_ស៊ីនីន"` (`47 pages checked, 0 to look at by hand.`), `npm run check:digits`, `npx oxlint`, and `npx tsc -b`.
+
+
 ## 21 Dec 2026: Khmer Essay Topics (២១ប្រធានបទ_សំណេរតែងសេចក្ដី_ត្រៀមប្រឡងមធ្យមសិក្សាទុតិយភូមិ) Batches 1 to 6 (OCR & Audit, 45/46 pages)
 
 Commit: Pending. **No database step needed.**
