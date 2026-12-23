@@ -58,6 +58,17 @@ Rendered all 46 PDF pages (`p01.png`–`p46.png`) and completed verbatim OCR dig
 - **Verification**: Verified with `node scripts/ocr-check.mjs "sources/ocr/២១ប្រធានបទ_សំណេរតែងសេចក្ដី_ត្រៀមប្រឡងមធ្យមសិក្សាទុតិយភូមិ"` (`7 pages checked, 0 to look at by hand.`) and `npm run check:digits`.
 
 
+## 23 Dec 2026: English Vocabulary Test (25 Tests, 1,000 MCQs & Answer Keys — 100% Complete, OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 27 PDF pages (`p01.png`–`p27.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing for `sources/textbooks/English/Vocabulary Test.pdf` (*Book 2 Part D: 25 Vocabulary Tests of 40 MCQs each + Answer Keys*, book pages 303–327 & 427–428) in `sources/ocr/English/Vocabulary Test/`, bringing all 6 units (`7` `.md` files including `STATUS.md`) to **100% OCR Written and 100% OCR Audited**:
+- **Tests 1–25 (`p01`–`p25`)**: `tests-01-05.md` through `tests-21-25.md` (1,000 vocabulary MCQs with 5 options `A)`–`E)` each; blind audits confirmed zero OCR errors across all 25 test pages and flagged printed source-book typos for future content import review).
+- **Answer Keys (`p26`–`p27`)**: `answers.md` (all 1,000 answer keys for Tests 1–25 verified cell-by-cell with zero mismatches).
+- **KruAI RAG Status**: `KruAI RAG: NO (OCR only)` across all 6 units (checked `server/textbook-search.ts`: zero English RAG chunks exist). No new RAG chunks, quizzes, or flashcards were created.
+- **Verification**: `npm run check:digits` passed (`✓ no Khmer numerals in 363 files — digits are Latin`). `node scripts/ocr-check.mjs "sources/ocr/English/Vocabulary Test"` only flags `no Khmer at all` because the PDF is English-only.
+
+
 ## 23 Dec 2026: English Grammar & Vocabulary For Exam (100% Complete, OCR & Audit)
 
 Commit: Pending. **No database step needed.**
