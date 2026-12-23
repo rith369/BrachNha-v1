@@ -16,6 +16,17 @@ Each entry lists the commit it landed in, so you can match it to a version of th
 > record of the order things happened, not as something you can look up.
 
 
+## 23 Dec 2026: 80/20 Soft Neobrutalism UI Redesign
+
+Commit: Pending. **No database step needed.**
+
+Redesigned the application interface around an **80% Clean Modern UI / 20% Soft Neobrutalism** balance while keeping the entire existing light and dark colour palette unchanged:
+- **Cleaner cards, borders, and shadows**: Replaced universal 2px solid black outlines and 4px hard block shadows on every card and divider with subtle 1px hairlines, comfortable rounded corners, and soft ambient elevation for ordinary cards, charts, and lists.
+- **Strategic Soft Neobrutalist accents**: Reserved crisp bold borders and subtle 2px–3px offset shadows for featured elements and active states, including the Home countdown hero, active sidebar and bottom-navigation tabs, active segmented controls, featured Mock Exam and Bac II Simulation cards, page title badges, the #1 leaderboard podium and your own ranking row, selected/graded quiz options, and primary action buttons.
+- **Dashboard layout, navigation, and typography**: Grouped Home's recommended lessons into a unified list card matching Today's Missions beside it, refined the 4-column stat strip with soft tinted icon badges, tightened sidebar vertical rhythm so all destinations fit cleanly on laptop screens with compact segmented Theme and Language switchers, and softened subtitles, metadata, and descriptions so important headings and numbers stand out.
+- **What to re-test**: Browse Home, Study, Practice, Mock Exam, Progress, Grade Prediction, Leaderboard, Streak, Roadmap, and Profile in both Light and Dark themes on mobile and desktop.
+
+
 ## 21 Dec 2026: Physics Electricity & Magnetism, Kong Synin (Physics_អគ្គិសនី_និងម៉ាញេទិច_គង់_ស៊ីនីន.pdf, 100% Complete, OCR & Audit)
 
 Commit: Pending. **No database step needed.**
@@ -45,6 +56,16 @@ Rendered all 46 PDF pages (`p01.png`–`p46.png`) and completed verbatim OCR dig
 - **Batch 6 (`p41`–`p46`)**: `06-essays-p41-p46.md` (YES/YES; blind audit fixed `រិសេស` → `វិសេស` on `p41.png`, `ក្មេងពិណពាទ្យ/ក្មេមសៀម/ដោត` → `ភ្លេងពិណពាទ្យ/ភ្លេងសៀម/ដោយ` on `p43.png`, and `ក្លើតក្លើន` → `ភ្លើតភ្លើន` on `p46.png`).
 - **KruAI RAG Status**: `NO (OCR only)` across all 6 batches. No new RAG chunks added to `server/textbook-search.ts`, and no quizzes/flashcards created.
 - **Verification**: Verified with `node scripts/ocr-check.mjs "sources/ocr/២១ប្រធានបទ_សំណេរតែងសេចក្ដី_ត្រៀមប្រឡងមធ្យមសិក្សាទុតិយភូមិ"` (`7 pages checked, 0 to look at by hand.`) and `npm run check:digits`.
+
+
+## 23 Dec 2026: English Grammar & Vocabulary For Exam (100% Complete, OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered both PDF pages (`p1.png`–`p2.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing for `sources/textbooks/English/Grammar & Vocabulary For Exam.pdf` (*ENTRANCE EXAM IN ENGLISH FOR DOCTORAL STUDIES: sample test*) in `sources/ocr/English/Grammar & Vocabulary For Exam/`, bringing the single unit (`2` `.md` files including `STATUS.md`) to **100% OCR Written and 100% OCR Audited**:
+- **Grammar & Vocabulary (`p1`–`p2`)**: `grammar-and-vocabulary-for-exam.md` (10 Grammar MCQs with 40 options on `p1.png`; 10 Vocabulary fill-in-the-blank sentences with 12 word-bank items and full Grammar + Vocabulary answer keys on `p2.png`). Zero edits needed during blind audit.
+- **KruAI RAG Status**: `KruAI RAG: NO (OCR only)` (checked `server/textbook-search.ts`: zero English RAG chunks exist). No new RAG chunks, quizzes, or flashcards were created.
+- **Verification**: `npm run check:digits` passed (`✓ no Khmer numerals in 363 files — digits are Latin`). `node scripts/ocr-check.mjs "sources/ocr/English/Grammar & Vocabulary For Exam"` only flags `no Khmer at all` because the PDF is English-only.
 
 
 ## 21 Dec 2026: English 66 Grammar & Vocabulary (100% Complete, OCR & Audit)
