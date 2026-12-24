@@ -58,6 +58,17 @@ Rendered all 46 PDF pages (`p01.png`–`p46.png`) and completed verbatim OCR dig
 - **Verification**: Verified with `node scripts/ocr-check.mjs "sources/ocr/២១ប្រធានបទ_សំណេរតែងសេចក្ដី_ត្រៀមប្រឡងមធ្យមសិក្សាទុតិយភូមិ"` (`7 pages checked, 0 to look at by hand.`) and `npm run check:digits`.
 
 
+## 24 Dec 2026: English 35 Bac II Prep Exams (វិញ្ញាសាអង់គ្លេសត្រៀមប្រឡងបាក់ឌុប — 100% Complete, OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 72 PDF pages (`p01.png`–`p72.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing for `sources/textbooks/English/វិញ្ញាសាអង់គ្លេសត្រៀមប្រឡងបាក់ឌុប.pdf` (*35 វិញ្ញាសាភាសាអង់គ្លេស សម្រាប់ត្រៀមប្រឡងបាក់ឌុប*, compiled by លោកគ្រូ ណាំ ពិសិដ្ឋ) in `sources/ocr/English/វិញ្ញាសាអង់គ្លេសត្រៀមប្រឡងបាក់ឌុប/`, bringing all 10 units (`11` `.md` files including `STATUS.md`) to **100% OCR Written and 100% OCR Audited** (completing all 7 English PDFs in `sources/textbooks/English/`):
+- **Cover (`p01`)**: `00-front-matter.md` (title, acknowledgements, yellow starburst badge `35`, Telegram QR code).
+- **Exams 1–35 & Answer Sheets (`p02`–`p72`)**: `exams-01-04.md` through `exams-33-35-and-end.md` (all 35 full prep exams with reading gap-fills, grammar/vocabulary MCQs, writing prompts, answer sheets, and blank closing `p72.png`). Blind audits verified zero skipped lines, zero Khmer numerals, and zero em dashes; flagged printed source-key quirks/mismatches verbatim for downstream content import review. Only 2 minor edits were needed (`p40.png` word-box column split and `p42.png` stray space before comma).
+- **KruAI RAG Status**: `KruAI RAG: NO (OCR only)` across all 10 units (checked `server/textbook-search.ts`: zero English RAG chunks exist). No new RAG chunks, quizzes, or flashcards were created.
+- **Verification**: Verified with `node scripts/ocr-check.mjs "sources/ocr/English/វិញ្ញាសាអង់គ្លេសត្រៀមប្រឡងបាក់ឌុប"` (`11 pages checked, 0 to look at by hand.`) and `npm run check:digits`.
+
+
 ## 24 Dec 2026: English-Khmer Grammar (Dr. Khun Sokrin, 246 Pages / Sessions 1-198 — 100% Complete, OCR & Audit)
 
 Commit: Pending. **No database step needed.**
