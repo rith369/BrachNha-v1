@@ -58,6 +58,19 @@ Rendered all 46 PDF pages (`p01.png`–`p46.png`) and completed verbatim OCR dig
 - **Verification**: Verified with `node scripts/ocr-check.mjs "sources/ocr/២១ប្រធានបទ_សំណេរតែងសេចក្ដី_ត្រៀមប្រឡងមធ្យមសិក្សាទុតិយភូមិ"` (`7 pages checked, 0 to look at by hand.`) and `npm run check:digits`.
 
 
+## 24 Dec 2026: English-Khmer Grammar (Dr. Khun Sokrin, 246 Pages / Sessions 1-198 — 100% Complete, OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 246 PDF pages (`p001.png`–`p246.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing (including zoomed crops over slanted italic Khmer and watermarks) for `sources/textbooks/English/Grammar-English-khmer.pdf` (*វេយ្យាករណ៍ អង់គ្លេស-ខ្មែរ / English-Khmer Grammar*, by បណ្ឌិត ឃុន សូគ្រីន, 2017 reprint; Sessions 1–198) in `sources/ocr/English/Grammar-English-khmer/`, bringing all 31 batches (`32` `.md` files including `STATUS.md`) to **100% OCR Written and 100% OCR Audited**:
+- **Front Matter (`p001`–`p007`)**: `00-front-matter.md` (cover, 2 school ad pages, title page, dedication, preface, blank/logo page; blind audit caught and fixed 9 Khmer/number errors on `p006.png`, including `1984` → `1988` and `10ឆ្នាំ` → `6ឆ្នាំ`).
+- **Batches 01–10 (`p008`–`p087`)**: `batch01-p008-p015.md` through `batch10-p080-p087.md` (Sessions 1–65: Nouns, Possessives, Adjectives, Comparatives, Adverbs, Pronouns, Relative Clauses, Prepositions, Negatives, Interrogatives; blind audits caught and fixed 71+ Khmer/digit/punctuation errors and resolved all `[?]` markers).
+- **Batches 11–20 (`p088`–`p167`)**: `batch11-p088-p095.md` through `batch20-p160-p167.md` (Sessions 66–134: Modals & Auxiliaries, `be`/`have`/`do`, `can`/`may`/`might`/`must`/`need`/`dare`/`used to`, All Tenses, Future Forms, Conditionals Types 1–3, Infinitives; blind audits caught and fixed 48+ Khmer/digit errors and resolved all `[?]` markers).
+- **Batches 21–30 (`p168`–`p246`)**: `batch21-p168-p175.md` through `batch30-p240-p246.md` (Sessions 135–198: Gerunds, Participles, Passive Voice, Subjunctives, Commands/Requests/Suggestions, `wish`, Reported Speech, Conjunctions, Clauses, Phrasal Verbs, Numbers/Dates/Measurements, Spelling/Hyphens/Capitals, Articles, Demonstratives; blind audits caught and fixed 54+ Khmer/glossary errors and resolved all `[?]` markers).
+- **KruAI RAG Status**: `KruAI RAG: NO (OCR only)` across all 31 batches (checked `server/textbook-search.ts`: zero English RAG chunks exist). No new RAG chunks, quizzes, or flashcards were created.
+- **Verification**: Verified with `node scripts/ocr-check.mjs "sources/ocr/English/Grammar-English-khmer"` and `npm run check:digits`.
+
+
 ## 23 Dec 2026: English Vocabulary Test (25 Tests, 1,000 MCQs & Answer Keys — 100% Complete, OCR & Audit)
 
 Commit: Pending. **No database step needed.**
