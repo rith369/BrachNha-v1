@@ -73,6 +73,22 @@ Rendered all 16 PDF pages (`p01.png`–`p16.png`) and completed verbatim OCR dig
 - **Checks**: `node scripts/ocr-check.mjs "sources/ocr/biology/រូបមន្ត( ADN+ARNm)"` (`5 pages checked, 0 to look at by hand`), `npm run check:digits` (`0 Khmer numerals`).
 
 
+## 27 Dec 2026: Grade 12 Chemistry Q&A, Bacc II Teaching School (question-chemistry.pdf, 100% Complete, OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 15 PDF pages (`p01.png`–`p15.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing for `sources/textbooks/chemistry/question-chemistry.pdf` (*កម្រងសំណួរ-ចម្លើយ គីមីវិទ្យា ថ្នាក់ទី12*, Bacc II Teaching School, រៀបរៀងដោយ: លោកគ្រូ ចេង សុខអេង, ឆ្នាំសិក្សា 2022–2023) in `sources/ocr/chemistry/question-chemistry/` (`3` batch `.md` files + `STATUS.md`):
+- **Batch 1 (`p01`–`p05`)**: `01-cover-and-qna-part1.md` (YES/YES: cover + Q1–Q30).
+- **Batch 2 (`p06`–`p10`)**: `02-qna-part2.md` (YES/YES: Q30 continuation through Q61).
+- **Batch 3 (`p11`–`p15`)**: `03-qna-part3.md` (YES/YES: Q62–Q107).
+- **KruAI RAG Status**: `NO (OCR only)` across all 3 batches. No new RAG chunks added to `server/textbook-search.ts`, and no quizzes or flashcards created.
+- **Blind-Audit Fixes**:
+  - `02-qna-part2.md`: `ល្បឿនប្រតិកម្មគឺមាន:` → `ល្បឿនប្រតិកម្មគីមីមាន:` in Q36 (`p07`).
+  - `03-qna-part3.md`: `ភាគធំ` → `កាក់ធំ` in Q89 (`p14`) to match printed text verbatim.
+- **Printed Source Typos Preserved Verbatim**: Cover district `ចំការមន` vs inner pages `បឹងកេងកង`; `ឌីសូតកម្ម` (Q11), `កម្លាំងបាយឡុនដុន` (Q13), `អាស៊ីតអាមីណោ` (Q18), `ជានឹងអ៊ីយ៉ុង` (Q24), `ប៉ូតាស្យូមយ៉ូតដួ` (Q30ក); duplicate question number `41.` (`p07`–`p08`); `មីការប្រតិកម្ម` (Q44); `ផេណុលផ្កាលេអ៊ីន` (Q49); unbalanced `N2 + O2 ⇌ 2N2O` (Q53); `អង្គស៊ីម` (Q60); `បាតុភូតកម្សាង` (Q70); `ល្បឿនតាមប្រតិកម្មតាមទិសច្រាស់` (Q75); Q77 skipped in printed numbering (`p12`→`p13`); Q88 duplicates Q64; `អាស៊ីតកាបុកស៊ីត` (Q97); `លីចូលអាលុយមីញ៉ូមតេត្រាអ៊ីដ្រូ` / `លីចូមអ៊ីដ្រូ` (Q99); omitted `រូបមន្ត` in Q101 & Q106.
+- **Verification**: `node scripts/ocr-check.mjs "sources/ocr/chemistry/question-chemistry"` (`4 pages checked, 0 to look at by hand.`) and `npm run check:digits` (`✓ no Khmer numerals in 363 files — digits are Latin`).
+
+
 ## 27 Dec 2026: Grade 12 Chemistry Q&A (សំណួរចម្លើយ១២.pdf, 100% Complete, OCR & Audit)
 
 Commit: Pending. **No database step needed.**
