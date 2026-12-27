@@ -16,6 +16,17 @@ Each entry lists the commit it landed in, so you can match it to a version of th
 > record of the order things happened, not as something you can look up.
 
 
+## 27 Dec 2026: Selected Math Problems Grade 12 (លឹម ផល្គុន · 300 Fully Solved Problems · Ch1 Extract, 80 Pages) Batches 0 to 8 (100% Complete, OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 80 PDF pages (`p01.png`–`p80.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing for `sources/textbooks/math/លំហាត់ជ្រើសរើសគណិតវិទ្យាថ្នាក់ទី_១២_លឹម_ផល្គុន.pdf` (សាលារៀនគណិតវិទ្យាថ្ងៃនេះ, compiled by លឹម ផល្គុន, 25 June 2022; this 80-page PDF contains front matter plus Chapter 1 of the 6-chapter, 300-problem book) in `sources/ocr/math/លំហាត់ជ្រើសរើសគណិតវិទ្យាថ្នាក់ទី_១២_លឹម_ផល្គុន/`, bringing all 9 batches (`10` `.md` files including `STATUS.md`) to **100% OCR Written and 100% OCR Audited**:
+- **Front Matter (`p01`–`p04`)**: `00-front-matter.md` (cover, preface `អារម្ភកថា`, signature dated 25 June 2022, and 6-chapter TOC `មាតិកា` noting that this PDF holds front matter and Chapter 1 only; blind audit verified verbatim `ប្រិយ៍មិត្ត` at 6x zoom).
+- **Chapter 1: Complex Numbers (`p05`–`p80`, Book pp. 1–76)**: `ch1-complex-numbers-part01.md` through `ch1-complex-numbers-part08.md` (all 50 fully solved problems with step-by-step solutions, chapter-cover `Mathtoday` logo description, closing URL `www.mathtoday2020.wordpress.com` on `p80.png`, and inline notes for printed book typos; blind audits refined logo/punctuation placement, restored exact printed Khmer spellings `ដឺម៉រ`/`ដឺម៉័រ`, and removed 1 false typo note on `ពីជគណិត`).
+- **KruAI RAG Status**: KruAI RAG: NO (OCR only). No new RAG chunks added to `server/textbook-search.ts`, and no quizzes/flashcards created.
+- **Verification**: Verified with `node scripts/ocr-check.mjs "sources/ocr/math/លំហាត់ជ្រើសរើសគណិតវិទ្យាថ្នាក់ទី_១២_លឹម_ផល្គុន"`, `npm run check:digits`, `npm run check:content`, `npx oxlint`, `npx tsc -b`, and `npm test`.
+
+
 ## 27 Dec 2026: Math Exam Papers Grade 12 (NIE · គរុនិស្សិតគណិតវិទ្យា ក្រុម 3 ជំនាន់ទី 21 · 2015-2016) Batches 0 to 16 (100% Complete, OCR & Audit)
 
 Commit: Pending. **No database step needed.**
