@@ -40,6 +40,20 @@ Rendered all 16 PDF pages (`p01.png`–`p16.png`) and completed verbatim OCR dig
 - **Checks**: `node scripts/ocr-check.mjs "sources/ocr/biology/រូបមន្ត( ADN+ARNm)"` (`5 pages checked, 0 to look at by hand`), `npm run check:digits` (`0 Khmer numerals`).
 
 
+## 27 Dec 2026: Grade 12 Chemistry Formula Summary (_រូបមន្តគីមីវិទ្យាថ្នាក់ទី១២.pdf, 100% Complete, OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 22 PDF pages (`p01.png`–`p22.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing for `sources/textbooks/chemistry/_រូបមន្តគីមីវិទ្យាថ្នាក់ទី១២.pdf` (*រូបមន្តសង្ខេប គីមីវិទ្យា ថ្នាក់វិទ្យាសាស្ត្រ 12*, សាលាបង្រៀនគួរបាក់ឌុប Bacc ii Teaching School, រៀបរៀងដោយ: ចេង សុខអេង) in `sources/ocr/chemistry/_រូបមន្តគីមីវិទ្យាថ្នាក់ទី១២/` (`4` batch `.md` files + `STATUS.md`):
+- **Batch 1 (`p01`–`p06`)**: `01-cover-and-kinetics-formulas.md` (YES/YES: cover, reaction rate, kinetic factors, catalysis, redox, stoichiometry, concentration formulas).
+- **Batch 2 (`p07`–`p11`)**: `02-solutions-acids-bases-ph.md` (YES/YES: yield, solubility rules, electrolytes, intermolecular forces, acid-base theories, pH/pOH/Kw/buffer formulas).
+- **Batch 3 (`p12`–`p16`)**: `03-equilibrium-and-titration.md` (YES/YES: buffer definition, titration & indicators, equilibrium constants, Le Chatelier shifts, ionization constants, salt hydrolysis).
+- **Batch 4 (`p17`–`p22`)**: `04-gas-laws-and-organic-chemistry.md` (YES/YES: ITC gas laws, calorimetry, boiling point elevation / freezing point depression, osmotic pressure, organic reaction templates).
+- **KruAI RAG Status**: `NO (OCR only)` across all 4 batches. No new RAG chunks added to `server/textbook-search.ts`, and no quizzes or flashcards created.
+- **Blind-Audit Result**: Zero OCR errors or missing lines across all 22 pages (`edit_file` not needed on any batch). All printed source-book typos/quirks were preserved verbatim: `រក្សាសិទ្ធ` (`p01`), molar-amount rate formula without dividing by volume (`p02`), `កាតាលីស` instead of `កាតាលីករ` and `ជម្ឈដ្ឋាន`/`ផលិត` (`p04`), duplicate numbering `12, 12, 7–11` (`p06`), `HgSO_4` instead of `Hg_2SO_4` (`p07`), `កម្លាំងរបាយឡុន` (`p09`), Brønsted-Lowry base accepting `($OH^-$)` instead of `($H^+$)` (`p10`), `C_B`/`V_B` labeled as acid and `មេទីលប្រហម` (`p12`), `ង្គធាតុរឹង` and `Ra` instead of `Rn` (`p14`), `រេអ៊ីដ្រូលីស` and `ឧទាទី1–3` (`p15`–`p16`), duplicate numbering `34` and `45`, `កំហាប់ណរម៉ាលីតេ` instead of `ម៉ូឡាលីតេ` (`p17`–`p19`), `ROH` instead of `R'OH` (`p21`), and `NH_4Cl` instead of `NH_4X` (`p22`).
+- **Verification**: `node scripts/ocr-check.mjs "sources/ocr/chemistry/_រូបមន្តគីមីវិទ្យាថ្នាក់ទី១២"` (`5 pages checked, 0 to look at by hand.`) and `npm run check:digits` (`✓ no Khmer numerals in 363 files — digits are Latin`).
+
+
 ## 27 Dec 2026: Bac II Chemistry Exam Prep 2020 (គីមី ត្រៀមប្រឡង.pdf, 100% Complete, OCR & Audit)
 
 Commit: Pending. **No database step needed.**
