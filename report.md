@@ -16,6 +16,32 @@ Each entry lists the commit it landed in, so you can match it to a version of th
 > record of the order things happened, not as something you can look up.
 
 
+## 27 Dec 2026: Bac II Chemistry Exam Prep 2020 (គីមី ត្រៀមប្រឡង.pdf, 100% Complete, OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 83 PDF pages (`p01.png`–`p83.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing for `sources/textbooks/chemistry/គីមី ត្រៀមប្រឡង.pdf` (*វិញ្ញាសាត្រៀមប្រឡងបាក់ឌុប គីមីវិទ្យា*, ក្រសួងអប់រំ យុវជន និងកីឡា, ឆ្នាំ 2020) in `sources/ocr/chemistry/គីមី ត្រៀមប្រឡង/` (`21` batch `.md` files + `STATUS.md`):
+- **Batch 1 (`p01`–`p05`)**: `00-front-matter.md` (YES/YES: cover, foreword, 8-member editorial committee, TOC).
+- **Batches 2–11 (`p06`–`p44`)**: Official Bac II Chemistry past papers and answer keys for 2011 (`p06`–`p10`), 2012 (`p11`–`p14`), 2013 (`p15`–`p19`), 2014 1st (`p20`–`p22`), 2014 2nd (`p23`–`p25`), 2015 (`p26`–`p28`), 2016 (`p29`–`p32`), 2017 (`p33`–`p36`), 2018 (`p37`–`p40`), and 2019 (`p41`–`p44`), all YES/YES.
+- **Batches 12–21 (`p45`–`p83`)**: Practice Exams 1–10 and answer keys (`practice-exam-01.md` through `practice-exam-10.md`), all YES/YES.
+- **KruAI RAG Status**: `NO (OCR only)` across all 21 batches. No new RAG chunks added to `server/textbook-search.ts`, and no quizzes or flashcards created.
+- **Key Blind-Audit Fixes**:
+  - `bac2-2013.md`: `អាល់កុលថ្នាក់ទី 1` → `អាល់កុលថ្នាក់ទី I` (`p16`).
+  - `bac2-2016.md`: `R-CO-N(R_1)-R_2` → `R-CO-N(R_2)-R_1` (`p31`).
+  - `bac2-2017.md`: `គេលាតសូលុយស្យុង` → `គេលាយសូលុយស្យុង` (`p33`).
+  - `bac2-2018.md`: `ឌីស្លូតកម្ម` → `ឌីស្មូតកម្ម` (`p37`, `p39`), moved Khmer `សល់` out of math delimiters (`p39`), removed stray dashes/colons (`p38`, `p39`).
+  - `bac2-2019.md`: closed missing bracket in `[H_3O^+] = [HCl]` (`p43`).
+  - `practice-exam-02.md`: restored dropped word `ចំនួន` before `10.95g` (`p48`).
+  - `practice-exam-03.md`: restored missing `នៃ` in `ប្រព័ន្ធនៃប្រតិកម្ម` (`p52`).
+  - `practice-exam-04.md`: `ស្ងួតពេកធ្វើអី` → `ស្មុគពេកធ្វើអី` (`p56`).
+  - `practice-exam-06.md`: removed spurious `រួម` and added 3 missing colons after `នោះ` (`p65`).
+  - `practice-exam-08.md`: `នៃគូរទាំងពីរ` → `នៃគូទាំងពីរ` (`p74`).
+  - `practice-exam-09.md`: moved Khmer `ពិសោធន៍`/`ទ្រឹស្តី` outside math delimiters in `Rd` formula (`p79`).
+  - `practice-exam-10.md`: corrected ICE table header label and `+` column (`p81`).
+- **Printed Source Typos Preserved Verbatim**: Many original exam/key errors (e.g., unbalanced equations, `V_b = 59.0mL` vs `50.0mL` in 2015, `K_a(HF) = 6.7 × 10^-7` vs `10^-4` in 2012, `C_3H_9OH` in Practice Exam 3, `5 × 10^-4` instead of `5 × 10^-6` in Practice Exam 4, `\sqrt{1575} = 1.25` in Practice Exam 5, `BaCl_2` vs `CaCl_2` in Practice Exam 10, `\sqrt{4.4} = 1` and `21%` vs `2.1%` in Practice Exam 9, and `m_{ester} = 173.13g/mol` in Practice Exam 8) were preserved verbatim rather than silently rewritten.
+- **Verification**: `node scripts/ocr-check.mjs "sources/ocr/chemistry/គីមី ត្រៀមប្រឡង"` (`22 pages checked, 0 to look at by hand.`) and `npm run check:digits` (`✓ no Khmer numerals in 363 files — digits are Latin`).
+
+
 ## 27 Dec 2026: Fundamental Organic Chemistry (គីមីសរីរាង្គ.pdf, 100% Complete, OCR & Audit)
 
 Commit: Pending. **No database step needed.**
