@@ -16,6 +16,19 @@ Each entry lists the commit it landed in, so you can match it to a version of th
 > record of the order things happened, not as something you can look up.
 
 
+## 27 Dec 2026: Khmer Proverb Essays (តែងសេចក្តីបែបពន្យល់សុភាសិត_Lay_Channhan.pdf, 100% Complete, OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 26 PDF pages (`p01.png`–`p26.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing for `sources/textbooks/Khmer/តែងសេចក្តីបែបពន្យល់សុភាសិត_Lay_Channhan.pdf` (*តែងសេចក្តីបែបពន្យល់សុភាសិត (10 សុភាសិត)*, by Lay Channhan, October 25, 2019) in `sources/ocr/តែងសេចក្តីបែបពន្យល់សុភាសិត_Lay_Channhan/` (`5` `.md` files including `STATUS.md`):
+- **Batch 1 (`p01`–`p07`)**: `01-cover-toc-and-proverbs-1-to-3.md` (YES/YES: cover, full 10-entry TOC, and Proverbs 1–3; blind audit fixed `បង្ហូរ` → `បង្គួរ` and `ស្ទើវ` → `ស្ទីវ` on `p03.png`).
+- **Batch 2 (`p08`–`p13`)**: `02-proverbs-4-to-5.md` (YES/YES: Proverbs 4–5; blind audit fixed `ថៅចិត្ត` → `ចៅចិត្រ` on `p08.png`).
+- **Batch 3 (`p14`–`p18`)**: `03-proverbs-6-to-7.md` (YES/YES: Proverbs 6–7; blind audit fixed `បែបហិនយាន` → `បែបហីនយាន` on `p15.png`).
+- **Batch 4 (`p19`–`p26`)**: `04-proverbs-8-to-10.md` (YES/YES: Proverbs 8–10; note printed source heading on `p19.png` reads `8«កាប់បំពង់រង់ចាំទឹកភ្លៀង»` while body discusses `ក្រោយភ្លៀងមេឃស្រឡះ`; blind audit fixed `ថៅកែភាឡួត` → `ថៅកែកាឡូត`, `ការបាច់ទឹក` → `ការបាចទឹក`, `ពេជ្រចេះខ្ពស់` → `ពេជ្រចេះផ្លុំខ្លុយ`, `ខ្ជិលខ្លា` → `ខ្ជិលខ្ជា`, `ជូនតាខ្មែរ` → `ដូនតាខ្មែរ`, and `រឿងឥតប្រយោជន៍` → `រឿងអត់ប្រយោជន៍`).
+- **KruAI RAG Status**: `NO (OCR only)` across all 4 batches. No new RAG chunks added to `server/textbook-search.ts`, and no quizzes/flashcards created.
+- **Verification**: Verified with `node scripts/ocr-check.mjs "sources/ocr/តែងសេចក្តីបែបពន្យល់សុភាសិត_Lay_Channhan"` (`5 pages checked, 0 to look at by hand.`) and `npm run check:digits`.
+
+
 ## 27 Dec 2026: Biology ADN Exercises Book (លំហាត់ ADN - គ័ណ គារ៉ូ.pdf, 100% Complete, OCR & Audit)
 
 Commit: Pending. **No database step needed.**
