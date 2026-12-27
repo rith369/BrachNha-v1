@@ -16,6 +16,30 @@ Each entry lists the commit it landed in, so you can match it to a version of th
 > record of the order things happened, not as something you can look up.
 
 
+## 27 Dec 2026: Biology Formulas Booklet (រូបមន្ត( ADN+ARNm).pdf, 100% Complete, OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 16 PDF pages (`p01.png`–`p16.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing for `sources/textbooks/biology/រូបមន្ត( ADN+ARNm).pdf` (*រូបមន្ត ជីវវិទ្យា ថ្នាក់ទី 12*, វុទ្ធី រដ្ឋា, វិទ្យាល័យសិរីសោភ័ណ) in `sources/ocr/biology/រូបមន្ត( ADN+ARNm)/` (`4` batch `.md` files + `STATUS.md`):
+- **Batch 1 (`p01`–`p05`)**: `01-adn-formulas-part1.md` (YES/YES: 5-point problem-solving rule, unit conversion box, ADN formulas #1–#14, and 11-way total nucleotide summary).
+- **Batch 2 (`p06`–`p09`)**: `02-adn-formulas-part2.md` (YES/YES: nucleotide count/percentage/length summaries, replication count `n`, and problem-solving patterns I–VIII).
+- **Batch 3 (`p10`–`p12`)**: `03-arnm-transcription-formulas.md` (YES/YES: transcription / ARNm formulas #1–#11).
+- **Batch 4 (`p13`–`p16`)**: `04-protein-translation-formulas.md` (YES/YES: translation / protein synthesis formulas #1–#18, including ribosome speed cases 1–4).
+- **KruAI RAG Status**: `NO (OCR only)` across all 4 batches. `server/textbook-search.ts` already contains `tb:bio:ch5:*` sections from the main textbook and *Tho Phon*; no new RAG chunks were added, and no quizzes or flashcards were created.
+- **Key Blind-Audit Fixes**:
+  - `01-adn-formulas-part1.md`: Resolved `[?]` on `p02.png` section 7 heading to `រង្វាល` and restored dropped `រ` in `ស្ពៀរនៃ`; removed spurious mid-word space in `ម៉ូ.ADN` diagram label (`p04.png`).
+  - `02-adn-formulas-part2.md`: Matched unparenthesized spacing `2<sup>n</sup>-1` on `p06.png`.
+  - `03-arnm-transcription-formulas.md`: Verified zero content errors across `p10`–`p12`.
+  - `04-protein-translation-formulas.md`: Removed 4× duplicate combining muusikatoan (`នៅលើម៉ូ៉ ARNm` → `នៅលើម៉ូ ARNm`, `p13.png`).
+- **Notable Source-Book Typos Preserved Verbatim**:
+  - `p01.png`: Unit box prints both `1 nm = 10^{-7} cm` and `1 nm = 10^{-8} cm` (`10^{-8}` is `dm`); `.o/` artifact after `រូបមន្ត ADN`.
+  - `p05.png` / `p06.png`: `C_1 + G_2` printed at end of `C_{ADN}`/`C_{សែន}` lines instead of `G_1 + G_2`; `l_ADN = ចំនួនជំហានសរុប × 20` (20 is nucleotides/turn, not nm); missing parens in `2^n-1`; `M_{ADNមេ}` printed on both sides of the final `p05.png` formula.
+  - `p08.png`: Item VI prints `+` instead of `-` when substituting into `A - C = 2900`; item VII omits `%` signs on right-hand side of percentage sum.
+  - `p11.png`: Mixes uppercase `L_ARNm` and lowercase `l_ARNm` in section 5; mixes `ចំលង` and `ចម្លង` in same line.
+  - `p13.png`–`p16.png`: Explanation paragraph copy-pasted across items 2–5 (`p13`); item 9 omits `ទឹក` after `1ម៉ូលេគុល` and differs from item 8 on counting methionine (`p14`); `t_រយៈសរុប` omits `ពេល` (`p16`).
+- **Checks**: `node scripts/ocr-check.mjs "sources/ocr/biology/រូបមន្ត( ADN+ARNm)"` (`5 pages checked, 0 to look at by hand`), `npm run check:digits` (`0 Khmer numerals`).
+
+
 ## 27 Dec 2026: Bac II Chemistry Exam Prep 2020 (គីមី ត្រៀមប្រឡង.pdf, 100% Complete, OCR & Audit)
 
 Commit: Pending. **No database step needed.**
