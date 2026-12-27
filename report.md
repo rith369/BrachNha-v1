@@ -16,6 +16,26 @@ Each entry lists the commit it landed in, so you can match it to a version of th
 > record of the order things happened, not as something you can look up.
 
 
+## 27 Dec 2026: Biology ADN Exercises Book (លំហាត់ ADN - គ័ណ គារ៉ូ.pdf, 100% Complete, OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 83 PDF pages (`p01.png`–`p83.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing for `sources/textbooks/biology/លំហាត់ ADN - គ័ណ គារ៉ូ.pdf` (*លំហាត់ADN រូបមន្ត សម្រាប់ដោះស្រាយ*, លោកគ្រូ គ័ណ គារ៉ូ, Master of Education) in `sources/ocr/biology/លំហាត់ ADN - គ័ណ គារ៉ូ/` (`10` batch `.md` files + `STATUS.md`):
+- **Batch 1 (`p01`–`p05`)**: `00-front-matter-and-formulas.md` (YES/YES: cover, `គន្លឹះរូបមន្តADN` #1–#11, and technical vocabulary).
+- **Batches 2–10 (`p06`–`p83`)**: `01-exercises-p06-p14.md` through `09-exercises-p78-p83.md` (YES/YES: ADN exercises #1–#430, ending with `នៅមានវគ្គលំហាត់ARNm បន្តទៀត`; note source skips #168 and #388 and has duplicate/split labels such as `112.A`/`112.B`, `167.a`/`167.b`, `209.a`/`b`, `309.a`/`309.b`, `319.a`/`319.b`, `382.a`/`382.b`).
+- **KruAI RAG Status**: `NO (OCR only)` across all 10 batches. No new RAG chunks were added to `server/textbook-search.ts`, and no quizzes or flashcards were created.
+- **Key Blind-Audit Fixes (20 total across 10 batches)**:
+  - `00-front-matter-and-formulas.md`: Resolved both rotated vertical margin texts on `p01.png` (`ជីវវិទ្យា` and `ថ្នាក់ទី12`).
+  - `01-exercises-p06-p14.md`: Fixed 5 Khmer OCR errors: `សម្ព័ន្ធជ្រូសែន` → `សម្ព័ន្ធដ្រូសែន` (`p06` Ex. 14, `p11` Ex. 51ខ), `បាក់តេរីប្លាស` → `បាក់តេរីយ៉ូផាស`, `ស្តែម៉ាតូស៊ូអ៊ីត` → `ស្ពែម៉ាតូស៊ូអ៊ីត`, `ជ្រូសូភីល` → `ដ្រូសូភីល` (`p11` Ex. 56).
+  - `04-exercises-p33-p41.md`: `នៃការ៉េចំនួន` → `នៃការេចំនួន` (`p35` Ex. 189) to match PNG verbatim.
+  - `05-exercises-p42-p50.md`: Fixed 8× `ជំឡើង` → `ដំឡើង` (`p42` Ex. 219/220/221, `p43` Ex. 224/225) and kept Khmer full stop `។` inline after equation in Ex. 219.
+  - `07-exercises-p60-p68.md`: Fixed critical numeric error `400` → `500` (`p64` Ex. 333ក, PNG `៥០០`, verified mathematically) and 2× missing `ៗ` (`ម្ខាង` → `ម្ខាងៗ`, `p60` Ex. 313គ/316ក).
+  - `08-exercises-p69-p77.md`: `ស្តែម៉ាតូស៊ូអ៊ីត` → `ស្ពែម៉ាតូស៊ូអ៊ីត` (`p70` Ex. 363) and `សែន1` → `សែនI` (`p77` Ex. 401).
+  - `02`, `03`, `06`, `09`: Verified 0 OCR errors against high-resolution PNGs.
+- **Notable Source-Book Typos Preserved Verbatim**: `AND` for `ADN` across multiple exercises; `M' = M × 2^n - 1` missing parens (`p03`); `A' = T' = 2^n - 1` omitting `A ×` (`p04`); `(b^2 + 4ac)` and `Δ = x1 = ...` (`p05`); skipped exercise numbers `#168` and `#388`; duplicated exercises (e.g. `82`/`112.A`/`114`, `113`/`115`, `150`/`152`, `151`/`153`, `239`/`245`, `348`/`354`, `385`/`387`, `386`/`389`); missing `អ៊ី` in `សម្ព័ន្ធដ្រូសែន`; `A^0` for `Å` and `um` for `μm`; `A+C = 13%` (`p32` Ex. 172); `80000` total with `A = 1200 000` (`p42` Ex. 223); `5994 គួ` (`p79` Ex. 414).
+- **Checks**: `node scripts/ocr-check.mjs "sources/ocr/biology/លំហាត់ ADN - គ័ណ គារ៉ូ"` (`11 pages checked, 0 to look at by hand`), `npm run check:digits` (`0 Khmer numerals`).
+
+
 ## 27 Dec 2026: Biology Formulas Booklet (រូបមន្ត( ADN+ARNm).pdf, 100% Complete, OCR & Audit)
 
 Commit: Pending. **No database step needed.**
