@@ -16,6 +16,25 @@ Each entry lists the commit it landed in, so you can match it to a version of th
 > record of the order things happened, not as something you can look up.
 
 
+## 27 Dec 2026: Fundamental Organic Chemistry (គីមីសរីរាង្គ.pdf, 100% Complete, OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 45 PDF pages (`p01.png`–`p45.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing for `sources/textbooks/chemistry/គីមីសរីរាង្គ.pdf` (*មូលដ្ឋានគ្រឹះគីមីសរីរាង្គ / Fundamental Organic Chemistry*, ទឹក សើម, 21/09/2015) in `sources/ocr/chemistry/គីមីសរីរាង្គ/` (`8` batch `.md` files + `STATUS.md`):
+- **Batch 1 (`p01`–`p05`)**: `00-front-matter-and-intro.md` (YES/YES: cover, preface, table of contents, Lewis structures, covalent bonds, C1–C10 prefixes, and functional group overview).
+- **Batch 2 (`p06`–`p10`)**: `chapter1-part1-alkanes-alkenes.md` (YES/YES: Chapter 1 Hydrocarbons, Sections 1 Alkanes and 2 Alkenes).
+- **Batch 3 (`p11`–`p15`)**: `chapter1-part2-alkynes-aromatics.md` (YES/YES: Chapter 1 Sections 3 Alkynes and 4 Aromatic Hydrocarbons).
+- **Batch 4 (`p16`–`p23`)**: `chapter2-part1-alcohols-ethers-aldehydes-ketones.md` (YES/YES: Chapter 2 Oxygen-Containing Organic Compounds, Sections 1 Alcohols, 2 Ethers, 3 Aldehydes, and 4 Ketones).
+- **Batch 5 (`p24`–`p29`)**: `chapter2-part2-carboxylic-acids-esters-anhydrides.md` (YES/YES: Chapter 2 Sections 4.3 Ketone Synthesis, 5 Carboxylic Acids, 6 Esters, and 7 Acid Anhydrides).
+- **Batch 6 (`p30`–`p34`)**: `chapter3-part1-amines-amides.md` (YES/YES: Chapter 3 Nitrogen/Chlorine-Containing Organic Compounds, Sections 1 Amines and 2 Amides).
+- **Batch 7 (`p35`–`p41`)**: `chapter3-part2-amino-acids-nitriles-acyl-chlorides.md` (YES/YES: Chapter 3 Sections 3 Amino Acids, 4 Nitriles, and 5 Acyl Chlorides).
+- **Batch 8 (`p42`–`p45`)**: `chapter4-reaction-definitions.md` (YES/YES: Chapter 4 Definitions of Chemical Reactions, items 1–24).
+- **KruAI RAG Status**: `NO (OCR only)` across all 8 batches. No new RAG chunks added to `server/textbook-search.ts`, and no quizzes or flashcards created.
+- **Blind-Audit Fixes**: Restored missing Khmer colon `៖` and reverted silent normalization `សម្ព័ន្ធកូអរឌីណាស្យុង` to printed `សម្ព័នកូអរឌីណាស្យុង` on `p04.png`; fixed vowel diacritic `ប៉ង់ទិល` -> `ប៉ង់ទីល` on `p06.png`; matched printed `អាសេទីឡៃន` on `p11.png` and removed unprinted `ឧទាហរណ៍៖` on `p14.png`; converted stacked LaTeX structural formulas (`\overset`/`\underset`/`\substack`) to linear condensed formulas across Chapters 1–4.
+- **Printed Source Typos Preserved Verbatim**: Cover/preface (`ឯកសាជំនួយស្មារតី`, `សុគស្មាញ`, `កើមាន`, `រិះគុណ`); Ch. 1 (`CH4 + 2H2 -> CH4` on `p08`, `C9H10` for Nonene on `p09`, duplicate carbon number `4` in `5-ethyl-2-methylhept-2-ene` and methane/ethane equations under alkenes on `p10`, `H2C=CH2Cl`/`H3C-CH2Cl`/`C2H4` products on `p12`, `អត្ថិភាព`/`ថិតនៅជិត` on `p13`–`p14`); Ch. 2 (`2-methylbutane` label for 3-methylbutanal on `p20`, `CnH2n` in aldehyde combustion on `p21`, `7H2O` and `អាល់សេតូន` on `p22`, `រ៉ាឌីកាល់អ៊ីដ្រូបួ`/`កាបុកសាលិច` on `p24`, `(Anhydride acid)` on `p27`); Ch. 3 (`អាល់ស៊ីលក្លរួ` on `p32`/`p34`, copy-pasted hydrolysis products in amide reduction and acetone byproduct in anhydride + NH3 on `p34`, `carbamic acid (Glycine)` and mismatched parenthetical names on `p35`, `ប៉ិតទីត`/`លើពី` on `p37`, `CH3CN` missing a carbon on `p39`, `-OH` instead of `-Cl` on `p41`); Ch. 4 (`អាស៊ីតអាមីណោ` on `p44`, `Disproportional reaction`/`ដើរតួរ` on `p45`).
+- **Verification**: `node scripts/ocr-check.mjs "sources/ocr/chemistry/គីមីសរីរាង្គ"` (`9 pages checked, 0 to look at by hand.`) and `npm run check:digits` (0 Khmer numerals).
+
+
 ## 23 Dec 2026: 80/20 Soft Neobrutalism UI Redesign
 
 Commit: Pending. **No database step needed.**
