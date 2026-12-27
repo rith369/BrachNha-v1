@@ -16,6 +16,18 @@ Each entry lists the commit it landed in, so you can match it to a version of th
 > record of the order things happened, not as something you can look up.
 
 
+## 27 Dec 2026: Math Exam Papers Grade 12 (NIE · គរុនិស្សិតគណិតវិទ្យា ក្រុម 3 ជំនាន់ទី 21 · 2015-2016) Batches 0 to 16 (100% Complete, OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 151 PDF pages (`p001.png`–`p151.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing for `sources/textbooks/math/វិញ្ញាសាគណិតវិទ្យាថ្នាក់ទី_១២.pdf` (National Institute of Education · គរុនិស្សិតគណិតវិទ្យា ក្រុម 3 ជំនាន់ទី 21 · *វិញ្ញាសាគណិតវិទ្យា ថ្នាក់ទី 12*, 2015-2016, 16 Exam Papers) in `sources/ocr/math/វិញ្ញាសាគណិតវិទ្យាថ្នាក់ទី_១២/`, bringing all 17 batches (`18` `.md` files including `STATUS.md`) to **100% OCR Written and 100% OCR Audited**:
+- **Front Matter (`p001`–`p005`)**: `00-front-matter.md` (cover, preface `អារម្ភកថា`, advisor `សាស្ត្រាចារ្យ បាន គន់ហេង` and 7 group members with verified phone numbers including `លាងស្រ៊ា`, dedication/references, and 16-paper TOC `មាតិកា`).
+- **Papers 1–8 (`p006`–`p075`)**: `paper01.md` through `paper08.md` (full problems, step-by-step solutions, variation/sign/value tables, graph descriptions, and inline notes for printed book typos; blind audits standardized standalone `$$` delimiters, restored missing colons/periods/`គេបាន`, and refined curve/label notes).
+- **Papers 9–16 (`p076`–`p151`)**: `paper09.md` through `paper16.md` (remaining 8 papers, solutions, tables, 2D/3D graph descriptions, closing banner on `p151.png`, and inline erratum notes; blind audits normalized `ស្ត្រី`/`មេដ្យានទ័រ`, restored `2\cos x + 1` typo note in Paper 14, restored `\cos` and typo position in Paper 12, fixed Paper 13 note wording, standardized standalone `$$` delimiters, and refined graph descriptions).
+- **KruAI RAG Status**: KruAI RAG: NO (OCR only). No new RAG chunks added to `server/textbook-search.ts`, and no quizzes/flashcards created.
+- **Verification**: Verified with `node scripts/ocr-check.mjs "sources/ocr/math/វិញ្ញាសាគណិតវិទ្យាថ្នាក់ទី_១២"`, `npm run check:digits`, `npm run check:content`, `npx oxlint`, `npx tsc -b`, and `npm test`.
+
+
 ## 27 Dec 2026: History Q&A 2027 (សំណួរចម្លើយប្រវត្តិវិទ្យាថ្មី2027.pdf, Bou Chantha) Batches 1 to 12 (100% Complete, OCR & Audit)
 
 Commit: Pending. **No database step needed.**
