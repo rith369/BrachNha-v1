@@ -16,6 +16,22 @@ Each entry lists the commit it landed in, so you can match it to a version of th
 > record of the order things happened, not as something you can look up.
 
 
+## 27 Dec 2026: History Q&A 2027 (សំណួរចម្លើយប្រវត្តិវិទ្យាថ្មី2027.pdf, Bou Chantha) Batches 1 to 12 (100% Complete, OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 84 PDF pages (`p01.png`–`p84.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing for `sources/textbooks/history/សំណួរចម្លើយប្រវត្តិវិទ្យាថ្មី2027.pdf` (Hun Sen Khnar High School, by Bou Chantha) in `sources/ocr/history/សំណួរចម្លើយប្រវត្តិវិទ្យាថ្មី2027/`, bringing all 12 batches (`13` `.md` files including `STATUS.md`) to **100% OCR Written and 100% OCR Audited**:
+- **Chapter 1 Lesson 11 (`p01`–`p07`, Batch 1)**: `ch1-lesson11-global-issues.md` (11 glossary terms, Q1–Q10, summary; blind audit normalized `សាស្រ្ត` subscripts on `p01`, `p03`, `p06`).
+- **Chapter 1 Lesson 12 (`p08`–`p16`, Batch 2)**: `ch1-lesson12-globalization.md` (14 glossary terms, Q1–Q13, summary; blind audit fixed `អារីស្ទីតប្រីយ៉ង់`, `បញ្ជូន`, `មកលើបប្រទេស`, and editorial notes).
+- **Chapter 2 Lesson 1 French Protectorate (`p17`–`p31`, Batches 3–4)**: `ch2-lesson1-part1-french-protectorate.md` & `part2` (10 glossary terms, Q1–Q19, summary; blind audit fixed `សាឌីម៉ុងទីញី`, `ប្រារពពិធី`, `សន្និសញ្ញា`, `ចូលទីវង្គត`, and `គណកម្មការ`).
+- **Chapter 2 Lesson 2 Sangkum Reastr Niyum (`p32`–`p46`, Batches 5–6)**: `ch2-lesson2-part1-sangkum-reastr-niyum.md` & `part2` (11 glossary terms, Q1–Q12, summary; blind audit restored `ខែ` in `23 ខែតុលា 1991` and noted `សន្និសិទ`).
+- **Chapter 2 Lesson 3 Khmer Republic (`p47`–`p57`, Batches 7–8)**: `ch2-lesson3-part1-khmer-republic.md` & `part2` (12 glossary terms, Q1–Q11, summary; blind audit added `លន់ ណុល` note and verified 0 discrepancies on Part 2).
+- **Chapter 2 Lesson 4 Democratic Kampuchea (`p58`–`p71`, Batches 9–10)**: `ch2-lesson4-part1-democratic-kampuchea.md` & `part2` (23 glossary terms, Q1–Q15, summary; blind audit noted `និង` → `នឹង` on `p59` and verified 0 discrepancies on Part 2).
+- **Chapter 2 Lesson 5 PRK & State of Cambodia (`p72`–`p84`, Batches 11–12)**: `ch2-lesson5-part1-prk-and-soc.md` & `part2` (14 glossary terms, Q1–Q13, summary; blind audit fixed `បាត់បង់កម្លាំង` on `p78` and noted `សំណើរ` on `p83`).
+- **KruAI RAG Status**: Topics are already grounded (`YES`) across `tb:hist:world:regional-and-world-history-bacii-qna` and `HISTORY_CH1_SECTIONS`–`HISTORY_CH5_SECTIONS` in `server/textbook-search.ts`. No new RAG chunks added and no quizzes/flashcards created.
+- **Verification**: Verified with `node scripts/ocr-check.mjs "sources/ocr/history/សំណួរចម្លើយប្រវត្តិវិទ្យាថ្មី2027"` (`13 pages checked, 0 to look at by hand.`), `npm run check:digits`, `npx oxlint`, and `npx tsc -b`.
+
+
 ## 27 Dec 2026: Khmer Proverb Essays (តែងសេចក្តីបែបពន្យល់សុភាសិត_Lay_Channhan.pdf, 100% Complete, OCR & Audit)
 
 Commit: Pending. **No database step needed.**
