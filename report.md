@@ -40,6 +40,18 @@ Rendered all 16 PDF pages (`p01.png`–`p16.png`) and completed verbatim OCR dig
 - **Checks**: `node scripts/ocr-check.mjs "sources/ocr/biology/រូបមន្ត( ADN+ARNm)"` (`5 pages checked, 0 to look at by hand`), `npm run check:digits` (`0 Khmer numerals`).
 
 
+## 27 Dec 2026: Grade 12 Chemistry Q&A (សំណួរចម្លើយ១២.pdf, 100% Complete, OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 9 PDF pages (`p1.png`–`p9.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing for `sources/textbooks/chemistry/សំណួរចម្លើយ១២.pdf` (*កម្រងសំណួរចម្លើយគីមីវិទ្យាថ្នាក់ទី12*, បង្រៀនដោយ: កន វាសនា, រក្សាសិទ្ធិឆ្នាំសិក្សា 2018) in `sources/ocr/chemistry/សំណួរចម្លើយ១២/` (`2` batch `.md` files + `STATUS.md`):
+- **Batch 1 (`p1`–`p5`)**: `qna-part1-q1-q39.md` (YES/YES: Questions 1–39).
+- **Batch 2 (`p6`–`p9`)**: `qna-part2-q40-q72.md` (YES/YES: Questions 40–72).
+- **KruAI RAG Status**: `NO (OCR only)` across both batches. No new RAG chunks added to `server/textbook-search.ts`, and no quizzes or flashcards created.
+- **Blind-Audit Fixes**: Standardized footer Khmer colon `៖` on Q59 (`p8`) and unified the decorative Khmer Moul author name in footers across `p6`–`p9` to `កន វាសនា`. All printed source-book typos were preserved verbatim (`ឲ្យកើតឯង`, `សិរីរាង្គ`, `អំបិលនឹងទឹក`, `អាស៊ីតនីឌ្រិច`, duplicate `និងទ្រីប្រូទិចអាស៊ីត`, missing `រយៈពេល` in Q18, `ដើរតួរ`, `ទិសច្រាស`, `ពីរកាជំនួស`, `ធាត់បង្កវា`, `ចំណុចរំពុះកាន់តែទាប` in Q45, `ក្រដាសទ្វីសុល`, `ស្មើរគ្នា`, `ដែលដែល`, `ពីរការជំនួស`).
+- **Verification**: `node scripts/ocr-check.mjs "sources/ocr/chemistry/សំណួរចម្លើយ១២"` (`3 pages checked, 0 to look at by hand.`) and `npm run check:digits` (`✓ no Khmer numerals in 363 files — digits are Latin`).
+
+
 ## 27 Dec 2026: Grade 12 Chemistry Formula Summary (_រូបមន្តគីមីវិទ្យាថ្នាក់ទី១២.pdf, 100% Complete, OCR & Audit)
 
 Commit: Pending. **No database step needed.**
