@@ -68,6 +68,33 @@ Rendered all 26 PDF pages (`p01.png`–`p26.png`) and completed verbatim OCR dig
 - **Verification**: Verified with `node scripts/ocr-check.mjs "sources/ocr/តែងសេចក្តីបែបពន្យល់សុភាសិត_Lay_Channhan"` (`5 pages checked, 0 to look at by hand.`) and `npm run check:digits`.
 
 
+## 28 Dec 2026: Biology Exam Prep & Past Papers (ជីវវិទ្យា_វិញ្ពាសាត្រៀមថ្នាក់វិទ្យាសាស្រ្ត (2).pdf, 100% Complete, OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 77 PDF pages (`p01.png`–`p77.png`; printed pp. 1–72 + 5 front-matter pages) and completed verbatim OCR digitization and strict page-by-page blind visual auditing for `sources/textbooks/biology/ជីវវិទ្យា_វិញ្ពាសាត្រៀមថ្នាក់វិទ្យាសាស្រ្ត (2).pdf` (*កម្រងវិញ្ញាសា និងអត្រាកំណែ ជីវវិទ្យា ថ្នាក់ទី 12 ថ្នាក់វិទ្យាសាស្ត្រពិត*, ឆ្នាំសិក្សា 2019–2020, ក្រុមនិស្សិតស្ម័គ្រចិត្តក្រសួងអប់រំ យុវជន និងកីឡា) in `sources/ocr/biology/ជីវវិទ្យា_វិញ្ពាសាត្រៀមថ្នាក់វិទ្យាសាស្រ្ត (2)/` (`15` batch `.md` files + `STATUS.md`):
+- **Batch 1 (`p01`–`p05`)**: `00-front-matter.md` (YES/YES: cover, 7 student coordinators, preface, acknowledgements, TOC).
+- **Batch 2 (`p06`–`p08`)**: `01-adn-formulas.md` (YES/YES: `រូបមន្តដោះស្រាយលំហាត់ ADN` #1–#9 + unit conversion box).
+- **Batches 3–8 (`p09`–`p41`)**: Bac II past papers and answer keys for 2014 (`02-bac2-2014.md`), 2015 (`03-bac2-2015.md`), 2016 (`04-bac2-2016.md`), 2017 (`05-bac2-2017.md`), 2018 (`06-bac2-2018.md`), and 2019 (`07-bac2-2019.md`), all YES/YES.
+- **Batches 9–15 (`p42`–`p77`)**: Practice Exams 1–7 and answer keys (`08-practice-exam-01.md` through `14-practice-exam-07.md`), all YES/YES.
+- **KruAI RAG Status**: `NO (OCR only)` across all 15 batches. No new RAG chunks were added to `server/textbook-search.ts`, and no quizzes or flashcards were created.
+- **Key Blind-Audit Fixes (16 total across 15 batches)**:
+  - `02-bac2-2014.md`: `កប់បង្កប់` → `កបង្កប់` (`p10`), `(ស្លៀកមុទ្វេ)` → `(ស្ពៀរកម្មទ្វេ)` (`p11`).
+  - `03-bac2-2015.md`: Preserved source typos verbatim (`បេក្ខជ`, `អាឡានី`, `ត្រូវក្លាយជា`).
+  - `04-bac2-2016.md`: 2× `ស្រទាប់ស្តោត` → `ស្រទាប់ស្ពោត` (`p19`).
+  - `05-bac2-2017.md`: `សរីរាង្គ` → `សេរីរាង្គ` (`p26` verbatim match).
+  - `06-bac2-2018.md`: Resolved `[?]` markers `កោសិកាធ្មួល` (2×, `p30`) and `ស្មែ` (`p31`); removed empty `\text{}` (`p33`).
+  - `07-bac2-2019.md`: `សារសារាយ` → `សារសាយ` (`p36`).
+  - `09-practice-exam-02.md`: `អ៊ីឡូដង់សែរ៉ង` → `អ៊ីឡូឡង់សែរ៉ង` (`p48`).
+  - `10-practice-exam-03.md`: Resolved `[?]` on `p55` to `ជួរ`.
+  - `12-practice-exam-05.md`: 2× `លោកអារី` → `លោកអារ៉ី` (`p63`, `p64`).
+  - `13-practice-exam-06.md`: **`60នាទី` → `90នាទី`** (`p68` header box, confirmed on zoomed crop).
+  - `14-practice-exam-07.md`: `អាំងទែហ្វីគីន` → `អាំងទែហ្វឺគីន` (`p74`) and removed stray backticks around `110` (`p75`).
+  - `00`, `01`, `08`, `11`: Verified 0 OCR errors against high-resolution PNGs.
+- **Notable Source-Book Typos Preserved Verbatim**: `2A + AC = M` (`p06`); Bac II 2014 & Practice Exam 6 Q.I/III ask about thyroid (`ទីរ៉ូអ៊ីត`) while answering parathyroid (`ប៉ារ៉ាទីរ៉ូអ៊ីត`); 2014 `ℓ = 102 mm` (before `1020 mm`), `6 × 10^2` (for `6 × 10^4`); 2015 dipeptide prints two `-CH_3` groups, `2440/80 = 30.6`; 2016 `1nm = 10^-3 nm`, `U = 1200 - 800 = 400` (box gives `300`); 2018 & Exam 6 `U = 50/20 = 5%`, `110 ជំហាន` (for `1100`); 2019 `2(235) + 3(375) = 1875`, `C = G = 6 × 10^5` (for `4 × 10^5`); Exam 2 swaps `U`/`C` in box and computes `300 - 2 = 198`; Exam 4 `9000` (for `900`) and `2700 - 200 = C`; Exam 7 `0.408 μm = 4080 nm`, `23400` (for `234000`), and copy-pasted box in VIII.ខ.
+- **Checks**: `node scripts/ocr-check.mjs "sources/ocr/biology/ជីវវិទ្យា_វិញ្ពាសាត្រៀមថ្នាក់វិទ្យាសាស្រ្ត (2)"` (`16 pages checked, 0 to look at by hand`), `npm run check:digits` (`0 Khmer numerals`).
+
+
 ## 27 Dec 2026: Biology ADN Exercises Book (លំហាត់ ADN - គ័ណ គារ៉ូ.pdf, 100% Complete, OCR & Audit)
 
 Commit: Pending. **No database step needed.**
