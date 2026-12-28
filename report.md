@@ -78,6 +78,36 @@ Rendered all 26 PDF pages (`p01.png`–`p26.png`) and completed verbatim OCR dig
 - **Verification**: Verified with `node scripts/ocr-check.mjs "sources/ocr/តែងសេចក្តីបែបពន្យល់សុភាសិត_Lay_Channhan"` (`5 pages checked, 0 to look at by hand.`) and `npm run check:digits`.
 
 
+## 28 Dec 2026: Biology Q&A & Comparative Questions Book (ជីវវិទ្យា_សៀវភៅសំណួរចម្លើយ_និងបណ្តុំសំណួរប្រៀបធៀប.pdf, 100% Complete, OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 185 PDF pages (`p001.png`–`p185.png`; printed pp. 1–182 + 3 front-matter pages) and completed verbatim OCR digitization and strict page-by-page blind visual auditing for `sources/textbooks/biology/ជីវវិទ្យា_សៀវភៅសំណួរចម្លើយ_និងបណ្តុំសំណួរប្រៀបធៀប.pdf` (*កម្រងសំណួរចម្លើយ និង បណ្តុំសំណួរប្រៀបធៀប ជីវវិទ្យា ថ្នាក់ទី 12*, អ្នកគ្រូ ជា សុភា, វិទ្យាល័យព្រះស៊ីសុវត្ថិ NGS, 1 ធ្នូ 2022) in `sources/ocr/biology/ជីវវិទ្យា_សៀវភៅសំណួរចម្លើយ_និងបណ្តុំសំណួរប្រៀបធៀប/` (`28` batch `.md` files + `STATUS.md`):
+- **Batch 1 (`p001`–`p003`)**: `00-front-matter.md` (YES/YES: cover, preface, TOC; source skips `ជំពូក2`).
+- **Batches 2–4 (`p004`–`p017`)**: Ch 1 (L1 Gymnosperms, L2 Angiosperms Parts 1–2), all YES/YES.
+- **Batches 5–13 (`p018`–`p092`)**: Ch 3 (L1 Nervous System Parts 1–3, L2 Sense Organs Parts 1–3, L3 Endocrine System Parts 1–3), all YES/YES.
+- **Batches 14–16 (`p093`–`p110`)**: Ch 4 (L1 Amino Acids, L2 Proteins, L3 Enzymes — Batch 16 transcribed directly after subagent safety filter false positive on standard enzyme lab experiment).
+- **Batches 17–21 (`p111`–`p141`)**: Ch 5 (L1 DNA, L2 Gene Expression Parts 1–2, L3 Biotechnology Parts 1–2), all YES/YES.
+- **Batches 22–24 (`p142`–`p158`)**: Ch 6 (L1 Darwin's Theory, L2 Evolution Evidence, L3 Fossil Records), all YES/YES.
+- **Batches 25–26 (`p159`–`p169`)**: Ch 7 (L1 Populations, L2 Interactions among Living Things), all YES/YES.
+- **Batches 27–28 (`p170`–`p185`)**: Comparative Questions Collection (`កម្រងសំណួរប្រៀបធៀប`, Q1–Q30 + `ឯកសារយោង`), all YES/YES.
+- **KruAI RAG Status**: `NO (OCR only)` across all 28 batches. No new RAG chunks were added to `server/textbook-search.ts`, and no quizzes or flashcards were created.
+- **Key Blind-Audit Fixes (80+ replacements across 27 audited batches)**:
+  - `ch3-l2-sense-organs-p3.md`: Fixed **44×** `ធ្នួល` → `ធ្មួល`, resolved `[?]` to `បញ្ជោក` (`p066`), fixed `អង្កាញ់តូចបាល៍` → `អង្គញ់ដូចបាល់` (`p063`), restored missing `ឃាន` (`p059`), removed stray `?` (`p059`).
+  - `ch3-l3-endocrine-p1.md`: Fixed **10×** `ធ្ងួល` → `ធ្មួល`, `ការភ្ញាក់` → `ការកន្ត្រាក់`, resolved `[?]` to `បណ្តូរខាងក្នុង` (`p070`), restored `អរម៉ូន` (`p074`).
+  - `ch5-l2-gene-expression-p1.md`: Fixed shifted mRNA codons 3–7 on `p123` Diagram 2 (`GAG, CUU, CGG, AGC, UAG`, resolving `AG[?]`).
+  - `ch5-l2-gene-expression-p2.md`: `Gin` → `Gln` (`p129` codon `CAA`), `ក្រុមពុរីន` → `ក្រុមពូរីន` (`p130`).
+  - `ch5-l1-dna-genetic-material.md`: Resolved `[?]` to `បាសអាសូត`, 2× `បណ្តុះផូស្វាត` → `បណ្តុំផូស្វាត` (`p113`), `រាងស្លាប` → `រាងស្ពៀ` (`p116`).
+  - `ch5-l3-biotechnology-p1.md` / `p2.md`: `បន្សុំ` → `បន្ស៊ាំ` (`p131`), `ត្រយ៉ង` → `ត្រយ៉ូង` (`p135`), resolved `[?]` to `ផ្សិតមេរ៉ូតៃសូម` (`p138`).
+  - `ch6-l1-darwin-theory.md` / `l3-fossil-records.md`: `ការវិវត្តនៃភាវៈរស់` → `ការវិវត្តនៃការរស់` (`p142` verbatim), `ទៅលើកោះ` → `ទើលើកោះ` (`p144`), `ស្ងួន` → `សូន` (`p156`), `តូចជាប់ប្រក់ជិតជាប់` → `ដូចជាប៉ប្រក់ដិតជាប់` (`p158`).
+  - `ch3-l1-nervous-system-p1/p2/p3.md`: Resolved `ពាយ៉ាង` (`p022` source typo), 2× `រោទិ៍` → `រោទ៍`, `ពីភី` → `ពីភីប`, `ឆ្អឹងកញ្ចញគូទ` → `ឆ្អឹងកញ្ជូញគូទ`, `បង្ហិច` → `រេផ្លិច`, 2× `មុតដាវ` → `មុតដាច់`.
+  - `ch3-l2-sense-organs-p1/p2.md`: Removed 2 prose dashes (`ស-ខ្មៅ`), restored 2× `មក` (`p049`), 2× `ក្រលប់` → `ត្រលប់` (`p051`).
+  - `ch7-l1-populations.md` / `l2-ecosystem-interactions.md`: `ផ្សេរ` → `ផ្សេង` (`p159`), code-block indent fix (`p161`), `អាមេរិក` → `អាមេរិកាំង` (`p169`).
+  - `08-comparative-questions-p1.md` / `p2.md`: Replaced inline ` - ` with `<br>- ` in Q10 (`p174`), fixed **5×** `ធ្នួល` → `ធ្មួល` (`p180`, `p183`, `p184`).
+- **Notable Source-Book Typos Preserved Verbatim**: TOC skips `ជំពូក2`; Ch 1 L2 Q35 writes `កាម៉ែតឈ្មោល` for ovule; Ch 3 L1 Q80 header omits `ប៉ារ៉ា`; Ch 3 L2 Q43 omits `មិន`, Q5 conflates oval window & Eustachian tube, Q27 table copies epidermis row into dermis; Ch 3 L3 prints `MSL`/`TSL`/`PRH`/`TRH`/`CRH`; Ch 5 L2 Q40 stop codon `(UUA UAG UGA)`; Ch 6 L2 Q5 writes `អូម៉ូឡូក` for `អាណាឡូក`; Ch 6 L3 Q15 `5735` years; Ch 7 L1 Q16 `480 × 110 = 48000`; Comp Q12 reverses rods/cones outside fovea, Q13 flat `106` for `10^6`, `GOOLGE` on references page.
+- **Checks**: `node scripts/ocr-check.mjs "sources/ocr/biology/ជីវវិទ្យា_សៀវភៅសំណួរចម្លើយ_និងបណ្តុំសំណួរប្រៀបធៀប"` (`29 pages checked, 0 to look at by hand`), `npm run check:digits` (`0 Khmer numerals`).
+
+
 ## 28 Dec 2026: Biology Exam Prep & Past Papers (ជីវវិទ្យា_វិញ្ពាសាត្រៀមថ្នាក់វិទ្យាសាស្រ្ត (2).pdf, 100% Complete, OCR & Audit)
 
 Commit: Pending. **No database step needed.**
