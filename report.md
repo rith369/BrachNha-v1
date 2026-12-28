@@ -16,6 +16,19 @@ Each entry lists the commit it landed in, so you can match it to a version of th
 > record of the order things happened, not as something you can look up.
 
 
+## 28 Dec 2026: MoEYS Grade 12 Physics Exam Collection (វីញ្ញាសារូបវិទ្យា moeys.pdf, 171 Pages, 100% Complete, OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 171 PDF pages (`p001.png`–`p171.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing for `sources/textbooks/physics/វីញ្ញាសារូបវិទ្យា moeys.pdf` (*កម្រងវិញ្ញាសារូបវិទ្យា សម្រាប់ត្រៀមប្រឡង សញ្ញាបត្រមធ្យមសិក្សាទុតិយភូមិ ថ្នាក់ទី 12*, គ្រឹះស្ថានបោះពុម្ពនិងចែកផ្សាយ MoEYS / PDH, 2019, compiled by ទូច ចាន់ទុំ, edited by ស៊ឹម ចាន់ធី) in `sources/ocr/physics/វីញ្ញាសារូបវិទ្យា moeys/` (`22` batch `.md` files + `STATUS.md`):
+- **Batch 1 (`p001`–`p008`)**: `01-front-and-p004-p008.md` (YES/YES; cover, title/copyright page, preface, 25 Jul 2011 Social Science exam & solutions).
+- **Batches 2–21 (`p009`–`p169`)**: `02-p009-p016.md` through `21-p161-p169.md` (all YES/YES; 2011–2013 national exams and MoEYS practice exams with worked solutions, formulas, and diagram descriptions).
+- **Batch 22 (`p170`–`p171`)**: `22-back-cover-p170-p171.md` (YES/YES; PDH Bookshop back cover, ISBN `9789924505303`, and blank final page).
+- **KruAI RAG Status**: `NO (OCR only)` across all 22 batches. No new RAG chunks added to `server/textbook-search.ts`, and no quizzes/flashcards created.
+- **Audit Highlights**: Fixed Khmer spelling/subscript misreads (`រំយោល` -> `លំយោល`, `ផ្តេក` -> `ផ្ដេក`, `ផ្តល់` -> `ផ្ដល់`, `ផ្តុំដេក` -> `ផ្គុំដេក`, `ប្រណែល` -> `ប្រេណែល`/`ហ្វ្រេណែល`, `ចុងសង្វាង` -> `ចុងសងខាង`, `ស្នៀ` -> `ស្ពៀ`, `បាតឺរី` -> `បាទីរី`, `ស៊ិច` -> `ស៊ីច`, `គំណាតផាស` -> `គម្លាតផាស`, `របុំបឋម` -> `របុំមធ្យម`), fixed diagram current/arrow directions (`p005`, `p059`, `p062`, `p089`, `p139`, `p142`, `p143`), fixed missing exponent/prime/subscript typos (`p101`, `p123`, `p126`), replaced the corrupted legacy-font glyph `[?]` on `p118.png` with `[អក្សរខូចទ្រង់ទ្រាយពុម្ព]`, and preserved printed MoEYS textbook math typos verbatim.
+- **Verification**: `node scripts/ocr-check.mjs "sources/ocr/physics/វីញ្ញាសារូបវិទ្យា moeys"` (`23 pages checked, 0 to look at by hand.`), `npm run check:digits`, `npx oxlint`, and `npx tsc -b`.
+
+
 ## 28 Dec 2026: Complex Numbers Argument & Trig Cheat Sheet (ចំនួនកុំផ្លិច (arg).pdf, សុវណ្ណ រិទ្ធា, 1 Page) (100% Complete, OCR & Audit)
 
 Commit: Pending. **No database step needed.**
