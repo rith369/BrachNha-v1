@@ -16,6 +16,16 @@ Each entry lists the commit it landed in, so you can match it to a version of th
 > record of the order things happened, not as something you can look up.
 
 
+## 28 Dec 2026: Complex Numbers Argument & Trig Cheat Sheet (ចំនួនកុំផ្លិច (arg).pdf, សុវណ្ណ រិទ្ធា, 1 Page) (100% Complete, OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered the 1-page landscape PDF (`p1.png`) and completed verbatim OCR digitization and blind visual auditing for `sources/textbooks/math/ចំនួនកុំផ្លិច (arg).pdf` (by សុវណ្ណ រិទ្ធា `@math_problems_solutions`) in `sources/ocr/math/ចំនួនកុំផ្លិច (arg)/` (`01-complex-numbers-arg-cheatsheet.md` and `STATUS.md`):
+- Covers all 5 columns: conjugate/opposite/equality, algebraic & trigonometric forms, powers of `i`, quadratic equations with `Delta < 0`, `+`/`-`/`×`/`÷` operations, special trigonometric conversions, modulus/argument rules, `n*pi` & quadrant/angle shortcuts, angle-sum identities, special-angle table, and 16 core trig identities.
+- Preserves printed sheet typos verbatim with inline Khmer notes (`cos(pi/2 + theta) = -cos(theta)` instead of `-sin(theta)`, `cos(3x) = 4cos(x) - 3cos^3(x)` instead of `4cos^3(x) - 3cos(x)`, repeated `ទម្រង់`, `a`/`b` absolute-value note, and `n` even/odd note).
+- **KruAI RAG Status**: KruAI RAG: NO (OCR only). No new RAG chunks added to `server/textbook-search.ts`, and no quizzes/flashcards created.
+
+
 ## 27 Dec 2026: Selected Math Problems Grade 12 (លឹម ផល្គុន · 300 Fully Solved Problems · Ch1 Extract, 80 Pages) Batches 0 to 8 (100% Complete, OCR & Audit)
 
 Commit: Pending. **No database step needed.**
