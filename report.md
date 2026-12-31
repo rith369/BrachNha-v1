@@ -16,6 +16,24 @@ Each entry lists the commit it landed in, so you can match it to a version of th
 > record of the order things happened, not as something you can look up.
 
 
+## 31 Dec 2026: Biology Formulas Booklet (រូបមន្ត_ជីវ_ទី_១២_ធូ_ភន_RUPP.pdf, 46 Pages, 100% Complete, OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 46 PDF pages (`p01.png`–`p46.png`; cover + printed pp. 1–45) and completed verbatim OCR digitization and strict page-by-page blind visual auditing for `sources/textbooks/biology/រូបមន្ត_ជីវ_ទី_១២_ធូ_ភន_RUPP.pdf` (*រូបមន្តជីវវិទ្យា ត្រៀមប្រឡងបាក់ឌុប ថ្នាក់ទី 12*, សាស្ត្រាចារ្យ ធូ ភន, RUPP / សាលាជ័យថាវី) in `sources/ocr/biology/រូបមន្ត_ជីវ_ទី_១២_ធូ_ភន_RUPP/` (`5` batch `.md` files + `STATUS.md`) — completing **8 of 8** biology PDFs in `sources/textbooks/biology/`:
+- **Batch 1 (`p01`–`p10`)**: `01-dna-and-gene-expression-p1.md` (YES/YES: cover + ADN & gene expression formulas `[1]`–`[17]`).
+- **Batch 2 (`p11`–`p19`)**: `02-dna-and-gene-expression-p2.md` (YES/YES: `[17]` cont.–`[36]`, translation, masses, codons, ribosomes).
+- **Batch 3 (`p20`–`p28`)**: `03-genetics-and-inheritance-p1.md` (YES/YES: `[37]`–`[38]`, unit conversion table, KHLAZ ad page, Mendel's 3 laws, Monohybrid `[1]`–`[6]`).
+- **Batch 4 (`p29`–`p37`)**: `04-genetics-and-inheritance-p2.md` (YES/YES: Monohybrid `[7]`–`[8]`, Dihybrid, Trihybrid, Linked genes & crossing over).
+- **Batch 5 (`p38`–`p46`)**: `05-amino-acids-and-closing.md` (YES/YES: Gene interactions, sex-linked inheritance, test cross, 64-codon table, and 20 amino acid structures).
+- **KruAI RAG Status**: `NO (OCR only)` across all 5 batches. No new RAG chunks added to `server/textbook-search.ts`, and no quizzes or flashcards created.
+- **Key Blind-Audit Fixes (4 total across 5 batches)**:
+  - `02-dna-and-gene-expression-p2.md`: 4× `ប្រូតេអ៊ីន` → `ប្រូតីត` (`p15` `[24]`/`[25]` boxes and `p17` teacher note) to match PNG verbatim.
+  - `01`, `03`, `04`, `05`: Verified 0 OCR errors against high-resolution PNGs.
+- **Notable Source-Book Typos Preserved Verbatim**: `[8]` repeats `= 2A + 3G` (`p05`); `[10]` writes `សមាមាត្រភាគ` and gives `m` instead of `C_ARNm` (`p06`–`p07`); `[12]`–`[13]` print `%2A + %2C = 100%`; `[18]` prints `(C + U)_ARNm` for `(C + G)_ARNm` (`p12`); `[20]` writes `ADN` for `ARNm` (`p13`); `[30]` prints `ℓ_ARN` for `ℓ_ARNm` (`p17`); `p21` writes `លេគុលទឹក` and capital `Cm`; `p27` and `p29` print `2AA` instead of `2Aa`; `p31` prints `របៀបកេលទ្ធផលកូន` and `A | A` for `A | A'`; `p39` `3(aab-)` for `3(aaB-)`, `p40` `aaBB` for `aabb`; `p41` `F = AaBa × AaBb` and `រោមក្រមន`; `p42` prints `♀: XX / ♂: XY` under birds/butterflies; `p44` codon table prints `FAU` for `GAU`, `Sructure` for `Structure`; `p45`–`p46` `Asparagin`, Val/Ile/Met/Arg minor structure typos, `Proline+`.
+- **Checks**: `node scripts/ocr-check.mjs "sources/ocr/biology/រូបមន្ត_ជីវ_ទី_១២_ធូ_ភន_RUPP"` (`6 pages checked, 0 to look at by hand`), `npm run check:digits` (`0 Khmer numerals`).
+
+
 ## 28 Dec 2026: MoEYS Grade 12 Physics Exam Collection (វីញ្ញាសារូបវិទ្យា moeys.pdf, 171 Pages, 100% Complete, OCR & Audit)
 
 Commit: Pending. **No database step needed.**
