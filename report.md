@@ -16,6 +16,24 @@ Each entry lists the commit it landed in, so you can match it to a version of th
 > record of the order things happened, not as something you can look up.
 
 
+## 31 Dec 2026: Chemistry Summary (Chemistry summary.pdf, 56 Pages, 100% Complete, OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Finished transcribing and strictly blind-auditing the remaining 10 lessons (`p18`–`p56`, Chapters 3–5) of `sources/textbooks/chemistry/Chemistry summary.pdf` (MoEYS 2014–2015 Grade 12 Chemistry Summary & Sample Problems) in `sources/ocr/chemistry/Chemistry summary/` — bringing all **14 of 14 lessons (`p01`–`p56`)** to `YES | YES` in `STATUS.md`:
+- **Chapter 3 (Acids & Bases, `p18`–`p28`)**: `chapter3-lesson1-acid-base-theories.md` (YES/YES), `chapter3-lesson2-acid-base-reactions.md` (YES/YES), `chapter3-lesson3-aqueous-solutions-ph.md` (YES/YES), `chapter3-lesson4-acid-base-titrations.md` (YES/YES).
+- **Chapter 4 (Chemical Equilibrium, `p29`–`p40`)**: `chapter4-lesson1-chemical-equilibrium.md` (YES/YES), `chapter4-lesson2-equilibrium-shifts.md` (YES/YES), `chapter4-lesson3-acid-base-salt-equilibrium.md` (YES/YES).
+- **Chapter 5 (Organic Chemistry, `p41`–`p56`)**: `chapter5-lesson1-esters-fats-oils.md` (YES/YES), `chapter5-lesson2-aliphatic-nitrogen-derivatives.md` (YES/YES), `chapter5-lesson3-aromatic-compounds.md` (YES/YES).
+- **KruAI RAG Status**: `NO (OCR only)` across all 14 lessons. No new RAG chunks added to `server/textbook-search.ts`, and no quizzes/flashcards created.
+- **Key Blind-Audit Fixes**:
+  - `chapter3-lesson1-acid-base-theories.md`: Fixed ASCII Lewis diagram alignment on `p21.png`.
+  - `chapter5-lesson1-esters-fats-oils.md`: Fixed 3 real Khmer OCR errors verified on 4x crops: `ស្អិត` → `ស៊ូត` (`p41.png`), `សូដ្យូមដូដេគីលបង់សែនស៊ុលផូណាត` → `សូដ្យូមប៉ង់ដេគីលបង់សែនស៊ុលផូណាត` (`p45.png`), and `បង្កាំង` → `បង្ខាំង` (`p46.png`).
+  - `chapter5-lesson3-aromatic-compounds.md`: Corrected the benzaldehyde bromination diagram description on `p55.png` from meta to para (`p-ប្រូម៉ូបង់សាល់ដេអ៊ីត`).
+  - Printed source-book typos were preserved verbatim across Chapters 3–5 (e.g., `p26` `= 1.213 × 10^-7 =` and `pH = 7.25`; `p27–p28` `កូឡាប` and `0.338 M`; `p30–p31` `ការការបង្កើត`, `ចំនុះ`, `រីសការ៉េ`; `p34–p35` `យ)` instead of `ឃ)`, `2H2O(l)`, `NaCl(aq)`; `p39` `NH4Cl` labeled `បាស` and `NaCO3`; `p43` `CH2-(CH2)14COOH`; `p45` `-0SO3-` and `សង្ក័សី`; `p47–p48` `យ.`, skipped `1.4`; `p52` `ផេនីឡាមីន`; `p53` `ទីតាំងអរតូ(0)`).
+- **Note on `Past Exam Papers/2015.pdf`**: `08-english.md` (`p21.png`) remains blocked by automated content safety filters and cannot be read directly; it needs manual transcription if desired.
+- **Verification**: `node scripts/ocr-check.mjs "sources/ocr/chemistry/Chemistry summary"` (only the legitimate `\underset{(2)}{\overset{(1)}{\rightleftharpoons}}` numbered equilibrium arrows in Ch4 L1–L3 flagged), `npm run check:digits`, `npx oxlint`, and `npx tsc -b`.
+
+
 ## 31 Dec 2026: Selected Physics Exams Vol. 1 (វិញ្ញាសារូបវិទ្យា_ភាគ១.pdf, 167 Pages, 100% Complete, OCR & Audit)
 
 Commit: Pending. **No database step needed.**
