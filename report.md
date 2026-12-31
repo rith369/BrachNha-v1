@@ -16,6 +16,22 @@ Each entry lists the commit it landed in, so you can match it to a version of th
 > record of the order things happened, not as something you can look up.
 
 
+## 31 Dec 2026: Selected Physics Exams Vol. 1 (វិញ្ញាសារូបវិទ្យា_ភាគ១.pdf, 167 Pages, 100% Complete, OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 167 PDF pages (`p001.png`–`p167.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing for `sources/textbooks/physics/វិញ្ញាសារូបវិទ្យា_ភាគ១.pdf` (*វិទ្យាសាស្ត្រ រូបវិទ្យា ថ្នាក់ទី 12: វិញ្ញាសា ភាគ 1*, 2022, រៀបរៀងដោយ៖ គង់ ស៊ីនីន, Physics House (ផ្ទះរូបវិទ្យា)) in `sources/ocr/physics/វិញ្ញាសារូបវិទ្យា_ភាគ១/` (`21` batch `.md` files + `STATUS.md`):
+- **Front Matter & TOC (`p001`–`p010`)**: `00-front-matter.md` (YES/YES: cover series list, blank pages, preface, review committee, acknowledgements, and 30-exam TOC + references).
+- **Exams 01–30 & References (`p011`–`p167`, 20 batches)**: `exam-01-02.md` through `exam-30-and-refs.md` (all YES/YES: 30 selected Bac II / scholarship / competition physics exams with worked solutions, diagrams, and 7 reference entries).
+- **KruAI RAG Status**: `NO (OCR only)` across all 21 batches. No new RAG chunks added to `server/textbook-search.ts`, and no quizzes/flashcards created.
+- **Key Blind-Audit Fixes**:
+  - `00-front-matter.md`: Fixed inner cover bullet lists on `p001`, reviewer name `ណួ` → `ណូ` on `p005`, and restored missing `ា` in `វិញ្ញាសារូបវិទ្យា` across all 30 TOC rows (`p009`–`p010`).
+  - Khmer OCR/subscript fixes across exams: `ស្នៀ` → `ស្ពៀ` (`exam-01-02`, `exam-07`, `exam-10`, `exam-14-15`), `បុំ` → `របុំ` (`exam-01-02`, `exam-05-06`, `exam-16-17`), `បណ្តែណ`/`បណ្តែន` → `បណ្ណែន` (`exam-01-02`, `exam-10`, `exam-22-23`), `កន្លែក` → `កន្ថែក` (`exam-10`), `ឬស` → `ឫស` and `ស្ននតថា` → `ស្មនតថា` (`exam-03`), `រលកជង្រ្ជំ` → `រលកជញ្ជ្រំ` (`exam-19`), `ជើង` → `ផើង` (`exam-26-27`), `សៀគ្វី` → `ស្ពៀ` (`exam-28-29`), `ផ្គីប` → `ផ្អឹប`, `ផ្ញាប់` → `ឆ្នាប់`, `តង់ស្យូវ` → `តង់ស្យុ`, `រុំកាលដាល` → `រុំរីករាលដាល`, `រំញ័រ` → `រញ្ជួយ`, `ទិសដៅតណ្ហិត` → `ទិសដៅចលនាភាគល្អិត`, restored missing `ា` in `វិញ្ញាសា` titles (`exam-04`, `exam-08`, `exam-11-12`).
+  - Formatting cleanups: fixed standalone `$$...$$` trailing text (`exam-05-06`, `exam-09`), replaced `$T = \text{const}$` with `$T =$ ថេរ` (`exam-09`), moved Khmer unit `ជុំ/វិនាទី` outside KaTeX (`exam-26-27`), removed word-separating dash on `p163` (`exam-30-and-refs`).
+  - Notable printed source-book typos/errors were preserved verbatim (e.g., Exam 01 `5.0×10^25 T` and `758.22` vs `578.22`; Exam 07 inverted `v = k/ω`; Exam 12 `Q_c = 2700 - 207.9`; Exam 19 answer key titled `20`; Exam 21 `e = 1 - 500/1600`; Exam 25 swapped isobaric/isochoric formulas & graphs; Exam 28 `4√28 sin(...)`; Exam 30 `n = 0.5` vs `0.05` and reversed P-V arrow).
+- **Verification**: `node scripts/ocr-check.mjs "sources/ocr/physics/វិញ្ញាសារូបវិទ្យា_ភាគ១"` (`22 pages checked, 0 to look at by hand.`), `npm run check:digits`, `npx oxlint`, and `npx tsc -b`.
+
+
 ## 31 Dec 2026: Biology Formulas Booklet (រូបមន្ត_ជីវ_ទី_១២_ធូ_ភន_RUPP.pdf, 46 Pages, 100% Complete, OCR & Audit)
 
 Commit: Pending. **No database step needed.**
