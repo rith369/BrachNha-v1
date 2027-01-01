@@ -16,6 +16,60 @@ Each entry lists the commit it landed in, so you can match it to a version of th
 > record of the order things happened, not as something you can look up.
 
 
+## 1 Jan 2027: 2019 MoEYS Bac II Exam Papers & Official Scoring Rubrics (`ប្រធានវិញ្ញាសា_និង_អត្រាកំណែ_ឆ្នាំ_២០១៩.pdf`, 100% Complete, OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 71 PDF pages (`p01.png` to `p71.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing (using contrast-enhanced zoomed crops for cursive handwriting and committee signatures) for `sources/textbooks/past paper answer how they give the scores/ប្រធានវិញ្ញាសា_និង_អត្រាកំណែ_ឆ្នាំ_២០១៩.pdf` (MoEYS `នាយកដ្ឋានកិច្ចការប្រឡង`, 19 August 2019 session; Science & Social Science tracks; Mathematics absent from PDF) in `sources/ocr/past paper answer how they give the scores/ប្រធានវិញ្ញាសា_និង_អត្រាកំណែ_ឆ្នាំ_២០១៩/` (`17` `.md` files including `STATUS.md`):
+- **Science Track (`p01` to `p38`)**:
+  - `01-cover-and-science-schedule.md` (`p01` to `p02`, `YES / YES`): fixed footer colon/diacritic punctuation (`ៈ` vs `:`).
+  - `02-science-history.md` (`p03` to `p08`, `YES / YES`): fixed `ប្រជាប្រាស្ត្រ` → `ប្រជារាស្ត្រ`, `ទាមទាររាជ្យបរិបូរណ៍` → `ទាមទារឯករាជ្យបរិបូរណ៍`, `សន្ធិសីទ` → `សន្និសីទ`, and resolved `[?]` → `ឯកភាព`. Preserved source typos (`នរោត្តសីហនុ`, `ដីស្រែចំការ`).
+  - `03-science-biology.md` (`p09` to `p16`, `YES / YES`): 12 fixes including `ការរ៉េ` → `ការេ` (preserved printed typo), restored `ម្ខាង`, `តែ`, `បាស` (2×), `ដែលគិត` → `ដែលគេ`, `ណឺរ៉ូ` → `ណឺរ៉ូន`, `ជំរុញ` → `ធ្វើឲ្យ`, and resolved 6 `[?]` markers (`ឬ ពពុះតូចៗ)`, `កកើតឡើង`, `ឥទ្ធិពល pH`, `របស់ ADN`, `សរសេរ លើក្រោម`, `ប្រធានមណ្ឌល កំណែ`).
+  - `04-science-chemistry.md` (`p17` to `p21`, `YES / YES`): restored missing `នៃ` and `:`, fixed `ប្រពីលអាសេតាត` → `ប្រូពីលអាសេតាត`, and resolved `[?]` signature names (`ខែម . អមរី`, `យស់ សុភារ៉ាវុធ`). Preserved source quirks (`BaSO4(aq)`, omitted `2H3O+` in rubric, `Rd = 60.%`).
+  - `05-science-english.md` (`p22` to `p23`, `YES / YES`): resolved `ចម្លើយ C. ជាចម្លើយត្រឹមត្រូវ` and `គោរពជូន រ. ពិនិត្យ និង សម្រេច ។`; preserved source quirks (`My parent often does`, `ប្រលង`, `Past 3`).
+  - `06-science-french.md` (`p24` to `p26`, `YES / YES`): resolved `ស៊ុង. សាន` and `អួង. ចាន់ប៉ូលីណេត`, and restored `K.` signature vs false `ឯកភាព`; preserved `le réparé`.
+  - `07-science-khmer.md` (`p27` to `p31`, `YES / YES`): fixed `អំពើ` → `ទង្វើ` (3×), `តស៊ូ` → `តតាំង` (2×), `មាយាទាវ` → `ម្តាយទាវ`, removed hallucinated `ពិន្ទុ 10`, fixed `យើងឱ្យសិក្សាស្រាវជ្រាវ`, `អក្ខរាស្អាត` → `អក្សរស្អាត`, and resolved 4 `[?]` phrases (`មូលហេតុទំនាស់`, `ព្រះរាជាខ្មែរ`, `ស្នាដៃ`, `ស្ថានភាពសង្គម`). Preserved `សេហា` and `នឹង`.
+  - `08-science-physics.md` (`p32` to `p38`, `YES / YES`): fixed `រេស៊ីស្ដង់` → `រេស៊ីស្តង់` (5×) plus colon and numbering `3-`; preserved `J/mol` and `10^{-1} m` rubric quirks.
+- **Social Science Track (`p39` to `p71`)**:
+  - `09-social-schedule.md` (`p39`, `YES / YES`): fixed footer `អ៊ីមែល:` → `អ៊ីមែលៈ` and `គេហទំព័រ ៖` → `គេហទំព័រ :`.
+  - `10-social-earth-science.md` (`p40` to `p44`, `YES / YES`): fixed `កម្ដៅ` → `កម្តៅ`, `សកម្មភាព: មាន` → `សកម្មភាពភាវៈ មាន`, and resolved `ធ្យូងថ្ម`, `វាយភាពឈើ`, and `ណារ៉េត ប៉ូលីវីន`; preserved `រុក្ខជាតិសារមាន`, `អក្សទ្រេត`.
+  - `11-social-history.md` (`p45` to `p50`, `YES / YES`): fixed `សន្និសិទ្ធ` → `សន្និសិទ្ធិ` (printed typo preserved over missing vowel) and `មាស កិរុណ` → `មាស ភិរុណ`; preserved `ភ្លក់ភ្លើង`, `9កើត`.
+  - `12-social-geography.md` (`p51` to `p54`, `YES / YES`): 14 handwritten content fixes (`មានច្រកព្រំដែន`, `ការដ្ឋានផ្ទាល់`, `ភោជនីយដ្ឋាន`, `នៃប្រជាជនសកម្ម`, `ខេត្តក្រចេះ`, `ការអភិវឌ្ឍប្រទេសជាតិ`, `មនុស្សនាំគ្នារានព្រៃឈើ`, `តាមផ្លូវទឹកនានា បំផ្លាញជីវិតនិងពូជមច្ឆជាតិ`, `ធាតុគន្លឹះទាំងបី`, etc.); preserved `គីរីរម្យ` and Q3 6/10-pt sum.
+  - `13-social-english.md` (`p55` to `p56`, `YES / YES`): resolved bottom-right `(សញ្ញា ✓)` and fixed handwritten `ប្រលង` header spacing.
+  - `14-social-french.md` (`p57` to `p59`, `YES / YES`): resolved committee names `ស៊ុង. សាន` and `អួង. ចាន់ប៉ូលីណេត`.
+  - `15-social-morals-civics.md` (`p60` to `p64`, `YES / YES`): fixed `ដាប់` → `ជាប់`, resolved `ម៉ុម វ៉ែត` and `សម្រួលគ្នាសម្រេច ។`, and moved inline `-` to leading bullets.
+  - `16-social-khmer.md` (`p65` to `p71`, `YES / YES`): fixed `គ.`, `និងពេលណាមួយ`, `ការបន់ស្រន់`, `ស្តីនាងហេង ឲ្យលឹម`, `ខ ពាក្យលំបាក`, and resolved `នូ . ប៊ុនធឿន`.
+- **KruAI RAG Status**: `NO (OCR only)` across all 16 batches (`server/textbook-search.ts` only contains Eng Lay 2014-2022 History Q&A summaries, not chunks from this official MoEYS scoring-rubric PDF). No new RAG chunks, quizzes, or flashcards created.
+- **Verification**: `node scripts/ocr-check.mjs "sources/ocr/past paper answer how they give the scores/ប្រធានវិញ្ញាសា_និង_អត្រាកំណែ_ឆ្នាំ_២០១៩"` (`17` `.md` files checked; only expected `[?]` markers for illegible cursive signatures/scribbles and KaTeX stacked functional-group formulas in Chemistry) and `npm run check:digits` (`✓ no Khmer numerals in 363 files, digits are Latin`).
+
+
+## 1 Jan 2027: Khmer Essay Collection (`កម្រងអត្ថបទតែងសេចក្តី.pdf`, 100% Complete, 206 Pages OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 206 PDF pages (`p001.png`–`p206.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing (using zoomed crops for watermarked/ambiguous Khmer clusters across rotated Wave 1 & Wave 2 subagent pairs) for `sources/textbooks/Khmer/កម្រងអត្ថបទតែងសេចក្តី.pdf` (*តែងសេចក្ដីខ្មែរ*, រៀបរៀងដោយ៖ តន វណ្ណធឿន, សាស្ត្រាចារ្យ អក្សរសាស្ត្រខ្មែរ (MKH)) in `sources/ocr/Khmer/កម្រងអត្ថបទតែងសេចក្តី/` (`22` `.md` files including `STATUS.md` — **21/21 batches `YES | YES`**):
+- **Key Blind-Audit Fixes (45+ OCR/subscript fixes across 21 batches)**:
+  - `B01` (`p001`–`p010`, 6 fixes): `ដង` → `ជួរ`, `កវីក` → `ករវីក`, `គហកិច្ច` → `គេហកិច្ច`, `ផ្ញើ` → `ធ្វើ`, `ប្រសិទ្ធិវិធី` → `ប្រើសន្តិវិធី`, `ចូសម្បទាន` → `ធូសម្បទាន`.
+  - `B02` (`p011`–`p020`, 9 fixes): `ឬកពារ` → `ឫកពារ`, `រើរវាយ` → `រវើរវាយ`, `សុផារ` → `សុបារ`, removed extra `នៅ` and `ក៏`, `ល្វែងក` → `លង្វែក`, `ឡោត` → `ផ្សោត`, `ល្បែងស៊ីសង` → `ល្បែងស្រីស្រា`, and corrected author name **`អន វណ្ណឌឿន` → `តន វណ្ណធឿន`** (also reconciled in `B03` `p022.png` and `STATUS.md`).
+  - `B03` (`p021`–`p030`, 3 fixes): `កតញ្ញា` → `កតញ្ញូ`, `ពិន័យ` → `ពីន័យ`, `ព្រះហឬទ័យ` → `ព្រះហឫទ័យ`.
+  - `B04` (`p031`–`p040`, 1 fix): `ជំនៀល` → `ដំនៀល`.
+  - `B05` (`p041`–`p050`, 3 fixes): `ស្នង` → `ស្នូង`, `កុកុដនេត្រ` → `កុក្កុដនេត្រ`, `ទ្រទង់` → `ទ្រទ្រង់`.
+  - `B06` (`p051`–`p060`, 5 fixes): `អ៊ិ-ណ` → `អ៊ី-ណ`, restored `ឱ្យ`, `ចន្លោះធ្លោយ` → `ថ្លោះធ្លោយ`, `កុម៉្មយ` → `កូម៉យ`, `កល្បិចផ្តាញ់ផ្តួល` → `កលល្បិចផ្ចាញ់ផ្ចាល`.
+  - `B07` (`p061`–`p070`, 5 fixes): `ត្រពំ` → `ក្រពំ`, `លេលក` → `លៃលក`, `ដាក់ដី` → `ដាក់ជី`, `ជានិត` → `ជានីត`, `រ៉េស៊ីដង់ស្ទី` → `រ៉េស៊ីដង់ស្តីទី`.
+  - `B08` (`p071`–`p080`, 1 fix): restored `ឌឺ` in `ធ្វើឌឺ`.
+  - `B09` (`p081`–`p090`, 2 fixes): `ធំសម្របសម្រួល` → `ចំសម្របសម្រួល`, `ជួនចំណាំណា` → `ជួនចំឆ្នាំណា`.
+  - `B11` (`p101`–`p110`, 1 fix): `និ ង` → ` និង`.
+  - `B12` (`p111`–`p120`, 2 fixes): `តាចឹម` → `តាចឺម` (×2).
+  - `B14` (`p131`–`p140`, 1 fix): `ស្បែនាងនាគ` → `ស្បៃនាងនាគ`.
+  - `B15` (`p141`–`p150`, 2 fixes): `ផ្អែកស្រូវអង្ករ` → `ផ្នែកស្រូវអង្ករ`, `អន្តការ` → `អន្ធការ`.
+  - `B18` (`p171`–`p180`, 5 fixes): `ពុំគូរ` → `ពុំគួរ`, `រៀងវិបល្លាស` → `រឿងវិបល្លាស`, `ជារាបណា` → `ដរាបណា`, `នឹងបានថា វប្បធម៌ដ៏ផូរផង់` → `ដឹងបានថា វប្បធម៌ដ៏ល្អផូរផង់`.
+  - `B19` (`p181`–`p190`, 2 fixes): `ឈ្នះឈ្នះ` → `ឈ្នះៗ`, `ពិតប្រាកដ` → `ពិតប្រាក` (matches source print).
+  - `B21` (`p201`–`p206`, 4 fixes): `ពព្វជិត` → `បព្វជិត`, `អ្នកស្អប់` → `អ្នកស្ងប់`, `ខ្លួននេននេនទុំមកដល់ត្បូងឃ្មុំនេនដីអាយ` → `ខ្លួននៃនេនទុំមកដល់ត្បូងឃ្មុំដែនដីអាយ`.
+- **Printed Source Typos Preserved Verbatim (flagged)**: `នាងសុបារសុប្បតី` (`p008`/`p015`), rubric sum `10+85+10=105` (`p033`), `ពនរក` (`p074`), `ពិបាកពិតចិត្ត` (`p091`), `ដិតជាមស្នាម` (`p099`/`p102`), `កន្លងផុស` (`p100`), `ប្រវញ្ញ` (`p131`–`p133`), `ប្រធាបបទ` (`p140`), `ខ.សេចក្តីបញ្ចប់` (`p151`), `អ៊ីនធើណោត` printed on `p158` (kept standard `អ៊ីនធើណែត` in `.md`), `ថ្លៃធ្នូរ` (`p164`), `ពន្ធធនាគារ` (`p193`/`p198`), `ក្រោតក្រែង` (`p187`), `អ្នកប្រតិបត្តិក្រឹតវិន័យ` (`p205`).
+- **KruAI RAG Status**: `NO (OCR only)` across all 21 batches. No new RAG chunks added to `server/textbook-search.ts`, and no quizzes/flashcards created.
+- **Verification**: `node scripts/ocr-check.mjs "sources/ocr/Khmer/កម្រងអត្ថបទតែងសេចក្តី"` (`22 pages checked, 0 to look at by hand.`) and `npm run check:digits` (`✓ no Khmer numerals in 363 files, digits are Latin`).
+
+
 ## 1 Jan 2027: Khmer Essay Study NIE&PSIS (`សិក្សាតែងសេចក្ដី_៥_ធ្នូ_២០២២ត្រៀមប្រឡងសញ្ញាបត្រមធ្យមសិក្សាទុតិយភូមិ.pdf`, 100% Complete, OCR & Audit)
 
 Commit: Pending. **No database step needed.**
@@ -27,7 +81,7 @@ Rendered all 34 PDF pages (`p01.png`–`p34.png`) and completed verbatim OCR dig
 - **Batch 4 (`p27`–`p34`)**: `04-essays-p27-p34.md` (`YES / YES`; `p34.png` blank except running header/footer). **5 edits**: `ដូចលើនេះ` → `ដូចខាងលើនេះ`, `មេគោឆ្អាត់` → `មេគោឆ្មាត់`, `ដកលខ្លួនថយ` → `ដលខ្លួនថយ`, `ហើរកញ្ជៀវឡូឡា` → `ហ៊ោរកញ្ជៀវឡូឡា`, `ដើររំខាន` → `ដើរជម្រឹត`.
 - **Printed Source Typos Preserved Verbatim (flagged)**: duplicate exam #3 (`p05`/`p07`), skipped exam #5 (`p15`), Democratic Kampuchea end year printed as 1975 (`p03`), 1999 instead of 1993 (`p04`), `នគរព្យុធ្យា` (`p06`/`p23`), `អង្គរ1ផ្អិល`/`អង្គរ1ផ្ដិល` (`p12`), `ដាំខ្មៃលើផ្នួល` (`p17`, flagged for manual check), `តើការរឿងទុំទាវ` (`p19`), `ជាលី B និងក្រស្នា` (`p28`), `តួខ័ន` (`p30`), `ពោញ្ញាណ` (`p31`), `តេជោដំដែនដិន` (`p33`).
 - **KruAI RAG Status**: `NO (OCR only)` across all 4 batches. No new RAG chunks added to `server/textbook-search.ts`, and no quizzes/flashcards created.
-- **Verification**: `node scripts/ocr-check.mjs "sources/ocr/Khmer/សិក្សាតែងសេចក្ដី_៥_ធ្នូ_២០២២ត្រៀមប្រឡងសញ្ញាបត្រមធ្យមសិក្សាទុតិយភូមិ"` (`5 pages checked, 0 to look at by hand.`) and `npm run check:digits` (`✓ no Khmer numerals in 363 files — digits are Latin`).
+- **Verification**: `node scripts/ocr-check.mjs "sources/ocr/Khmer/សិក្សាតែងសេចក្ដី_៥_ធ្នូ_២០២២ត្រៀមប្រឡងសញ្ញាបត្រមធ្យមសិក្សាទុតិយភូមិ"` (`5 pages checked, 0 to look at by hand.`) and `npm run check:digits` (`✓ no Khmer numerals in 363 files, digits are Latin`).
 
 
 ## 1 Jan 2027: History Grade 12 Exam Compilation 2026 (`សម្រាប់ចែកសិស្សទី១២_កម្រងវិញ្ញាសាប្រវត្តិវិទ្យាថ្នាក់ទី១២_ឆ្នាំ២០២៦.pdf`, 170/175 Pages Transcribed & Blind-Audited, OCR Only)
@@ -361,7 +415,7 @@ Rendered all 15 PDF pages (`p01.png`–`p15.png`) and completed verbatim OCR dig
   - `02-qna-part2.md`: `ល្បឿនប្រតិកម្មគឺមាន:` → `ល្បឿនប្រតិកម្មគីមីមាន:` in Q36 (`p07`).
   - `03-qna-part3.md`: `ភាគធំ` → `កាក់ធំ` in Q89 (`p14`) to match printed text verbatim.
 - **Printed Source Typos Preserved Verbatim**: Cover district `ចំការមន` vs inner pages `បឹងកេងកង`; `ឌីសូតកម្ម` (Q11), `កម្លាំងបាយឡុនដុន` (Q13), `អាស៊ីតអាមីណោ` (Q18), `ជានឹងអ៊ីយ៉ុង` (Q24), `ប៉ូតាស្យូមយ៉ូតដួ` (Q30ក); duplicate question number `41.` (`p07`–`p08`); `មីការប្រតិកម្ម` (Q44); `ផេណុលផ្កាលេអ៊ីន` (Q49); unbalanced `N2 + O2 ⇌ 2N2O` (Q53); `អង្គស៊ីម` (Q60); `បាតុភូតកម្សាង` (Q70); `ល្បឿនតាមប្រតិកម្មតាមទិសច្រាស់` (Q75); Q77 skipped in printed numbering (`p12`→`p13`); Q88 duplicates Q64; `អាស៊ីតកាបុកស៊ីត` (Q97); `លីចូលអាលុយមីញ៉ូមតេត្រាអ៊ីដ្រូ` / `លីចូមអ៊ីដ្រូ` (Q99); omitted `រូបមន្ត` in Q101 & Q106.
-- **Verification**: `node scripts/ocr-check.mjs "sources/ocr/chemistry/question-chemistry"` (`4 pages checked, 0 to look at by hand.`) and `npm run check:digits` (`✓ no Khmer numerals in 363 files — digits are Latin`).
+- **Verification**: `node scripts/ocr-check.mjs "sources/ocr/chemistry/question-chemistry"` (`4 pages checked, 0 to look at by hand.`) and `npm run check:digits` (`✓ no Khmer numerals in 363 files, digits are Latin`).
 
 
 ## 27 Dec 2026: Grade 12 Chemistry Q&A (សំណួរចម្លើយ១២.pdf, 100% Complete, OCR & Audit)
@@ -373,7 +427,7 @@ Rendered all 9 PDF pages (`p1.png`–`p9.png`) and completed verbatim OCR digiti
 - **Batch 2 (`p6`–`p9`)**: `qna-part2-q40-q72.md` (YES/YES: Questions 40–72).
 - **KruAI RAG Status**: `NO (OCR only)` across both batches. No new RAG chunks added to `server/textbook-search.ts`, and no quizzes or flashcards created.
 - **Blind-Audit Fixes**: Standardized footer Khmer colon `៖` on Q59 (`p8`) and unified the decorative Khmer Moul author name in footers across `p6`–`p9` to `កន វាសនា`. All printed source-book typos were preserved verbatim (`ឲ្យកើតឯង`, `សិរីរាង្គ`, `អំបិលនឹងទឹក`, `អាស៊ីតនីឌ្រិច`, duplicate `និងទ្រីប្រូទិចអាស៊ីត`, missing `រយៈពេល` in Q18, `ដើរតួរ`, `ទិសច្រាស`, `ពីរកាជំនួស`, `ធាត់បង្កវា`, `ចំណុចរំពុះកាន់តែទាប` in Q45, `ក្រដាសទ្វីសុល`, `ស្មើរគ្នា`, `ដែលដែល`, `ពីរការជំនួស`).
-- **Verification**: `node scripts/ocr-check.mjs "sources/ocr/chemistry/សំណួរចម្លើយ១២"` (`3 pages checked, 0 to look at by hand.`) and `npm run check:digits` (`✓ no Khmer numerals in 363 files — digits are Latin`).
+- **Verification**: `node scripts/ocr-check.mjs "sources/ocr/chemistry/សំណួរចម្លើយ១២"` (`3 pages checked, 0 to look at by hand.`) and `npm run check:digits` (`✓ no Khmer numerals in 363 files, digits are Latin`).
 
 
 ## 27 Dec 2026: Grade 12 Chemistry Formula Summary (_រូបមន្តគីមីវិទ្យាថ្នាក់ទី១២.pdf, 100% Complete, OCR & Audit)
@@ -387,7 +441,7 @@ Rendered all 22 PDF pages (`p01.png`–`p22.png`) and completed verbatim OCR dig
 - **Batch 4 (`p17`–`p22`)**: `04-gas-laws-and-organic-chemistry.md` (YES/YES: ITC gas laws, calorimetry, boiling point elevation / freezing point depression, osmotic pressure, organic reaction templates).
 - **KruAI RAG Status**: `NO (OCR only)` across all 4 batches. No new RAG chunks added to `server/textbook-search.ts`, and no quizzes or flashcards created.
 - **Blind-Audit Result**: Zero OCR errors or missing lines across all 22 pages (`edit_file` not needed on any batch). All printed source-book typos/quirks were preserved verbatim: `រក្សាសិទ្ធ` (`p01`), molar-amount rate formula without dividing by volume (`p02`), `កាតាលីស` instead of `កាតាលីករ` and `ជម្ឈដ្ឋាន`/`ផលិត` (`p04`), duplicate numbering `12, 12, 7–11` (`p06`), `HgSO_4` instead of `Hg_2SO_4` (`p07`), `កម្លាំងរបាយឡុន` (`p09`), Brønsted-Lowry base accepting `($OH^-$)` instead of `($H^+$)` (`p10`), `C_B`/`V_B` labeled as acid and `មេទីលប្រហម` (`p12`), `ង្គធាតុរឹង` and `Ra` instead of `Rn` (`p14`), `រេអ៊ីដ្រូលីស` and `ឧទាទី1–3` (`p15`–`p16`), duplicate numbering `34` and `45`, `កំហាប់ណរម៉ាលីតេ` instead of `ម៉ូឡាលីតេ` (`p17`–`p19`), `ROH` instead of `R'OH` (`p21`), and `NH_4Cl` instead of `NH_4X` (`p22`).
-- **Verification**: `node scripts/ocr-check.mjs "sources/ocr/chemistry/_រូបមន្តគីមីវិទ្យាថ្នាក់ទី១២"` (`5 pages checked, 0 to look at by hand.`) and `npm run check:digits` (`✓ no Khmer numerals in 363 files — digits are Latin`).
+- **Verification**: `node scripts/ocr-check.mjs "sources/ocr/chemistry/_រូបមន្តគីមីវិទ្យាថ្នាក់ទី១២"` (`5 pages checked, 0 to look at by hand.`) and `npm run check:digits` (`✓ no Khmer numerals in 363 files, digits are Latin`).
 
 
 ## 27 Dec 2026: Bac II Chemistry Exam Prep 2020 (គីមី ត្រៀមប្រឡង.pdf, 100% Complete, OCR & Audit)
@@ -413,7 +467,7 @@ Rendered all 83 PDF pages (`p01.png`–`p83.png`) and completed verbatim OCR dig
   - `practice-exam-09.md`: moved Khmer `ពិសោធន៍`/`ទ្រឹស្តី` outside math delimiters in `Rd` formula (`p79`).
   - `practice-exam-10.md`: corrected ICE table header label and `+` column (`p81`).
 - **Printed Source Typos Preserved Verbatim**: Many original exam/key errors (e.g., unbalanced equations, `V_b = 59.0mL` vs `50.0mL` in 2015, `K_a(HF) = 6.7 × 10^-7` vs `10^-4` in 2012, `C_3H_9OH` in Practice Exam 3, `5 × 10^-4` instead of `5 × 10^-6` in Practice Exam 4, `\sqrt{1575} = 1.25` in Practice Exam 5, `BaCl_2` vs `CaCl_2` in Practice Exam 10, `\sqrt{4.4} = 1` and `21%` vs `2.1%` in Practice Exam 9, and `m_{ester} = 173.13g/mol` in Practice Exam 8) were preserved verbatim rather than silently rewritten.
-- **Verification**: `node scripts/ocr-check.mjs "sources/ocr/chemistry/គីមី ត្រៀមប្រឡង"` (`22 pages checked, 0 to look at by hand.`) and `npm run check:digits` (`✓ no Khmer numerals in 363 files — digits are Latin`).
+- **Verification**: `node scripts/ocr-check.mjs "sources/ocr/chemistry/គីមី ត្រៀមប្រឡង"` (`22 pages checked, 0 to look at by hand.`) and `npm run check:digits` (`✓ no Khmer numerals in 363 files, digits are Latin`).
 
 
 ## 27 Dec 2026: Fundamental Organic Chemistry (គីមីសរីរាង្គ.pdf, 100% Complete, OCR & Audit)
@@ -509,7 +563,7 @@ Rendered all 27 PDF pages (`p01.png`–`p27.png`) and completed verbatim OCR dig
 - **Tests 1–25 (`p01`–`p25`)**: `tests-01-05.md` through `tests-21-25.md` (1,000 vocabulary MCQs with 5 options `A)`–`E)` each; blind audits confirmed zero OCR errors across all 25 test pages and flagged printed source-book typos for future content import review).
 - **Answer Keys (`p26`–`p27`)**: `answers.md` (all 1,000 answer keys for Tests 1–25 verified cell-by-cell with zero mismatches).
 - **KruAI RAG Status**: `KruAI RAG: NO (OCR only)` across all 6 units (checked `server/textbook-search.ts`: zero English RAG chunks exist). No new RAG chunks, quizzes, or flashcards were created.
-- **Verification**: `npm run check:digits` passed (`✓ no Khmer numerals in 363 files — digits are Latin`). `node scripts/ocr-check.mjs "sources/ocr/English/Vocabulary Test"` only flags `no Khmer at all` because the PDF is English-only.
+- **Verification**: `npm run check:digits` passed (`✓ no Khmer numerals in 363 files, digits are Latin`). `node scripts/ocr-check.mjs "sources/ocr/English/Vocabulary Test"` only flags `no Khmer at all` because the PDF is English-only.
 
 
 ## 23 Dec 2026: English Grammar & Vocabulary For Exam (100% Complete, OCR & Audit)
@@ -519,7 +573,7 @@ Commit: Pending. **No database step needed.**
 Rendered both PDF pages (`p1.png`–`p2.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing for `sources/textbooks/English/Grammar & Vocabulary For Exam.pdf` (*ENTRANCE EXAM IN ENGLISH FOR DOCTORAL STUDIES: sample test*) in `sources/ocr/English/Grammar & Vocabulary For Exam/`, bringing the single unit (`2` `.md` files including `STATUS.md`) to **100% OCR Written and 100% OCR Audited**:
 - **Grammar & Vocabulary (`p1`–`p2`)**: `grammar-and-vocabulary-for-exam.md` (10 Grammar MCQs with 40 options on `p1.png`; 10 Vocabulary fill-in-the-blank sentences with 12 word-bank items and full Grammar + Vocabulary answer keys on `p2.png`). Zero edits needed during blind audit.
 - **KruAI RAG Status**: `KruAI RAG: NO (OCR only)` (checked `server/textbook-search.ts`: zero English RAG chunks exist). No new RAG chunks, quizzes, or flashcards were created.
-- **Verification**: `npm run check:digits` passed (`✓ no Khmer numerals in 363 files — digits are Latin`). `node scripts/ocr-check.mjs "sources/ocr/English/Grammar & Vocabulary For Exam"` only flags `no Khmer at all` because the PDF is English-only.
+- **Verification**: `npm run check:digits` passed (`✓ no Khmer numerals in 363 files, digits are Latin`). `node scripts/ocr-check.mjs "sources/ocr/English/Grammar & Vocabulary For Exam"` only flags `no Khmer at all` because the PDF is English-only.
 
 
 ## 21 Dec 2026: English 66 Grammar & Vocabulary (100% Complete, OCR & Audit)
@@ -529,7 +583,7 @@ Commit: Pending. **No database step needed.**
 Rendered all 8 PDF pages (`p1.png`–`p8.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing for `sources/textbooks/English/66 Grammar & Vocabulary.pdf` (66 multiple-choice English Grammar & Vocabulary questions with yellow-highlighted answer keys) in `sources/ocr/English/66 Grammar & Vocabulary/`, bringing the single unit (`2` `.md` files including `STATUS.md`) to **100% OCR Written and 100% OCR Audited**:
 - **Questions 1–66 (`p1`–`p8`)**: `66-grammar-and-vocabulary.md` (all 66 stems, all 264 options, all 66 yellow-highlighted answers marked in bold with `✓ (highlighted)`, plus a verified compact Answer Key table at the end). Printed bare-dash options (`—`) are transcribed as `(no word / blank)` to avoid em dashes, and printed source quirks (`Английский язык` Cyrillic title on `p1.png`, Q9b `Whovever`, Q42 `burned by mouth`, Q54a `ceremony` highlight, Q65c blank highlight, missing periods on Q5/Q54) are preserved verbatim.
 - **KruAI RAG Status**: `KruAI RAG: NO (OCR only)` (checked `server/textbook-search.ts`: zero English RAG chunks exist). No new RAG chunks, quizzes, or flashcards were created.
-- **Verification**: `npm run check:digits` passed (`✓ no Khmer numerals in 363 files — digits are Latin`). `node scripts/ocr-check.mjs "sources/ocr/English/66 Grammar & Vocabulary"` only flags expected source-document characteristics (`Cyrillic text: Английский язык` printed on `p1.png`, and `no Khmer at all` because the PDF is English-only).
+- **Verification**: `npm run check:digits` passed (`✓ no Khmer numerals in 363 files, digits are Latin`). `node scripts/ocr-check.mjs "sources/ocr/English/66 Grammar & Vocabulary"` only flags expected source-document characteristics (`Cyrillic text: Английский язык` printed on `p1.png`, and `no Khmer at all` because the PDF is English-only).
 
 
 ## 10 Dec 2026: Grade 12 Physics Thermodynamics & Waves (Kong Synin, Physics_ទែម៉ូឌីណាមិច_និងរលក_គង់_ស៊ីនីន.pdf): Batches 1 to 44 (100% Complete, OCR & Audit)
