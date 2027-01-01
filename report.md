@@ -16,6 +16,38 @@ Each entry lists the commit it landed in, so you can match it to a version of th
 > record of the order things happened, not as something you can look up.
 
 
+## 1 Jan 2027: History Grade 12 Exam Compilation 2026 (`សម្រាប់ចែកសិស្សទី១២_កម្រងវិញ្ញាសាប្រវត្តិវិទ្យាថ្នាក់ទី១២_ឆ្នាំ២០២៦.pdf`, 170/175 Pages Transcribed & Blind-Audited, OCR Only)
+
+Commit: Pending. **No database step needed.**
+
+Transcribed and strictly blind-audited `sources/textbooks/history/សម្រាប់ចែកសិស្សទី១២_កម្រងវិញ្ញាសាប្រវត្តិវិទ្យាថ្នាក់ទី១២_ឆ្នាំ២០២៦.pdf` (175 PDF pages; Happy Chandara Prek Thmei Girls High School, compiled by Ti Sophal, 2025–2026) in `sources/ocr/history/សម្រាប់ចែកសិស្សទី១២_កម្រងវិញ្ញាសាប្រវត្តិវិទ្យាថ្នាក់ទី១២_ឆ្នាំ២០២៦/` — **21 of 22 batches fully `YES | YES`**, and **B04 partial (`p024`–`p028` transcribed & audited)**, totaling **170 of 175 pages**.
+- **Blocked pages (`B04`, `p029`–`p033`, `វិញ្ញាសាត្រៀមទី4`)**: Triggered automated content safety filters during both subagent and direct reads; documented honestly in `STATUS.md` without inventing text or bypassing filters.
+- **KruAI RAG Status**: `NO (OCR only)` across all 22 batches. No new RAG chunks added to `server/textbook-search.ts`, and no quizzes/flashcards created.
+- **Key Blind-Audit Fixes (zoomed-crop verified)**:
+  - `01-front-matter-part1.md` (`B01`): 6 Khmer OCR fixes (`រកទិញ`, `កែសម្រួល`, `ហ្វ្រង់គ្លីនរូស្វែល`, `ដូយម៉ឺយ`, `សន្និសីទ` ×2).
+  - `02-front-matter-part2.md` (`B02`): `សង្រ្គាម` → `សង្គ្រាម` (`p008.png`).
+  - `03-exams-01-02.md` (`B03`): `ពូ` → `វូ` in `សុខសន្តិភាវូបនីយកម្ម` / `សន្តិភាវូបនីយកម្ម`.
+  - `04-exams-03-04.md` (`B04` partial `p024`–`p028`): restored skipped bottom bullet `ចម្លើយត្រឹមត្រូវផ្សេងទៀត។` (`p026.png`) and fixed `ជំរុញអនុត្តរភាព` → `ដណ្តើមអនុត្តរភាព` (`p027.png`).
+  - `05-exams-05-06.md` (`B05`): `ហ៊ុព័ទ្ធ` → `ហ៊ុំព័ទ្ធ` (`p034.png`) and `បញ្ជាជម្លោះ` → `បញ្ហាជម្លោះ` (`p039.png`).
+  - `06-exam-07.md` (`B06`): `ខ្វាក់ភ្នែកម្នាង` → `ខ្វាក់ភ្នែកម្ខាង` (`p044.png`) and restored missing `ដោយ` (`p045.png`).
+  - `07-exams-08-09.md` (`B07`): `«ដួយម៉ឺយ»` / `«ជួយម៉ឺយ»` → `«ដូយម៉ឺយ»` (`p050.png`), `មន្ត្រីអភិក្សនិយម` → `មន្ត្រីអភិរក្សនិយម` (`p052.png`), restored trailing `។` (`p056.png`).
+  - `08-exams-10-11.md` (`B08`): `មានការរចេញ` → `មានការចេញ` (`p067.png`).
+  - `09-exams-12-13.md` (`B09`): `ប៉េរ៉េស្ត្រយការបស់` → `ប៉េរេស្ត្រួយការបស់`, `ឆ្នាំ1985` → `នាឆ្នាំ1989`, `បើកចំហរី` → `បើកចំហពី` (`p074.png`).
+  - `10-exam-14.md` (`B10`): `បានហ៊ុព័ទ្ធ` → `បានហ៊ុំព័ទ្ធ` (`p078.png`), `សេរីភាជាតិ` → `សេរីកាជាតិ` (`p079.png`), `ការបាញ់ផ្ទុក` → `ការបាញ់ផ្តក់` (`p080.png`), `សង្គ្រាមនាបនេះ` → `សង្គ្រាមឆាបឆេះ` (`p081.png`).
+  - `11-exams-15-16.md` (`B11`): `ប៉េរេស្ត្រូយកា` → `ប៉េរេស្ត្រួយកា` (`p089.png`).
+  - `12-exams-17-18.md` (`B12`): `យូហ្គោស្លាវីគី` → `យូហ្គោស្លូវ៉ាគី` (`p099.png`) and source-verbatim `ឃុបឃិត` → `យុបយិត` (`p100.png`).
+  - `13-exams-19-20.md` (`B13`): `បច្ចេកវិទ្យាធំទូលាយ។` → `បច្ចេកវិទ្យាយោធាទំនើប។` (`p105.png`).
+  - `15-exam-21-part2.md` (`B15`): `និងផ្សេងមកសរសេរ` → `និងធ្យូងមកសរសេរ` (`p117.png`).
+  - `16-exams-22-23.md` (`B16`): `ពួកអាមេរិក` → `ពួកអាម៉េរិក` (`p127.png`).
+  - `18-exams-26-27.md` (`B18`): `ឥស្សរជន` → `ទស្សនៈ` (`p140.png`) and restored `ទៅ` in `បានឯកភាពគ្នាទៅលើ` (`p141.png`).
+  - `19-exams-28-29.md` (`B19`): 10× `អាមេរិក` → `អាម៉េរិក`, `យល់ថា្ញ` → `យល់ថា`, `ស្ដែងខ្ទីង` → `ស្នែងខ្ទីង` (`p153.png`).
+  - `20-exams-30-31.md` (`B20`): footnote 6 `ទំព័រ18-191` → `ទំព័រ18-19។` (`p158.png`) and `វត្តព្រៃស្រ,` → `វត្តព្រៃស,` (`p163.png`).
+  - `21-bacii-2014-2025.md` (`B21`): restored printed duplicated `អង្គការអង្គការ` (`p169.png`).
+  - `22-teacher-exam-appendix-refs.md` (`B22`): `ទស្សនាវដ្តីសាស្ត្រាច្យ` → `ទស្សនាវដ្តីសាស្ត្រាចារ្យ` (`p173.png`), `សហរដ្ឋអាមេរិក` → `សហរដ្ឋអាម៉េរិក` (`p175.png`).
+- **Printed source typos preserved verbatim** across the book include `Integrete` in `DIFID`, `(IDB)` for ADB, `FNLPK` for KPNLF, `SN(1991-1993)` for SNC, Exam 17 swapped Q3/Q4 vs A3/A4 numbering, `បាសាទភ្នំដា`, `ជាជាបេតិកភណ្ឌ`, `វរ្ម័` (missing `ន` in Exam 31), and Bac II 2025 Social Studies numbering `1, 2, 4, 5, 6` (skips 3).
+- **Verification**: `node scripts/ocr-check.mjs "sources/ocr/history/សម្រាប់ចែកសិស្សទី១២_កម្រងវិញ្ញាសាប្រវត្តិវិទ្យាថ្នាក់ទី១២_ឆ្នាំ២០២៦"` (**23 files checked, 0 issues**) and `npm run check:digits` (**0 Khmer numerals in 363 files**).
+
+
 ## 1 Jan 2027: Bac II 2015 English Exam (2015.pdf p21, 100% Complete, OCR & Audit)
 
 Commit: Pending. **No database step needed.**
