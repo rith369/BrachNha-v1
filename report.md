@@ -18,7 +18,7 @@ Each entry lists the commit it landed in, so you can match it to a version of th
 
 ## 1 Jan 2027: 2019 MoEYS Bac II Exam Papers & Official Scoring Rubrics (`ប្រធានវិញ្ញាសា_និង_អត្រាកំណែ_ឆ្នាំ_២០១៩.pdf`, 100% Complete, OCR & Audit)
 
-Commit: Pending. **No database step needed.**
+Commit: Initial entry landed in `b4a9aae`; finalized in this commit. **No database step needed.**
 
 Rendered all 71 PDF pages (`p01.png` to `p71.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing (using contrast-enhanced zoomed crops for cursive handwriting and committee signatures) for `sources/textbooks/past paper answer how they give the scores/ប្រធានវិញ្ញាសា_និង_អត្រាកំណែ_ឆ្នាំ_២០១៩.pdf` (MoEYS `នាយកដ្ឋានកិច្ចការប្រឡង`, 19 August 2019 session; Science & Social Science tracks; Mathematics absent from PDF) in `sources/ocr/past paper answer how they give the scores/ប្រធានវិញ្ញាសា_និង_អត្រាកំណែ_ឆ្នាំ_២០១៩/` (`17` `.md` files including `STATUS.md`):
 - **Science Track (`p01` to `p38`)**:
