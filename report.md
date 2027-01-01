@@ -62,6 +62,28 @@ Transcribed and strictly blind-audited `sources/textbooks/history/សម្រ�
 - **Verification**: `node scripts/ocr-check.mjs "sources/ocr/history/សម្រាប់ចែកសិស្សទី១២_កម្រងវិញ្ញាសាប្រវត្តិវិទ្យាថ្នាក់ទី១២_ឆ្នាំ២០២៦"` (**23 files checked, 0 issues**) and `npm run check:digits` (**0 Khmer numerals in 363 files**).
 
 
+## 1 Jan 2027: Selected Physics Exams Vol. 3 (វិញ្ញាសារូបវិទ្យា_ភាគ៣.pdf, 143 Pages, 100% Complete, OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 143 PDF pages (`p001.png`–`p143.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing for `sources/textbooks/physics/វិញ្ញាសារូបវិទ្យា_ភាគ៣.pdf` (*វិទ្យាសាស្ត្រ រូបវិទ្យា ថ្នាក់ទី 12: វិញ្ញាសា ភាគ 3*, 2022, រៀបរៀងដោយ៖ គង់ ស៊ីនីន, Physics House (ផ្ទះរូបវិទ្យា)) in `sources/ocr/physics/វិញ្ញាសារូបវិទ្យា_ភាគ៣/` (`22` batch `.md` files + `STATUS.md`) — completing **all 3 volumes** (*ភាគ 1, 2, 3*):
+- **Front Matter & TOC (`p001`–`p011`)**: `00-front-matter.md` (YES/YES: cover series list, blank pages, preface, review committee, acknowledgements, and TOC listing 21 exam entries + references; TOC prints two rows labeled `71` at `p74` and `p80`, tracked as `exam-71a.md` and `exam-71b.md`).
+- **Exams 61–80 & References (`p012`–`p143`, 21 batches)**: `exam-61.md` through `exam-80-and-refs.md` (all YES/YES).
+- **KruAI RAG Status**: `NO (OCR only)` across all 22 batches. No new RAG chunks added to `server/textbook-search.ts`, and no quizzes/flashcards created.
+- **Key Blind-Audit Fixes**:
+  - `00-front-matter.md`: Zoom-verified and fixed reviewer names `ឌុក`/`ណា` → `ឌួក`/`ណូ` (`p005.png`) and restored missing `ា` in `វិញ្ញាសារូបវិទ្យា` across all 21 TOC rows (`p009`–`p010`).
+  - `exam-63.md` (`p024.png`): Fixed `ជាស្នៀវ` → `ជាស្ពៀរ`.
+  - `exam-64.md` (`p034.png`): Fixed diagram alt-text `ជាមួយ $\vec{B}$` → `ជាមួយ $\vec{B}'$`.
+  - `exam-66.md`: Fixed `ស្នៀវ` → `ស្ពៀរ` (`p044.png`), `រីង` → `រីឯ` and `\text{»}` → `នាំឱ្យ ៖` (`p045.png`).
+  - `exam-68.md` (`p059.png`): Fixed `ផ្តុំដេក` → `ផ្គុំដេក` (4x zoom verified).
+  - `exam-69.md`: Replaced 5× `\text{»}` with Khmer connectors and fixed 3 non-standalone `$$...$$` lines (`p067.png`).
+  - `exam-71b.md` (`p081.png`): Fixed `ឆ្លាប់ចរន្តឆ្លាស់` → `ឆ្នាប់ចរន្តឆ្លាស់`.
+  - `exam-74.md` (`p103.png`): Fixed blue callout box glyph glitch `តអើការអានរាង` → `សមីការមានរាង`.
+  - `exam-80-and-refs.md` (`p142.png`): Fixed `កន្លែកមេដៃ` → `កន្ថែកមេដៃ` (zoom verified).
+  - Notable printed source-book typos/errors were preserved verbatim (e.g., Exam 61 #2 asks for molecules but computes moles; Exam 62 #3 prints `16 kg` for 1 mol methane; Exam 63 #7 `1.5 + 0.2 = 0.3 V`; Exam 66 #5 boxes `-151.45 J` instead of `-251.45 J`; Exam 71a #7 omits `π` in `μ_o`; Exam 73 extra transformer solution shifts #2–#9 and prints `8×10^-4 T` instead of `8×10^-6 T`; Exam 74 #5 `Q_h = 20920 K`; Exam 76 #7 `I = 188/10 = 18.8 A`; Exam 77 #3 `2438 J` vs `2483 J`; Exam 78 #7 `I = V_m/Z`; Exam 80 #5 prints `+ 237` for `+ 273`).
+- **Verification**: `node scripts/ocr-check.mjs "sources/ocr/physics/វិញ្ញាសារូបវិទ្យា_ភាគ៣"` (`23 pages checked, 0 to look at by hand.`), `npm run check:digits`, `npx oxlint`, and `npx tsc -b`.
+
+
 ## 1 Jan 2027: Selected Physics Exams Vol. 2 (វិញ្ញាសារូបវិទ្យា_ភាគ២.pdf, 184 Pages, 100% Complete, OCR & Audit)
 
 Commit: Pending. **No database step needed.**
