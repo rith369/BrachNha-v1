@@ -16,6 +16,20 @@ Each entry lists the commit it landed in, so you can match it to a version of th
 > record of the order things happened, not as something you can look up.
 
 
+## 1 Jan 2027: Khmer Essay Study NIE&PSIS (`សិក្សាតែងសេចក្ដី_៥_ធ្នូ_២០២២ត្រៀមប្រឡងសញ្ញាបត្រមធ្យមសិក្សាទុតិយភូមិ.pdf`, 100% Complete, OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 34 PDF pages (`p01.png`–`p34.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing (with 2× zoomed crops for ambiguous Khmer ligatures) for `sources/textbooks/Khmer/សិក្សាតែងសេចក្ដី_៥_ធ្នូ_២០២២ត្រៀមប្រឡងសញ្ញាបត្រមធ្យមសិក្សាទុតិយភូមិ.pdf` (*សិក្សាតែងសេចក្ដី វិទ្យាស្ថានជាតិអប់រំ (NIE&PSIS)*, រៀបរៀងបង្រៀនដោយ ឆេង សារុន, 2022) in `sources/ocr/Khmer/សិក្សាតែងសេចក្ដី_៥_ធ្នូ_២០២២ត្រៀមប្រឡងសញ្ញាបត្រមធ្យមសិក្សាទុតិយភូមិ/` (`5` `.md` files including `STATUS.md`):
+- **Batch 1 (`p01`–`p09`)**: `01-essays-p01-p09.md` (`YES / YES`). **14 edits (18 word-level fixes)**: `ធ្វើដូច` → `ធ្វើជុច`, `ចេះច្នៃធូច` → `ចេះច្នៃជុច`, `សត្វតូចប្លាច` → `សត្វចតុប្បាទ`, `លោភ` → `លាភ`, `ពៅយូ` → `ពៅយូរ`, `រដ្ឋកាល` → `រជ្ជកាល` (×2), `មង្គលការគូយ` → `មង្គការគួយ`, `ម្លប់` → `ទ្រាជប់`, `របាំសាំ` → `របាំស្វា`, `ខាន់ខិនបុរី` → `ខាស់ខិនបុរី`, `ឫស` → `ឫស្ស`, `ផ្លាប់` → `ជន្លាប់` (×3), `ទើបបញ្ចប់ទៅ` → `ទីបញ្ចប់`, `ពោធិ៍` → `ពោធិ`.
+- **Batch 2 (`p10`–`p18`)**: `02-essays-p10-p18.md` (`YES / YES`). **8 edits**: `ធ្រីចក្រយាន` → `ត្រីចក្រយាន`, `ពូហាក់ដូចកម្មករដៃ` → `ពូហាំក៏ដូចកម្មករដទៃ`, `ផ្ទុន សោម` → `ងួន សោម`, restored duplicate `ជាមួយជាមួយ`, `ចាក់លើក` → `ក៏លើក`, `ផ្អិល` → `ផ្ដិល`, `ជីឥដ្ឋ` → `ដីឥដ្ឋ`, `កាំដណ្ដើរ` → `កាំជណ្ដើរ`.
+- **Batch 3 (`p19`–`p26`)**: `03-essays-p19-p26.md` (`YES / YES`). **9 edits (11 word-level fixes)**: `បទពិសោធចក៏` → `បទពិសោធក៏`, `រូបនាងគ្រ` → `រូបនាងត្រ`, `គិតកេរ្តិ៍` → `គិតកេរ`, `ត្រឹមនេះ` → `ត្រឹមវគ្គនេះ`, `ទុក្ខម្តោះម្នេញក្នាញ់ធុរទារ` → `ទុក្ខម្នោទោម្នេញក្នាញ់ធុរទាវ`, `ផ្ដុំប៉ុណ្ណោះ` → `ផ្លុំប៉ីណាស់`, `គេចគ្រាន់បើ` → `គេចកគ្រាន់បើ`, `ទ្រឹស្នា` → `ទ្រឹស្តិស្នូរ`, `ទិដ្ឋិ` → `ធម៌`, `ប្រជាជនស័ក` → `ប្រធានស័ក`.
+- **Batch 4 (`p27`–`p34`)**: `04-essays-p27-p34.md` (`YES / YES`; `p34.png` blank except running header/footer). **5 edits**: `ដូចលើនេះ` → `ដូចខាងលើនេះ`, `មេគោឆ្អាត់` → `មេគោឆ្មាត់`, `ដកលខ្លួនថយ` → `ដលខ្លួនថយ`, `ហើរកញ្ជៀវឡូឡា` → `ហ៊ោរកញ្ជៀវឡូឡា`, `ដើររំខាន` → `ដើរជម្រឹត`.
+- **Printed Source Typos Preserved Verbatim (flagged)**: duplicate exam #3 (`p05`/`p07`), skipped exam #5 (`p15`), Democratic Kampuchea end year printed as 1975 (`p03`), 1999 instead of 1993 (`p04`), `នគរព្យុធ្យា` (`p06`/`p23`), `អង្គរ1ផ្អិល`/`អង្គរ1ផ្ដិល` (`p12`), `ដាំខ្មៃលើផ្នួល` (`p17`, flagged for manual check), `តើការរឿងទុំទាវ` (`p19`), `ជាលី B និងក្រស្នា` (`p28`), `តួខ័ន` (`p30`), `ពោញ្ញាណ` (`p31`), `តេជោដំដែនដិន` (`p33`).
+- **KruAI RAG Status**: `NO (OCR only)` across all 4 batches. No new RAG chunks added to `server/textbook-search.ts`, and no quizzes/flashcards created.
+- **Verification**: `node scripts/ocr-check.mjs "sources/ocr/Khmer/សិក្សាតែងសេចក្ដី_៥_ធ្នូ_២០២២ត្រៀមប្រឡងសញ្ញាបត្រមធ្យមសិក្សាទុតិយភូមិ"` (`5 pages checked, 0 to look at by hand.`) and `npm run check:digits` (`✓ no Khmer numerals in 363 files — digits are Latin`).
+
+
 ## 1 Jan 2027: History Grade 12 Exam Compilation 2026 (`សម្រាប់ចែកសិស្សទី១២_កម្រងវិញ្ញាសាប្រវត្តិវិទ្យាថ្នាក់ទី១២_ឆ្នាំ២០២៦.pdf`, 170/175 Pages Transcribed & Blind-Audited, OCR Only)
 
 Commit: Pending. **No database step needed.**
