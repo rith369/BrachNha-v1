@@ -62,6 +62,32 @@ Transcribed and strictly blind-audited `sources/textbooks/history/សម្រ�
 - **Verification**: `node scripts/ocr-check.mjs "sources/ocr/history/សម្រាប់ចែកសិស្សទី១២_កម្រងវិញ្ញាសាប្រវត្តិវិទ្យាថ្នាក់ទី១២_ឆ្នាំ២០២៦"` (**23 files checked, 0 issues**) and `npm run check:digits` (**0 Khmer numerals in 363 files**).
 
 
+## 1 Jan 2027: Selected Physics Exams Vol. 2 (វិញ្ញាសារូបវិទ្យា_ភាគ២.pdf, 184 Pages, 100% Complete, OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 184 PDF pages (`p001.png`–`p184.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing for `sources/textbooks/physics/វិញ្ញាសារូបវិទ្យា_ភាគ២.pdf` (*វិទ្យាសាស្ត្រ រូបវិទ្យា ថ្នាក់ទី 12: វិញ្ញាសា ភាគ 2*, 2022, រៀបរៀងដោយ៖ គង់ ស៊ីនីន, Physics House (ផ្ទះរូបវិទ្យា)) in `sources/ocr/physics/វិញ្ញាសារូបវិទ្យា_ភាគ២/` (`25` batch `.md` files + `STATUS.md`):
+- **Front Matter & TOC (`p001`–`p011`)**: `00-front-matter.md` (YES/YES: cover series list, blank pages, preface, review committee, acknowledgements, and 30-exam TOC + references).
+- **Exams 31–60 & References (`p012`–`p184`, 24 batches)**: `exam-31.md` through `exam-60-and-refs.md` (all YES/YES: 30 selected Bac II / scholarship / competition physics exams with worked solutions, diagrams, and 7 reference entries).
+- **KruAI RAG Status**: `NO (OCR only)` across all 25 batches. No new RAG chunks added to `server/textbook-search.ts`, and no quizzes/flashcards created.
+- **Key Blind-Audit Fixes**:
+  - `00-front-matter.md` (`p005.png`): Pixel-verified reviewer name `មាស ណួ` → `មាស ណូ` (matching Vol. 1).
+  - `exam-34-35.md`: Fixed `បីដង` → `ពីរដង` (`p034.png`) and restored printed heading typo `អត្រាកំណែវិញ្ញាសាទី19` (`p035.png`).
+  - `exam-36-37.md` (`p043.png`): Fixed `កន្ទែក`/`សន្ទឹង` → `កន្ថែក`/`សន្ធឹង`.
+  - `exam-40-41.md`: Fixed `គេបណ្តែន` → `គេបណ្ណែន` (`p063.png`) and converted 2 non-standalone `$$...$$ ស្ពៀ` lines to inline `$...$ ស្ពៀ` (`p067.png`, `p071.png`).
+  - `exam-43.md`: Fixed `សំទុយ` → `សំទួយ` (`p079.png`) and converted 3 non-standalone `$$...$$ ស្ពៀ` lines to inline `$...$ ស្ពៀ` (`p082.png`, `p083.png`).
+  - `exam-45.md` (`p093.png`): Restored printed `តុំម្លៃ`.
+  - `exam-48.md` (`p109.png`): Fixed `ស្នៀ` → `ស្ពៀ`.
+  - `exam-49-50.md`: Removed Khmer `\text{និង}` from inside `$$...$$` (`p122.png`) and restored 3 colons (`p116.png`, `p117.png`, `p120.png`).
+  - `exam-52-53.md` (`p139.png`): Fixed `ផ្លាស់ទីតាមទិសដៅ` → `ផ្លាស់ទីច្រាស់ទិសដៅ`.
+  - `exam-54.md` (`p147.png`): Restored printed `ក្នុងក្នុង`.
+  - `exam-57-58.md`: Fixed `ស្នៀ` → `ស្ពៀ` (`p163.png`) and 3× `អំភ្លីទុត` → `អំព្លីទុត` (`p169.png`, `p170.png`).
+  - `exam-59.md` (`p173.png`): Restored missing `ឱ្យ` in `III.ក`.
+  - `exam-60-and-refs.md` (`p182.png`): Restored printed `ម៉ូលមេដែក` verbatim.
+  - Notable printed source-book typos/errors were preserved verbatim across Exams 31–60 (e.g., Exam 31 `cos^-1(300/337.22) = 37.32°`; Exam 32 `249×10^-3 m^3`, `1.8×10^5 J` box, misnumbered `IV.`; Exam 35 heading `ទី19`; Exam 36 extra orphan `III.`; Exam 38 heading `ទី27`, missing `√2`; Exam 40 orphan `VIII.`; Exam 41 `V_3 = 0.2 V_2`; Exam 45 `125×10^-3 J`, `I_A` copy-paste; Exam 46 `VII.` and `n_2` labeled `បឋម`; Exam 47 `τ = 16/0.4 = 40 s`; Exam 48 `12.56 × × 10^-4 H`; Exam 52 duplicated `IV.` solution; Exam 53 `V_2 = 3.31 V`; Exam 55 `150 - 0 = 0 J`, `1.91 A` vs `1.19 A`; Exam 57 `W_{ABCD} = 400 J`; Exam 59 omitted `II.ឃ`; Exam 60 `E_L` in `V` instead of `J`).
+- **Verification**: `node scripts/ocr-check.mjs "sources/ocr/physics/វិញ្ញាសារូបវិទ្យា_ភាគ២"` (`26 pages checked, 0 to look at by hand.`), `npm run check:digits`, `npx oxlint`, and `npx tsc -b`.
+
+
 ## 1 Jan 2027: Bac II 2015 English Exam (2015.pdf p21, 100% Complete, OCR & Audit)
 
 Commit: Pending. **No database step needed.**
