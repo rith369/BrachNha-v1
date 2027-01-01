@@ -16,6 +16,16 @@ Each entry lists the commit it landed in, so you can match it to a version of th
 > record of the order things happened, not as something you can look up.
 
 
+## 1 Jan 2027: Bac II 2015 English Exam (2015.pdf p21, 100% Complete, OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Unblocked and completed `sources/ocr/2015/08-english.md` (`p21.png`, English + Official Answer Key) for `sources/textbooks/Past Exam Papers/2015.pdf` using local Windows built-in OCR (`en-US` `Windows.Media.Ocr.OcrEngine`) plus direct visual verification of cropped header, example, and answer-key strips, bringing **8 of 8 sections (`p01`–`p21`)** to `YES | YES` in `sources/ocr/2015/STATUS.md`.
+- **KruAI RAG Status**: `NO (OCR only)`. No new RAG chunks added to `server/textbook-search.ts`.
+- **Printed source quirks preserved verbatim**: `III. Vocabulary.` skips question number `4` (`1, 2, 3, 5, 6`) while the answer key prints `1- c, 2- a, 3-c, 4-b, 5- d`; original phrasing (`hurt of smoke`, `a-Postponed`, `has almost double`) preserved as printed.
+- **Verification**: `node scripts/ocr-check.mjs "sources/ocr/2015"` and `npm run check:digits`.
+
+
 ## 31 Dec 2026: Chemistry Summary (Chemistry summary.pdf, 56 Pages, 100% Complete, OCR & Audit)
 
 Commit: Pending. **No database step needed.**
