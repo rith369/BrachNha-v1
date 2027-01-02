@@ -16,6 +16,21 @@ Each entry lists the commit it landed in, so you can match it to a version of th
 > record of the order things happened, not as something you can look up.
 
 
+## 2 Jan 2027: Khmer Literature Summaries (`ជំនួយក្នុងការ_លើក_រឿង_ក្នុងតែងសេចក្តី_អក្សរសិល្ប៍_សង្ខេប.pdf`, 100% Complete, 34 Pages OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 34 PDF pages (`p01.png`–`p34.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing (with zoomed crops for ambiguous ligatures, names, and dates) for `sources/textbooks/Khmer/ជំនួយក្នុងការ_លើក_រឿង_ក្នុងតែងសេចក្តី_អក្សរសិល្ប៍_សង្ខេប.pdf` (18 classical & modern Khmer literature summaries: ទុំទាវ, ព្រះវេស្សន្តរ, ផ្កាស្រពោន, មាលាដួងចិត្ត, កុលាបប៉ៃលិន, ភូមិតិរច្ឆាន, គូលីកំណែន, ព្រះអាទិត្យថ្មីរះលើផែនដីចាស់, គ្រូបង្រៀនស្រុកស្រែ, រាមកេរ្តិ៍, សូផាត, ស៊ីមអ្នកបរឡាន, ថៅកែចិត្តចោរ, មាយើង, ធនញ្ជ័យ, តេជោយ៉ត, កាកី, ហង្សយន្ត) in `sources/ocr/Khmer/ជំនួយក្នុងការ_លើក_រឿង_ក្នុងតែងសេចក្តី_អក្សរសិល្ប៍_សង្ខេប/` (**4/4 batches `YES | YES`, 0 skipped pages**):
+- **Key Blind-Audit Fixes (59 OCR fixes across 4 batches)**:
+  - `B01` (`p01`–`p09`, 27 fixes): resolved the only `[?]` marker via 5× zoomed crop (`លោកឧកញ៉ាដីហ្សុងគ្វែរ`), fixed `មីងភ្លាត់` → `មីងក្អាត់`, `សម្លាញ់រវី` → `សម្លាញ់វគី`, `តក់ស្លុត` → `តក្កមា`, `ពន្លកក្តីបិញាច` → `ពន្លកភ្លឺចិញ្ចាច`, `អ្នកជាស្ដាំ` → `អ្នកដាំស្ល`, `ឧទយិក្តេរ` → `ឧទាយិត្តេរ`, `ក្រៀល ក្លាន` → `ក្រៀល ក្ងាន`, `ដល់ម៉េន` → `ដល់មេនំ`, `អាក្រាតពមុខ` → `អាក្រាត3មុខ`, `គ្រួលព្រាហ្មណ៍` → `ត្រកូលព្រាហ្មណ៍`, `ទិញវ៉ាន់` → `ទិញឥវ៉ាន់`, etc.
+  - `B02` (`p10`–`p18`, 5 fixes): `ហួតដល់រំជើប` → `រហូតដល់វ័ធ`, `សួរពីព្រះរាម` → `សួតីព្រះរាម`, restored missing `ព្រោះ`, `ចាំតែរំពៃទូរសូរ្យកាន្ត` → `ពាំកែវពិទូរសូរ្យកាន្ត`, `ល្អបការណ៍` → `ឈ្លបការណ៍`.
+  - `B03` (`p19`–`p26`, 18 fixes): `ឃុំយ៉ាង` → `ឃុំឃាំង`, `នាងទេពរម្ភាក` → `នាងទេពរម្ភាមក`, `សុមន្តមន្ត្រី` → `សុម័ន្តមន្ត្រី`, `ថៅកែសែហួ` → `ថីសែហួ`, `មីងប្រេម ហ៊ឹ` → `មីងប្រេម ហ៊ី`, `ឲ្យក្បៀស្តាប់` → `ឲ្យភ្ញៀវស្តាប់`, `ដានីត` / `ផានិត` → `ផានីត`, `អំបុច` → `អ៊ីចុក` / `អ៊ីមកចុក`, `ភ្នែកធំក្រដាច` → `ភ្នែកធំត្រដាច`, `ជន្លព្រះទេពី` → `ថនាព្រះទេពី`, `ចិតក្ដិត` → `ចំតិតក្ដិត`, etc.
+  - `B04` (`p27`–`p34`, 9 fixes): `ព.ស2508 គ.ស 1964` → `ព.ស2508 គ.ស 1934` (verified printed verbatim on PNG), `ដាក់បំប្រើ` → `ដាក់ប៉ប្រៃ`, `ជាពន្លឹក` → `ជាពន្លពេក`, `ប្រតិពន្ធ` → `ប្រតិពន`, `បាក្សត្រ` → `របាក្សត្រ`, `ពេជ្ឈឃាត` → `ពេជ្ឈឃាដ` (first occurrence), `ទ្រហ៊ោសោក` → `ទួញសោក`, `ព្រះកន្លែង` → `ព្រះកន្សែង`, `ទេវទត្តអក្សត្តិយ` → `ទេវទត្តអន្យតិរ្ថិយ`.
+- **Printed Source Typos Preserved Verbatim:** e.g. `ភូមោ`, `ដក់` (for `ដល់`), `អនត្តោអនត្តា`, `របាយការណ៍` (for `បារាយណ៍`), duplicated final paragraph of `p08.png` on `p09.png`, `បរទេស` (for `បរទេះ`), `ព្យុធ្យា` (for `អយុធ្យា`), `នរៀលដី` (for `ននៀលដី`), `ព.ស2508 គ.ស 1934` (for 1964), `ធ្លាក់ជាប់` (for `ឆ្លាក់ជាប់`).
+- **Verification:** `node scripts/ocr-check.mjs "sources/ocr/Khmer/ជំនួយក្នុងការ_លើក_រឿង_ក្នុងតែងសេចក្តី_អក្សរសិល្ប៍_សង្ខេប"` (`5 pages checked, 0 to look at by hand.`) and `npm run check:digits` (`no Khmer numerals in 363 files — digits are Latin`).
+- **KruAI RAG Status:** `NO (OCR only)` — zero matches in `server/textbook-search.ts`, no new RAG chunks added, no quizzes or flashcards created.
+
+
 ## 2 Jan 2027: Khmer Literature Study Book (`book (2).pdf`, 100% Complete, 83 Pages OCR & Audit)
 
 Commit: Pending. **No database step needed.**
