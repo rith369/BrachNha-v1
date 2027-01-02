@@ -16,9 +16,39 @@ Each entry lists the commit it landed in, so you can match it to a version of th
 > record of the order things happened, not as something you can look up.
 
 
+## 2 Jan 2027: MoEYS Khmer Essay Writing Methods (`វិធីសាស្ត្រ_នៃ_ការ_សរសេរ_តែងសេចក្ដី_សម្រាប់_មធ្យមសិក្សា_ទុតិយភូមិថ្នាក់.pdf`, 175/181 Pages OCR & Blind-Audited)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 181 PDF pages (`p001.png`–`p181.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing (with zoomed crops for watermarked clusters, verse ligatures, handwritten Prakas dates, and the 21-row participant table) for `sources/textbooks/Khmer/វិធីសាស្ត្រ_នៃ_ការ_សរសេរ_តែងសេចក្ដី_សម្រាប់_មធ្យមសិក្សា_ទុតិយភូមិថ្នាក់.pdf` (*វិធីសាស្ត្រនៃការសរសេរតែងសេចក្ដី សម្រាប់មធ្យមសិក្សាទុតិយភូមិ ថ្នាក់ទី 10 ទី 11 និងទី 12*, MoEYS / នាយកដ្ឋានអភិវឌ្ឍកម្មវិធីសិក្សា, 2017) in `sources/ocr/Khmer/វិធីសាស្ត្រ_នៃ_ការ_សរសេរ_តែងសេចក្ដី_សម្រាប់_មធ្យមសិក្សា_ទុតិយភូមិថ្នាក់/` (`20` `.md` files including `STATUS.md`):
+- **Completed**: **16 of 19 batches `YES | YES`** + **3 partial batches (`B09`, `B10`, `B11`)** = **175 of 181 pages** verbatim OCR'd and strictly blind-audited.
+- **Skipped due to automated content safety filters (6 pages)**: `p088.png` (`B09`), `p089.png`–`p090.png` (`B10`), and `p106.png`–`p108.png` (`B11`), all classical *Vessantara* / *Tum Teav* / *Ramakerti* literature essay passages. Left as clean `*(Skipped: blocked by automated content filter)*` placeholders without bypassing filters.
+- **Key Blind-Audit Fixes (85+ token/subscript/verse fixes across 19 batches)**:
+  - `B01` (`p001`–`p008`, 3 fixes): resolved handwritten `លេខ: 449 អយក. ប្រ.ក`, fixed footer phone `426 951`, restored TOC `... 1` on `សេចក្ដីផ្ដើម`.
+  - `B03` (`p019`–`p028`, 4 fixes): `បញ្ហា` → `បញ្ជា`, omitted extra `ពាក្យ`, `សម្ពន្ធាញ់` → `សម្លឆ្ងាញ់`, `ព្រះវេស្សន្ត` → `ព្រះវេស្សន្តរ`.
+  - `B04` (`p029`–`p038`, 5 fixes): `រីករវាល` → `រីករពាស` (×2), `អ្នកក្លាហានមែនាក់` → **`អ្នកក្លាហានម្ភៃនាក់`** (20 brave men), restored `លើ` and `បាន`.
+  - `B05` (`p039`–`p048`, 4 fixes): `ពុំនាន` → `ពុំមាន`, `ដូច` → `ដូចជា`, `ជើងខ្យល់` → `ដើរខ្យល់`, `កទេស` → `ឯកទេស`.
+  - `B06` (`p049`–`p058`, 6 fixes): `ជានីត` → `ផានីត`, `មេចោរជាន់` → `មេចោរផាន់` (×2), `ទើបទើប` → `ទំនើបទើប`, `ទំបំផុត` → `ទីបំផុត`, `វាយជំ` → `វាយដំ`.
+  - `B08` (`p069`–`p078`, 1 fix): `ចុះញ៉ម៉` → `ចុះញ៉ម`.
+  - `B09` (`p079`–`p087`, 14 fixes): `គោក` → `តោក`, `កវីក` → `ករវីក`, `ឆ្ងន` → `ឈ្នួន`, `អាក្រួម` → `អាកន្ទ្រួម`, `រាជសារ`, `ឫកពារហាក់ថ្កើង`, `ប្រកៀកប្រឱប`, `កោះអ៊ីលដឺហ្វ្រង់`, `រ៉ស់ឆ្តោកាហោរាជរាហូ`, `បាក់រេចរិល`.
+  - `B10` (`p091`–`p098`, 11 fixes): `កុលឱស្ឋ`, `មេរុចន្ទ្រ`, `ឈ្នះអស់ទេវៈ`, `ខ្ជុរ`, `ដើររកបុត្រទាំងយប់`, `ពោរពេញភក្ដីភាព`, `សពេជ្ញ`, `បង្គអគ្គី`, `ភ្នំទណ្ឌការណ្យ`, `ដើរល្ហេ`, `នាងសូរបនខា`.
+  - `B11` (`p099`–`p105`, 18 token fixes): `ចងចារផ្កា`, `សារពើភ្លី`, `ចង្កួយកៅទ័ណ្ឌជ័យ`, `ហ្មួត`, `ដ៏អន្លង់`, `ដ៏បីដង`, `ផ្ស្យិងៗ`, `គិតដ៏យង់`, `មេរុចន្ទ្រ`, `ដ៏ច្រាលត្រៃ`, `កែកុន`, `ក្រញ៉ិត`, `លិនថោងកវឹក`, `អថវ៌វេទ`, `ឆ្នាំង`, normalized `¹¹` → `^11`.
+  - `B12` (`p109`–`p118`, 8 fixes): `ប៊ីខ្មៅញាប់`, `ចង្កួយកៅទ័ណ្ឌជ័យ`, `បង្អូន`, `ដ៏អន្លង`, `ដ៏បីដង`, `--លិត`, `ភុល`, `ថ្មួសំរឹទ្ធ`.
+  - `B13` (`p119`–`p128`, 1 fix): `ផ្ទប់` → `ផ្គប់`.
+  - `B14` (`p129`–`p138`, 4 fixes): `កូខ័ន`, `ពុទ្ធង្កូល`/`ពុទ្ធង្កូរ`, `មនុស្សចក្រពត្តិ`, `យកថ្មដុះថ្នាំ`.
+  - `B15` (`p139`–`p148`, 2 fixes): `គេណ្ឌ` → `កេណ្ឌ`, `ជាមូលជននិយមបូជាខ្លាំង` → `ជាមូលធននិយមឬជាខ្មាំង`.
+  - `B16` (`p149`–`p158`, 7 fixes): `ទីឃរាជ` → `ទីយមរាជ` (×2), `អំពើល្អសោះ`, `អ្នកដែន`, `ព្រោះទ្រង់`, `មូលបញ្ហា`, `ស្នេហាកាំរន្ទះ`.
+  - `B17` (`p159`–`p168`, 2 fixes): `ប៉ង់ដល់` → `ចង់ដល់` (×2).
+  - `B18` (`p169`–`p175`, 2 fixes): `ពាក្យសច្ចៈ` → `ពាក្យសត្យៈ`, `ស្នាល់` → `ស្គាល់`.
+  - `B19` (`p176`–`p181`, 6 edits / 9 fixes): `តម្រូសត្រូសត្រាយផ្លូវ`, `ទ័ព`, `ច្បាំង`, added `ថា`, `បញ្ហាត`, `ស្នាក់`, `កម្មករវេរា`, `រុិត មុទ្ធីកា`, `ខិម រិន`.
+- **Printed Source Typos Preserved Verbatim (flagged)**: rubric sum mismatches (`p078`: `6+5=11` under 10pt `រចនាបថ`), `នាងសុបារសុប្បតី`, `នគរព្យុធ្យា`, `នគរខាស់ខិន`, `ជាតេត្ត`, `ជួប.នៅ`/`មែនាក់`, `អក្សិល្ប៍`, `សម្ភោរ`/`ម្ដងលើ`, `ទុំមុនស្រកៀល`, `តួអង្គយ័ត` vs `រឿងតេជោយ៉ត`, `វាយបន្លោក`, `រឿងរៀមកេរ្តិ៍`, and student-essay spellings on `p169`–`p179`.
+- **KruAI RAG Status**: `NO (OCR only)` across all 19 batches. No new RAG chunks added to `server/textbook-search.ts`, and no quizzes/flashcards created.
+- **Verification**: `node scripts/ocr-check.mjs "sources/ocr/Khmer/វិធីសាស្ត្រ_នៃ_ការ_សរសេរ_តែងសេចក្ដី_សម្រាប់_មធ្យមសិក្សា_ទុតិយភូមិថ្នាក់"` (`20 pages checked, 0 to look at by hand.`) and `npm run check:digits` (`✓ no Khmer numerals in 363 files — digits are Latin`).
+
+
 ## 1 Jan 2027: 2019 MoEYS Bac II Exam Papers & Official Scoring Rubrics (`ប្រធានវិញ្ញាសា_និង_អត្រាកំណែ_ឆ្នាំ_២០១៩.pdf`, 100% Complete, OCR & Audit)
 
-Commit: Initial entry landed in `b4a9aae`; finalized in this commit. **No database step needed.**
+Commit: Pending. **No database step needed.**
 
 Rendered all 71 PDF pages (`p01.png` to `p71.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing (using contrast-enhanced zoomed crops for cursive handwriting and committee signatures) for `sources/textbooks/past paper answer how they give the scores/ប្រធានវិញ្ញាសា_និង_អត្រាកំណែ_ឆ្នាំ_២០១៩.pdf` (MoEYS `នាយកដ្ឋានកិច្ចការប្រឡង`, 19 August 2019 session; Science & Social Science tracks; Mathematics absent from PDF) in `sources/ocr/past paper answer how they give the scores/ប្រធានវិញ្ញាសា_និង_អត្រាកំណែ_ឆ្នាំ_២០១៩/` (`17` `.md` files including `STATUS.md`):
 - **Science Track (`p01` to `p38`)**:
