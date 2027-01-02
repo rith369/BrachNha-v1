@@ -16,6 +16,19 @@ Each entry lists the commit it landed in, so you can match it to a version of th
 > record of the order things happened, not as something you can look up.
 
 
+## 2 Jan 2027: Grade 12 Math BaccII Exam Papers Book (សៀវភៅវិញ្ញាសាគណិតវិទ្យា_ត្រៀមប្រឡងBaccII.pdf, វិទ្យាល័យ ហ៊ុន សែន កំពង់រោទិ៍ · សោម សីលា, 128/128 Pages, 100% Complete)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 128 PDF pages (`p001.png`–`p128.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing (with zoomed crops for watermarked/slanted Khmer diacritics, tables, graph axes, and margin edges) for `sources/textbooks/math/សៀវភៅវិញ្ញាសាគណិតវិទ្យា_ត្រៀមប្រឡងBaccII.pdf` (វិទ្យាល័យ ហ៊ុន សែន កំពង់រោទិ៍, compiled by សោម សីលា, Tel: 097 7022230-086313 999 / 086313999) in `sources/ocr/math/សៀវភៅវិញ្ញាសាគណិតវិទ្យា_ត្រៀមប្រឡងBaccII/` (`20` `.md` files including `STATUS.md`):
+- **Solved Exam Papers (`p001`–`p078`, 13 batches `B01`–`B13`)**: `solved-paper01.md` through `solved-paper13.md` (Cover + វិញ្ញាសាទី 1–13 with full `អត្រាកំណែ`, variation/sign/value tables, and detailed graph/figure descriptions). All 13 batches are `YES | YES`.
+- **Practice Exam Papers (`p079`–`p128`, 6 batches `B14`–`B19`)**: `practice-papers01-09.md` through `practice-papers43-50.md` (50 standalone 1-page practice exams, វិញ្ញាសាអនុវត្តទី 1–50). All 6 batches are `YES | YES`.
+- **Key blind-audit fixes**: corrected school name `កំពង់ពោធិ៍` to `កំពង់រោទិ៍` (verified on zoomed crops of `p001.png`, `p002.png`, and `p019.png`); normalized `ដូចនេះ:` / `រួមមាន:` to Khmer colon `៖` across solved papers; restored verbatim Khmer words and source spellings (`ពិជគណិត`, `អាគុណម៉ង់`, `សង់តារាហអថេរភាព`, `ប៊ូល`, `អរតូណរមេ`, `អរតូដោម៉ាល់`, `ចុះណុច`, `ព៍ណ`, `ស្តង់ដា`, `អថេរភាណ`, `អ៊ីបូល`, `អន្តេសិកដ្ឋាន`, `អ្នកលេខម្នាក់`, `ប្រូបាន`, `សក្ខខណ្ឌដើម`, `ស៊ើបការណ៍`, `តេត្រាអ៊ែរ`, `គ្រូចង់បែងចែក` / `គ្រូ` on `p127.png`); restored omitted words/marks (`នៃ`, `ជា`, `នៅ`, `ស្វ៊ែរ`, `ៗ`, `។`, and `-2; 2; 2; 2` on `p083.png`); resolved `[?]` on `p080.png` at 10x zoom; removed hallucinated extra absolute-value bar on `p018.png` and spurious typo notes (`p018`, `p029`, `p052`, `p079`, `p083`, `p127`); fixed `\vec{n}` to `\vec{u}` (`p120.png`), `ត្រង់ x = 0` to `ត្រង់ 0` (`p107.png`), `||` table cells (`p045`, `p052`), valid KaTeX `array` blocks (`p010`, `p062`), and duplicated expressions; refined plot/hatching/axis descriptions across solved and practice papers.
+- **Notable printed source errors preserved verbatim (annotated inline)**: limit reversal in Paper 4 `IV.K`; wrong distance numerator in Paper 3 `V.1.3`; wrong split point in Paper 7 `IV.J`; missing roots `\pm ia` in Paper 9 `I.2.b`; divergent integrals crossing poles (Papers 9, 11, 19, 20, 22, 24, 39, 49); swapped `កើន`/`ចុះ` labels in Paper 13 `VII.3.b`; `e^{-x}` vs `e^{-2x}` in Paper 4 `VI.ខ`; `2^3+3*2^2-2+6=14` in Paper 7 `I.ក`; `១៥` header watermark vs `១៤` footer on `p092.png`; undefined `z_3` in Practice Paper 49 `I.1`; and various minor wording/label typos documented in each file.
+- **KruAI RAG Status**: `RAG: NO (OCR only)`. Checked `server/textbook-search.ts` (existing math sections come from *Math summary*, not this exam book). No new RAG chunks added, and no quizzes/flashcards created.
+- **Verification**: Custom coverage & rule check passed (`{"files":19,"pagesCovered":128,"missing":[],"dupes":[],"issues":[]}`); `npm run check:digits` passed (0 Khmer numerals in 363 files); `node scripts/ocr-check.mjs "sources/ocr/math/សៀវភៅវិញ្ញាសាគណិតវិទ្យា_ត្រៀមប្រឡងBaccII"` checked 20 files with 0 real errors (2 false-positive matches from escaped currency `50\$` / `100\$` in `solved-paper06.md` and `practice-papers19-26.md`).
+
+
 ## 2 Jan 2027: MoEYS Khmer Essay Writing Methods (`វិធីសាស្ត្រ_នៃ_ការ_សរសេរ_តែងសេចក្ដី_សម្រាប់_មធ្យមសិក្សា_ទុតិយភូមិថ្នាក់.pdf`, 175/181 Pages OCR & Blind-Audited)
 
 Commit: Pending. **No database step needed.**
