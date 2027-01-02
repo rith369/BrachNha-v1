@@ -16,6 +16,26 @@ Each entry lists the commit it landed in, so you can match it to a version of th
 > record of the order things happened, not as something you can look up.
 
 
+## 2 Jan 2027: Khmer Explanatory Essay Prompts (`តែងសេចក្ដីប្រធានអត្ថាធិប្បាយពន្យល់.pdf`, 100% Complete, 95 Pages OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 95 PDF pages (`p01.png`–`p95.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing (with 2×–3× zoomed crops for ambiguous ligatures, names, and loanwords) for `sources/textbooks/Khmer/តែងសេចក្ដីប្រធានអត្ថាធិប្បាយពន្យល់.pdf` (*ប្រធានអត្ថាធិប្បាយពន្យល់*, វិទ្យាល័យ ប៊ុនរ៉ានី ហ៊ុនសែនចរិយាវង្ស, taught by លោកគ្រូ សែស លីហី, compiled by គរុនិស្សិតជំនាន់ 23.24) in `sources/ocr/Khmer/តែងសេចក្ដីប្រធានអត្ថាធិប្បាយពន្យល់/` (**10/10 batches `YES | YES`, 0 skipped pages, 0 `[?]` markers**). This completes **9/9 Khmer PDFs** in `sources/textbooks/Khmer/`.
+- **Key Blind-Audit Fixes (25 OCR fixes across 10 batches)**:
+  - `B01` (`p01`–`p10`, 2 fixes): `សុជាត` → `សុផាត` (×2 on `p02.png`).
+  - `B02` (`p11`–`p20`, 1 fix): `ឱ្យកសព` → `ឱ្យយកសព` (`p17.png`).
+  - `B03` (`p21`–`p30`, 3 fixes): restored printed `លើឡើង` (`p27.png`), `រីងរឿងកុលាបប៉ៃលិន` → `រីឯរឿងកុលាបប៉ៃលិន` (`p28.png`), `ងការគិតល្អធ្វើល្អ` → `ឯការគិតល្អធ្វើល្អ` (`p30.png`).
+  - `B04` (`p31`–`p40`, 4 fixes): `កាត់ជុក` → `កាត់ដក`, `ស្រាវទាញ` → `ស្រាវទេញ` (`p34.png`), `កុំដើរពានស្ពាន` → `កុំដើរពានសួន` (`p38.png`), `ជាគ្រូមើលស្នេហ៍` → `ជាគ្រូមើលស្មន់` (`p40.png`).
+  - `B05` (`p41`–`p50`, 2 fixes, 3× crop): `ជួនតារ៉េបាន` → `ជូនតាខ្មែរបាន` (printed `ជូន` preserved verbatim), `ក្ដេងម្ខាង` → `ក្អេងម្ខាង` (`p50.png`).
+  - `B06` (`p51`–`p60`, 1 fix): `ផ្លែញ្ញជាតិ` → `ធញ្ញជាតិ` (`p53.png`).
+  - `B07` (`p61`–`p70`, 2 fixes): removed stray zero-width space `\u200b` in `មាន` (`p65.png`), `បើើង` → `បើយើង` (`p70.png`).
+  - `B08` (`p71`–`p80`, 5 fixes, 2×–3× crop): `អូហ្សើរ៍` → `អូហ៊ឺយ៉ែរ`, `ប៊ីហ្សូ` → `ប៉ឺហ្សូ`, `ងើបជីវិតតួនាទី` → `ធ្វើបដិវត្តន៍នាទី`, `ត្រជាខ្យល់` → `ត្រដរខ្យល់` (`p78.png`), `ជាកិប៉ូត` → `ប្រជាភិថុត` (`p79.png`).
+  - `B09` (`p81`–`p88`, 0 fixes): all 8 pages matched PNGs verbatim.
+  - `B10` (`p89`–`p95`, 5 fixes, zoomed crop): `ចេះសួរចចេចូន` → `ចេះសួរចេះកូន` (`p90.png`), `ទីពីរប្រុសឬបុរស ទីទេពីខ្ទើយ` → `ទីទៃពីប្រុសឬបុរស ទីទៃពីខ្ទើយ` (`p91.png`, `p93.png`), `ព្រះនាងសុផារសុប្បតី` → `ព្រះនាងសុបារសុប្បតី` (`p93.png`, `p94.png`).
+- **Verification:** `node scripts/ocr-check.mjs "sources/ocr/Khmer/តែងសេចក្ដីប្រធានអត្ថាធិប្បាយពន្យល់"` (`11 pages checked, 0 to look at by hand.`) and `npm run check:digits` (`no Khmer numerals in 363 files — digits are Latin`).
+- **KruAI RAG Status:** `NO (OCR only)` — zero matches in `server/textbook-search.ts`, no new RAG chunks added, no quizzes or flashcards created.
+
+
 ## 2 Jan 2027: Khmer Literature Summaries (`ជំនួយក្នុងការ_លើក_រឿង_ក្នុងតែងសេចក្តី_អក្សរសិល្ប៍_សង្ខេប.pdf`, 100% Complete, 34 Pages OCR & Audit)
 
 Commit: Pending. **No database step needed.**
