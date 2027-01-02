@@ -52,6 +52,18 @@ Rendered all 83 PDF pages (`p01.png`–`p83.png`) and completed verbatim OCR dig
 - **Verification**: `node scripts/ocr-check.mjs "sources/ocr/Khmer/book (2)"` (`10 pages checked, 0 to look at by hand.`) and `npm run check:digits` (`✓ no Khmer numerals in 363 files — digits are Latin`).
 
 
+## 2 Jan 2027: Grade 12 Math Theories & Formulas Compendium (ប្រជុំទ្រឹស្តី_និងរូបមន្ត_គណិតវិទ្យាទី១២_គ្រប់មេរៀន.pdf, លឹម ផល្គុន, 2018, 16/16 Pages, 100% Complete)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 16 PDF pages (`p01.png`–`p16.png`) and completed verbatim OCR digitization and independent page-by-page blind visual auditing (with zoomed crops through the diagonal `LIM PHALKUN` watermark) for `sources/textbooks/math/ប្រជុំទ្រឹស្តី_និងរូបមន្ត_គណិតវិទ្យាទី១២_គ្រប់មេរៀន.pdf` (by លឹម ផល្គុន, `Tel: 017 250 290`, 2018) in `sources/ocr/math/ប្រជុំទ្រឹស្តី_និងរូបមន្ត_គណិតវិទ្យាទី១២_គ្រប់មេរៀន/` (`3` `.md` files including `STATUS.md`):
+- **Batch 1 (`01-part1-p01-p08.md`, `p01`–`p08`)**: Cover, two `សាលារៀន ជ័យ ថាវី` 2018 exam-prep schedule flyers (rooms `45F` & `45K`, 8 teacher names verified pixel-by-pixel), and Lessons `01. ចំនួនកុំផ្លិច`, `02. លីមីត`, `03. ភាពជាប់`, `04. ដេរីវេ`, and `05. ខ្សែកោង`. Blind audit applied 17 edits (restored `ក្នុង`, `ជា`, `តាង` 3x, `នៃ` 8x in `7.1`–`7.8`, `រីឡាទីហ្វ` 2x, verbatim `ឬសទី n` and `ចំនួន x_0`, and `Oy` diagram label).
+- **Batch 2 (`02-part2-p09-p16.md`, `p09`–`p16`)**: Lessons `06. អាំងតេក្រាល`, `07. សមីការឌីផេរ៉ង់ស្យែល`, `08. ប្រូបាប៊ីលីតេ`, `09. ប៉ារ៉ាបូល`, `10. អេលីប`, `11. ធរណីមាត្រក្នុងលំហ`, and `12. វ៉ិចទ័រក្នុងលំហ` (0 KaTeX errors). Blind audit applied 6 edits (restored verbatim missing `^2` in both ellipse equations on `p13`, removed silently inserted `7` in Pascal's triangle on `p11`, restored dropped `តាង` on `p16`, `កូអរដោនេ` 4x on `p12`, `អក្ស័` + `មាឌសូលីត` note on `p10`, and vector arrows in diagram descriptions on `p15`).
+- **Printed source typos preserved verbatim (annotated inline)**: 30+ documented source typos including `i(ad-bc)` and `+` in complex division (`p03`), `\lim x^n/e^x = +\infty` (`p04`), `y = \cos x` missing prime & uppercase `u^V` (`p05`), swapped increasing/decreasing & duplicated `ប៉ោង` (`p06`–`p08`), `ស្រប` instead of `កែង` (`p07`), `arctn` / skipped §6 (`p09`), `f(x).dx` instead of `g(x).dx` (`p10`), missing `p!` in `\binom{n}{p}` & missing `7` in Pascal's triangle (`p11`), `ដែលអាស្រ័យនឹងគ្នា` (`p12`), missing `^2` in ellipse equations (`p13`), `\overrightarrow{AB}\times\overrightarrow{AB}` (`p15`), and missing `= 0` in orthogonality condition (`p15`).
+- **KruAI RAG Status**: `RAG: NO (OCR only)`. Zero references in `server/textbook-search.ts`; no new RAG chunks, quizzes, or flashcards added.
+- **Verification**: Verified with custom coverage & rule check, `node scripts/ocr-check.mjs "sources/ocr/math/ប្រជុំទ្រឹស្តី_និងរូបមន្ត_គណិតវិទ្យាទី១២_គ្រប់មេរៀន"`, and `npm run check:digits`.
+
+
 ## 2 Jan 2027: Grade 12 Math Key Formulas Poster (គន្លឹះសំខាន់ៗសម្រាប់ដោះស្រាយលំហាត់_គណិតទី១២_230112_151811.pdf, ព្រឺស ដារ៉ា, 2/2 Pages, 100% Complete)
 
 Commit: Pending. **No database step needed.**
