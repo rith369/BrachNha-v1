@@ -52,6 +52,18 @@ Rendered all 83 PDF pages (`p01.png`–`p83.png`) and completed verbatim OCR dig
 - **Verification**: `node scripts/ocr-check.mjs "sources/ocr/Khmer/book (2)"` (`10 pages checked, 0 to look at by hand.`) and `npm run check:digits` (`✓ no Khmer numerals in 363 files — digits are Latin`).
 
 
+## 2 Jan 2027: Grade 12 Math Key Formulas Poster (គន្លឹះសំខាន់ៗសម្រាប់ដោះស្រាយលំហាត់_គណិតទី១២_230112_151811.pdf, ព្រឺស ដារ៉ា, 2/2 Pages, 100% Complete)
+
+Commit: Pending. **No database step needed.**
+
+Rendered both landscape poster pages (`p1.png`, `p2.png`) and completed verbatim OCR digitization and independent blind visual auditing (using zoomed column crops and pixel-level nearest-neighbor zooms for tiny exponents, subscripts, decimal tables, unit circle, and author credit box) for `sources/textbooks/math/គន្លឹះសំខាន់ៗសម្រាប់ដោះស្រាយលំហាត់_គណិតទី១២_230112_151811.pdf` (compiled by ព្រឺស ដារ៉ា, វិ.ញឹមវណ្ណដា ពារាំង, ព្រៃវែង, `Tel 097 765 70 50`, `Fb Dara Proeus`, `Dara.st04@gmail.com`) in `sources/ocr/math/គន្លឹះសំខាន់ៗសម្រាប់ដោះស្រាយលំហាត់_គណិតទី១២_230112_151811/` (`3` `.md` files including `STATUS.md`):
+- **Page 1 (`01-page1-topics1-6.md`)**: Topics 1–6 (Sections 1–35): Complex Numbers, Limits, Derivatives, Integrals (incl. `LPET`), Differential Equations, Function Study, corner badge `ថ្នាក់ទី 12`, Argand diagram, and `Join SCI-TEJ For More` footer. Blind audit fixed `ត្រីមាសទី 1` to `កាដ្រង់ទី 1` and added consistent `$a \neq 0$` editorial notes on Sections 19.8 and 22.3–22.5.
+- **Page 2 (`02-page2-topics7-12.md`)**: Topics 7–12 (Sections 36–57): Conics, 3D Geometry, Probability, Misc. Identities/Theorems, Frequent-Value Tables (`e^n`, `ln n`, `n^2`, `n^3`, `sqrt(n)`, `cbrt(n)`), Unit Circle, 8 3D solids, author credit box (verified at 12x zoom), and footer. Blind audit restored verbatim `7. កោណនិច` and noted `ផលគុណពីវ៉ិចទ័រ` in Section 39.
+- **Printed source typos preserved verbatim (annotated inline)**: `F(-X) = -F(x)` / `F(x)` (Section 34), missing `+ c` / `|...|` (Sections 19.7, 21.2–21.3, 21.5), `7. កោណនិច`, `កំពូល` instead of `ផ្ចិត` (Sections 37–38), `cos θ` denominator `+` instead of `·` and `ផលគុណពីវ៉ិចទ័រ` (Section 39), `\tan \alpha = \frac{\sin x}{\cos x}` (Section 41 #1), `(e^m)^n = e^m` instead of `e^{mn}` (Section 42 #2), truncated 3-decimal entries in Tables 47–48, and open-top cylinder `S_T = S_L + S_B` (Section 53).
+- **KruAI RAG Status**: `RAG: NO (OCR only)`. Zero references in `server/textbook-search.ts`; no new RAG chunks, quizzes, or flashcards added.
+- **Verification**: Verified with custom coverage & rule check, `node scripts/ocr-check.mjs "sources/ocr/math/គន្លឹះសំខាន់ៗសម្រាប់ដោះស្រាយលំហាត់_គណិតទី១២_230112_151811"`, and `npm run check:digits`.
+
+
 ## 2 Jan 2027: Grade 12 Math BaccII Exam Papers Book (សៀវភៅវិញ្ញាសាគណិតវិទ្យា_ត្រៀមប្រឡងBaccII.pdf, វិទ្យាល័យ ហ៊ុន សែន កំពង់រោទិ៍ · សោម សីលា, 128/128 Pages, 100% Complete)
 
 Commit: Pending. **No database step needed.**
