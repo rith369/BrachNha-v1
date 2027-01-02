@@ -16,6 +16,27 @@ Each entry lists the commit it landed in, so you can match it to a version of th
 > record of the order things happened, not as something you can look up.
 
 
+## 2 Jan 2027: Khmer Literature Study Book (`book (2).pdf`, 100% Complete, 83 Pages OCR & Audit)
+
+Commit: Pending. **No database step needed.**
+
+Rendered all 83 PDF pages (`p01.png`–`p83.png`) and completed verbatim OCR digitization and strict page-by-page blind visual auditing (with 3×–6× zoomed crops for ambiguous ligatures and verse quotes) for `sources/textbooks/Khmer/book (2).pdf` (*សិក្សាអត្ថបទអក្សរសិល្ប៍ខ្មែរ*, វិទ្យាល័យ 10 មករា 1979 សៀមរាប, 18 ឧសភា 2023, compiled by យុវសិស្ស ដែត សុគន្ធបូរ៉ានិច and ជី កល្យាណ) in `sources/ocr/Khmer/book (2)/` (`10` `.md` files including `STATUS.md` — **9/9 batches `YES | YES`**):
+- **Key Blind-Audit Fixes (31+ OCR/verse fixes across 9 batches)**:
+  - `B01` (`p01`–`p10`, 6 fixes): `ដូចផ្លែ` → `ដូចឆ្កែ`, `ស្លាមូ` → `ស្លាម្លូ`, `ចង្រ្កាន្ត` → `ចង្ក្រាន្ត`, restored `នៅ`, matched source `បញ្ញា` and duplicate `ឲ្យ`. Verified author names & date `18 ឧសភា 2023` via 3× crop.
+  - `B02` (`p11`–`p20`, 4 fixes): `វិលប៉ូច` → `រប៉ិលរប៉ូច`, `ស្ទើង` → `ស្ទឹង`, `មុខញញាន` → `មុខកញ្ជ្រាន`, `អ៊ុចឹង` → `អ៊ីចឹង`.
+  - `B03` (`p21`–`p30`, 1 fix): `ហៅគ្នា` → `ហៅគ្នីគ្នា`.
+  - `B04` (`p31`–`p40`, 7 replacements / 8 fixes): `គហកិច្ច` → `គេហកិច្ច`, `រិតក្តួ` → `វិតក្ក`, `ចង្គ្រៀក` → `ចង្ក្រៀក`, `ក្ទម្ព` → `ក្ទម្ភ`, `និងលាក់ថ្មី` → `នឹងលាក់ថ្មី`, `កូនគេធំខ្លួនដូចផ្ងួនយើង` → `កូនគេផងខ្លួនដូចងួនយើង`, `ថ្នមក` → `ថមក`, `បំប៉ា` → `បំពា`.
+  - `B05` (`p41`–`p50`, 3 fixes): `បោះស្មៅក្នុងខ្នង` → `បោះស្មោរក្នុងខ្នុះ`, `ឃ្លោ` → `ឃ្លៅ`, `ខាសំខិន` → `ខាស់ខិន`.
+  - `B06` (`p51`–`p60`, 1 fix): `ក្រវែក្រាធវែងស្នង` → `ក្រេវក្រោធវឹងស្នង`.
+  - `B07` (`p61`–`p70`, 6 replacements / 9 fixes): `មេសងៀន` → `មេសង្វៀន`, `ឧន្ទោល` → `ននៀល`, `ស្វាយជូនកែ` → `ស្វាយដូនកែវ`, `ប្រទាលនាន់` → `ប្រទាលធាន់`, `ក្រាចក្រៀតចង្រៀកច្រេសខ្ចឹមក្ទម្ព` → `ត្រាចត្រៀតចង្ក្រៀកច្រេសខ្ទឹមក្ទម្ភ`, `ធ្វើតោកធ្វើទុក` → `ធ្វើតោកធ្វើដុក`.
+  - `B08` (`p71`–`p77`, 4 fixes): `យ៉ាង` → `យ៉ាំង`, `ពាក្យជំនៀ` → `ពាក្យជំនៀល`, `បាក្យក្រ` → `របាក្យត្រ`, restored `ឲ` in `ពលករឲជប៉ុន`.
+  - `B09` (`p78`–`p83`, 3 fixes): `រូបខ្ជីល្អក់` → `រូបខ្ជីល្វក់`, `របាំផ្គិត` → `របាំផ្លិត`, restored trailing `។` after `2019`.
+- **Printed Source Typos Preserved Verbatim (flagged)**: `ខៀក អំ` (`p12`), `យាយម៉ុ`/`យាយមុខ` (`p17`/`p18`), independence year `1956` (`p28`), `អរញ៉ាអរជូន` (`p40`), `តន្រ្ទព្រាហ្មណ៍` (`p44`), `ប្បវេណី` (`p49`), `បាញ់សម្លាញ់` (`p77`), `ទូលប្រស្រី` (`p81`), `បូរាណភាព` (`p83`).
+- **Folder Cleanup**: Also moved the 3 earlier top-level Khmer OCR & PNG folders (`តែងសេចក្ដី`, `តែងសេចក្តីបែបពន្យល់សុភាសិត_Lay_Channhan`, `២១ប្រធានបទ_សំណេរតែងសេចក្ដី_ត្រៀមប្រឡងមធ្យមសិក្សាទុតិយភូមិ`) into `sources/ocr/Khmer/` and `sources/pages/Khmer/` and updated their `STATUS.md` headers.
+- **KruAI RAG Status**: `NO (OCR only)` across all 9 batches. No new RAG chunks added to `server/textbook-search.ts`, and no quizzes/flashcards created.
+- **Verification**: `node scripts/ocr-check.mjs "sources/ocr/Khmer/book (2)"` (`10 pages checked, 0 to look at by hand.`) and `npm run check:digits` (`✓ no Khmer numerals in 363 files — digits are Latin`).
+
+
 ## 2 Jan 2027: Grade 12 Math BaccII Exam Papers Book (សៀវភៅវិញ្ញាសាគណិតវិទ្យា_ត្រៀមប្រឡងBaccII.pdf, វិទ្យាល័យ ហ៊ុន សែន កំពង់រោទិ៍ · សោម សីលា, 128/128 Pages, 100% Complete)
 
 Commit: Pending. **No database step needed.**
